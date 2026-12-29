@@ -16,7 +16,6 @@ import {
 } from "../../prompts/codex/registry";
 import {
   field,
-  lessonMark,
   makeButton,
   makeSubtabs,
   pill,
@@ -44,7 +43,6 @@ const local = {
   codexHowTo: new Set<string>(),
 };
 
-/** Lesson-stage navigation: pin the category before a demo render. */
 export function setPromptsCategory(cat: PresetCategory): void {
   local.category = cat === "codex" ? "codex" : "summaries";
   if (cat !== "codex") local.summary = cat;
@@ -375,7 +373,6 @@ function renderCategory(
       : isCodex ? tr("ui.tabs.promptsTab.sec.codexDirectives")
       : tr("ui.tabs.promptsTab.sec.summaryPrompt", { name: TIER_NAMES[TIER_KINDS.indexOf(category)] }),
   );
-  lessonMark(sec.wrap, isCodex ? "tuning.prompts.codex" : "tuning.prompts");
   if (isCodex) {
     const help = document.createElement("div");
     help.className = "lmb-help";

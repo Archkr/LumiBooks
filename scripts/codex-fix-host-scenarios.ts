@@ -14,16 +14,7 @@ export async function runCodexFixScenarios(h: {
   const { api, action, response, until, pass, fromHost, connectionId, characterId, extensionId } = h;
   const chat = await api("/api/v1/chats", "POST", { character_id: characterId, name: "Codex fixes" });
   const chatId = chat.id;
-  const state = await action({ type: "refresh", chatId });
-  const delivery = { type: "lesson_delivery", id: crypto.randomUUID(), ownerUserId: state.userId,
-    message: { type: "lesson_complete", course: "codex", wrong: 0, total: 8, grade: "gilded", signedName: "Test reader", chatId } };
-  const first = await response(delivery, "lesson_saved");
-  assert.equal(first.lessons.codex.status, "done");
-  await (await fromHost("spindle/lifecycle.ts")).restartExtension(extensionId);
-  const replay = await response(delivery, "lesson_saved");
-  assert.equal(replay.lessons.codex.attempts, first.lessons.codex.attempts);
-  assert.equal(replay.lessons.codex.revision, first.lessons.codex.revision);
-  pass("tutorial completion crosses the WebSocket, persists across worker restart, and acknowledges replay exactly once");
+  await action({ type: "refresh", chatId });
   const profile = { ...makeDefaultProfile("default", "Fixes"), connectionId, codexEnabled: true, codexManualOnly: true,
     autoCreate: false, autoCreateChapter: false, autoCreateArc: false, codexExtraContext: false, codexLagValue: 0 };
   await action({ type: "save_settings", chatId, patch: { profiles: [profile], activeProfileId: "default" } });

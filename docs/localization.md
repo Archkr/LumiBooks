@@ -1,6 +1,6 @@
 # Localization
 
-Edit application copy in [`src/locales/en.json`](../src/locales/en.json). It is the source of truth for labels, tooltips, notices, backend errors, lessons, sample lesson content, and the Codex guide. Keys are grouped by feature and component; keep existing keys stable when rewording their values. `guides.codex.markdown` generates the readable `src/codex.md` during the build.
+Edit application copy in [`src/locales/en.json`](../src/locales/en.json). It is the source of truth for labels, tooltips, notices, backend errors, and the Codex guide. Keys are grouped by feature and component; keep existing keys stable when rewording their values. `guides.codex.markdown` generates the readable `src/codex.md` during the build.
 
 The app still runs in English. Additional catalogs are validated at build time. Runtime language selection is not implemented. User chat content, model output, host-supplied names/errors, custom field names, and saved user-authored text are displayed as supplied. Model prompts and their protocol identifiers, diagnostic logs, and developer console messages are separate from the application catalog.
 
@@ -36,14 +36,13 @@ Add a partial catalog at `src/locales/<BCP-47 locale>.json`, such as `fr.json` o
 
 `createTranslator(locale, catalogs)` accepts bundled catalogs and creates an isolated formatter. Resolution tries the requested region, its language, and English. Missing or invalid translated messages fall back; missing English messages and invalid English arguments throw. The formatter cache is bounded to 512 messages per instance.
 
-Language-pack files are not loaded automatically. When language preferences are introduced, explicitly bundle/register the packs and pass the selected account's translator to UI and backend consumers before constructing their metadata. The current `t` export and module-level lesson/label definitions deliberately remain English; they do not support live language switching. Avoid a mutable global backend locale shared by accounts.
+Language-pack files are not loaded automatically. When language preferences are introduced, explicitly bundle/register the packs and pass the selected account's translator to UI and backend consumers before constructing their metadata. The current `t` export and module-level label definitions deliberately remain English; they do not support live language switching. Avoid a mutable global backend locale shared by accounts.
 
 ## Checks
 
 - `bun run check:locales` checks ICU syntax, catalog references, argument parity, and unused English entries.
-- `bun run check:lessons` checks lesson anchors and error exhibits against messages referenced by the live implementation.
 - `bun test src` covers formatting, fallback, literal macros, plurals, and the existing application regressions.
-- `bun run build` runs both catalog checks, exports the guide, and bundles the extension.
+- `bun run build` runs the catalog check, exports the guide, and bundles the extension.
 
 The checker verifies explicit catalog calls; it cannot prove that arbitrary new strings are user-facing. Route new application copy through the catalog during review. Keep operational IDs, model protocols, user text, and diagnostic event data out of it.
 

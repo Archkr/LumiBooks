@@ -1,6 +1,5 @@
 import { afterEach, expect, test } from "bun:test";
 import { bindHostUuid, newId } from "./uuid";
-import { LessonOutbox } from "./lesson-outbox";
 
 afterEach(() => bindHostUuid({}));
 
@@ -20,16 +19,5 @@ test("older hosts get unique IDs without touching crypto", () => {
     const ids = new Set(Array.from({ length: 200 }, newId));
     expect(ids.size).toBe(200);
     for (const id of ids) expect(id.length).toBeLessThanOrEqual(200);
-  });
-});
-
-test("lesson deliveries take their ID from the host without touching crypto", () => {
-  bindHostUuid({ uuid: { v4: () => "host-id", v7: () => "unused" } });
-  withoutCrypto(() => {
-    const sent: { id: string }[] = [];
-    const outbox = new LessonOutbox(message => sent.push(message), null);
-    outbox.setUser("user");
-    expect(outbox.enqueue({ type: "lesson_reset", course: "codex" } as any)).toBe(true);
-    expect(sent[0]!.id).toBe("host-id");
   });
 });

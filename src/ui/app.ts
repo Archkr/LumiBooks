@@ -1,5 +1,4 @@
 import { t as tr } from "../i18n";
-import { LessonOutbox } from "./lesson-outbox";
 import { bindHostUuid, newId } from "./uuid";
 import type { SpindleFrontendContext } from "lumiverse-spindle-types";
 import type { BackendToFrontend, FrontendState, FrontendToBackend, ProfilePatch } from "../types";
@@ -16,9 +15,6 @@ import { focusShelfEntry, renderBooksTab } from "./tabs/books-tab";
 import { codexWantsRefresh, deliverCodexFiles, deliverCodexFileState, downloadCodexBackup, renderCodexTab } from "./tabs/codex-tab";
 import { renderTuningTab } from "./tabs/tuning-tab";
 import { renderAboutTab } from "./tabs/about-tab";
-import { createLessonEngine } from "./lessons/engine";
-import type { LessonRequestDetail } from "./lessons/seal";
-import { clearSealBusy, renderSealPanel, updateSealBusy } from "./lessons/seal";
 import { APP_TABS, type AppTabKey } from "./tab-meta";
 import { createSummaryTransferPanel } from "./summary-transfer";
 import type { SummaryTransferStatus } from "../summary-transfer";
@@ -93,11 +89,6 @@ function setupApp(ctx: SpindleFrontendContext, diagnostics: UiDiagnostics,
   loadNotice.className = "lmb-load-notice";
   loadNotice.setAttribute("role", "status");
   root.appendChild(loadNotice);
-  const lessonSyncNotice = document.createElement("div");
-  lessonSyncNotice.className = "lmb-help";
-  lessonSyncNotice.setAttribute("role", "status");
-  lessonSyncNotice.hidden = true;
-  root.appendChild(lessonSyncNotice);
   const transferHost = document.createElement("div");
   transferHost.hidden = true;
   root.appendChild(transferHost);
@@ -123,18 +114,8 @@ function setupApp(ctx: SpindleFrontendContext, diagnostics: UiDiagnostics,
     return { ...state, activeProfile: apply(state.activeProfile), settings: { ...state.settings, profiles: state.settings.profiles.map(apply) } };
   };
   const tabButtons = new Map<TabKey, HTMLButtonElement>();
-  let lessonStorage: Storage | null = null;
-  try { lessonStorage = window.localStorage; } catch { /* In-memory retries still work when browser storage is disabled. */ }
-  const lessonOutbox = new LessonOutbox(message => ctx.sendToBackend(message), lessonStorage, () => {
-    lessonSyncNotice.hidden = lessonOutbox.pending === 0;
-    lessonSyncNotice.textContent = lessonOutbox.pending ? tr("ui.app.lessonSync.pending") : "";
-  });
-  const lessonRetryTimer = setInterval(() => lessonOutbox.flush(), 3000);
-  const retryLessons = () => lessonOutbox.flush();
-  window.addEventListener("online", retryLessons);
 
   const send = (msg: FrontendToBackend) => {
-    if (lessonOutbox.enqueue(msg)) return;
     if (lastState?.settings.cacheFriendly && CACHE_BREAKING_ACTIONS.has(msg.type)) {
       void confirmCacheBreak(ctx).then((confirmed) => { if (confirmed) deliver(msg); });
       return;
@@ -191,53 +172,10 @@ function setupApp(ctx: SpindleFrontendContext, diagnostics: UiDiagnostics,
     catch (err) { clearLoadTimer(); showLoadNotice(tr("ui.app.requestState.couldNotLoadLumiBooks", { string: String(err) })); }
   };
 
-  const engine = createLessonEngine({
-    ctx,
-    send,
-    getState: () => lastState,
-    onModeChange: () => {
-      refreshTabStyles();
-      doRender();
-    },
-    applyLessons: (course, patch) => {
-      if (!lastState) return;
-      const cur = lastState.lessons[course];
-      lastState = {
-        ...lastState,
-        lessons: {
-          ...lastState.lessons,
-          [course]: {
-            ...cur,
-            ...patch,
-            answers: patch.answers ? { ...cur.answers, ...patch.answers } : cur.answers,
-          },
-        },
-      };
-    },
-  });
-
-  type ViewMode = "tabs" | "sealed" | "lesson";
-  /** The one render-mode rule: every render entry point consults this. */
-  const viewMode = (): ViewMode => {
-    if (engine.isActive()) return "lesson";
-    if (
-      lastState
-      && lastState.lessons
-      && lastState.lessons.books.status !== "done"
-      && !lastState.lessons.booksSealSkipped
-    ) {
-      return "sealed";
-    }
-    return "tabs";
-  };
-
   const refreshTabStyles = () => {
     for (const [key, btn] of tabButtons) {
       btn.classList.toggle("active", key === activeTab);
     }
-    // The lesson stage carries its own working tab strip: leaving the real
-    // one visible above it reads as a duplicate nav bar.
-    strip.style.display = engine.isActive() ? "none" : "";
   };
 
   for (const t of APP_TABS) {
@@ -293,28 +231,6 @@ function setupApp(ctx: SpindleFrontendContext, diagnostics: UiDiagnostics,
       lastRenderedTab = null;
       return;
     }
-    const mode = viewMode();
-    if (mode === "lesson") {
-      lastRenderedTab = null;
-      clearSealBusy();
-      engine.mount(content);
-      return;
-    }
-    if (mode === "sealed") {
-      lastRenderedTab = null;
-      content.replaceChildren();
-      const wrap = document.createElement("div");
-      wrap.className = "lmb-seal-wrap";
-      const under = document.createElement("div");
-      under.className = "lmb-seal-under";
-      under.setAttribute("inert", "");
-      renderTabInto(under);
-      wrap.appendChild(under);
-      renderSealPanel(wrap, lastState, send);
-      content.appendChild(wrap);
-      return;
-    }
-    clearSealBusy();
     const renderInner = () => renderTabInto(content);
     if (lastRenderedTab === activeTab) {
       preserveScroll(content, renderInner);
@@ -324,7 +240,7 @@ function setupApp(ctx: SpindleFrontendContext, diagnostics: UiDiagnostics,
     lastRenderedTab = activeTab;
   };
   const doRender = () => {
-    setContext({ chatId: lastState?.activeChatId, view: engine.isActive() ? "lesson" : activeTab });
+    setContext({ chatId: lastState?.activeChatId, view: activeTab });
     try { renderContent(); diagnostics.record("render", { code: "ok" }); }
     catch (err) {
       diagnostics.record("error", { code: uiErrorCode(err), op: "state" });
@@ -336,10 +252,6 @@ function setupApp(ctx: SpindleFrontendContext, diagnostics: UiDiagnostics,
   };
 
   const renderActive = () => {
-    if (viewMode() === "lesson") {
-      engine.onHostState();
-      return;
-    }
     if (hasFocusedEditableChild()) {
       renderPending = true;
       return;
@@ -350,7 +262,6 @@ function setupApp(ctx: SpindleFrontendContext, diagnostics: UiDiagnostics,
 
   content.addEventListener("focusout", () => {
     if (!renderPending) return;
-    if (viewMode() === "lesson") return;
     setTimeout(() => {
       if (hasFocusedEditableChild()) return;
       renderPending = false;
@@ -382,23 +293,15 @@ function setupApp(ctx: SpindleFrontendContext, diagnostics: UiDiagnostics,
         handshakeRetries = 0;
         showLoadNotice("");
         if (lastState && lastState.activeChatId !== msg.state.activeChatId) closeCodexCatchupModal();
-        if (msg.state.userId) lessonOutbox.setUser(msg.state.userId);
         {
           const acks = msg.state.profileSaveAcks;
           if (acks && lastState?.profileSaveAcks && acks.boot !== lastState.profileSaveAcks.boot) pendingProfileSaves = [];
           const acked = acks?.sessions[saveSession] ?? 0;
           pendingProfileSaves = pendingProfileSaves.filter((save) => save.seq > acked);
         }
-        lastState = overlayProfileSaves({ ...msg.state, lessons: lessonOutbox.overlay(msg.state.lessons) });
-        lessonOutbox.flush();
+        lastState = overlayProfileSaves(msg.state);
         transferPanel.setChat(lastState.activeChatId);
         renderActive();
-        break;
-      case "lesson_saved":
-        if (lessonOutbox.acknowledge(msg.id, msg.userId, msg.lessons) && lastState) {
-          lastState = { ...lastState, lessons: lessonOutbox.overlay(msg.lessons) };
-          renderActive();
-        }
         break;
       case "state_loading":
         clearLoadTimer();
@@ -438,15 +341,6 @@ function setupApp(ctx: SpindleFrontendContext, diagnostics: UiDiagnostics,
           for (const chatId of finishedCodexChats) {
             if (codexWantsRefresh(chatId)) send({ type: "codex_read", chatId });
           }
-          const mode = viewMode();
-          if (mode === "lesson") {
-            engine.onHostState();
-            break;
-          }
-          if (mode === "sealed") {
-            updateSealBusy(lastState);
-            break;
-          }
           const sameShape =
             prev.length === next.length
             && prev.every((b, i) => b.kind === next[i]!.kind && b.chatId === next[i]!.chatId);
@@ -470,9 +364,7 @@ function setupApp(ctx: SpindleFrontendContext, diagnostics: UiDiagnostics,
         break;
       case "codex_files":
         deliverCodexFiles(msg.chatId, msg.files, msg.revision, msg.savedFile, msg.savedSeq);
-        if (viewMode() === "tabs" && activeTab === "codex" && lastState) renderActive();
-        // A real-mode lesson pane showing the codex needs the fresh files too.
-        else if (viewMode() === "lesson") engine.onHostState();
+        if (activeTab === "codex" && lastState) renderActive();
         break;
       case "codex_file_state_saved": {
         const confirmed = deliverCodexFileState(msg.chatId, msg.file, msg.seq, msg.error);
@@ -511,7 +403,6 @@ function setupApp(ctx: SpindleFrontendContext, diagnostics: UiDiagnostics,
   // Home's coverage spine dispatches this to jump straight to an entry on
   // the Books shelf.
   const onRevealEntry = (e: Event): void => {
-    if (viewMode() !== "tabs") return;
     const entryId = (e as CustomEvent<{ entryId?: string }>).detail?.entryId;
     if (!entryId || !lastState) return;
     focusShelfEntry(entryId);
@@ -522,34 +413,17 @@ function setupApp(ctx: SpindleFrontendContext, diagnostics: UiDiagnostics,
   };
   document.addEventListener("lmb-reveal-entry", onRevealEntry);
 
-  // Sealed surfaces and the Academy request lessons through this event, the
-  // tabs cannot import the engine without a cycle.
-  const onLessonRequest = (e: Event): void => {
-    // The fixture renders the real locked codex surfaces, and their seal
-    // buttons dispatch this event. Starting a course from inside a course
-    // would eat the running one.
-    if (engine.isActive()) return;
-    const detail = (e as CustomEvent<LessonRequestDetail>).detail;
-    if (!detail || (detail.course !== "books" && detail.course !== "codex")) return;
-    engine.start(detail.course, { mode: detail.mode ?? "lesson", section: detail.section, fresh: detail.fresh });
-  };
-  document.addEventListener("lmb-lesson-request", onLessonRequest);
-
   const unsubActivate = tab.onActivate(() => requestState("refresh"));
   requestState("ready");
 
   return () => {
     disposed = true;
-    clearInterval(lessonRetryTimer);
-    window.removeEventListener("online", retryLessons);
     resetRegexPicker();
     resetHomeTabLocal();
     clearLoadTimer();
-    try { if (engine.isActive()) engine.exit(); } catch (_) { void _; }
     try { unsub(); } catch (_) { void _; }
     try { unsubActivate?.(); } catch (_) { void _; }
     try { document.removeEventListener("lmb-reveal-entry", onRevealEntry); } catch (_) { void _; }
-    try { document.removeEventListener("lmb-lesson-request", onLessonRequest); } catch (_) { void _; }
     document.removeEventListener("lmb-summary-transfer", onLocalTransfer);
     try { tab.destroy?.(); } catch (_) { void _; }
   };

@@ -12,12 +12,12 @@ import {
   type SimulationNodeDatum,
 } from "d3-force";
 import type { FrontendState, FrontendToBackend } from "../../types";
-import { CODEX_FILE_KEYS, cacheFriendlyFileLocked, codexLessonGated, type CodexFileKey } from "../../shared";
+import { CODEX_FILE_KEYS, cacheFriendlyFileLocked, type CodexFileKey } from "../../shared";
 import {
   formatTokens,
-  lessonMark,
   makeButton,
   makeSubtabs,
+  opMark,
   showLockTip,
   pill,
   preserveScroll,
@@ -33,7 +33,6 @@ import {
 } from "../components";
 import { confirmDelete, requestCodexRebuild, requestCodexTidy, requestCodexUpdate } from "../modals";
 import { renderContinuitySection } from "../continuity";
-import { renderCodexTabLock } from "../lessons/seal";
 import { CodexFileStateChanges } from "../codex-file-state";
 import { applyExtraFields, draftExtraFields, type ExtraFieldDraft } from "../codex-extra-fields";
 
@@ -395,10 +394,6 @@ export function renderCodexTab(
 ): void {
   lastArgs = { host, state, ctx, send };
   host.replaceChildren();
-  if (codexLessonGated(state.lessons)) {
-    renderCodexTabLock(host, send);
-    return;
-  }
   const chatId = state.activeChatId;
   if (!chatId) {
     const empty = section(tr("ui.tabs.codexTab.empty.knowledgeCodex"));
@@ -612,7 +607,7 @@ function renderOverview(
   bits.push(state.codexStatusUnavailable ? tr("updates.unavailable") : tr("ui.tabs.codexTab.renderOverview.messageUnindexed", { codexBacklog: state.codexBacklog }));
   if (state.codexReplayPaused) bits.push(tr("updates.replay"));
   if (state.codexLastRunAt) bits.push(tr("ui.tabs.codexTab.renderOverview.updated", { codexLastRunAt: relativeTime(state.codexLastRunAt) }));
-  sec.body.appendChild(lessonMark(textNode(bits.join(" · "), "lmb-help"), "codex.status"));
+  sec.body.appendChild(textNode(bits.join(" · "), "lmb-help"));
 
   if (state.codexEditVersion && profile.codexEnabled) {
     const version = state.codexEditVersion;
@@ -649,7 +644,6 @@ function renderOverview(
     }
     const tiles = document.createElement("div");
     tiles.className = "lmb-tiles";
-    lessonMark(tiles, "codex.tiles");
     for (const def of CODEX_TILES) {
       tiles.appendChild(renderCodexTile(def, shownParsed, state, ctx, send, busy));
     }
@@ -704,13 +698,12 @@ function renderOverview(
 
   const row = document.createElement("div");
   row.className = "lmb-actions";
-  lessonMark(row, "codex.actions");
   row.append(
-    lessonMark(makeButton(tr("ui.tabs.codexTab.renderOverview.updateNow"), () => requestCodexUpdate(state, chatId, send), {
+    makeButton(tr("ui.tabs.codexTab.renderOverview.updateNow"), () => requestCodexUpdate(state, chatId, send), {
       primary: true,
       disabled: busy || !state.settings.enabled || !profile.codexEnabled,
       title: tr("ui.tabs.codexTab.renderOverview.consumeEverythingUpToTheNewestMessage"),
-    }), "codex.actions.update"),
+    }),
     busy
       ? makeButton(tr("ui.tabs.codexTab.renderOverview.cancel"), () => send({ type: "abort_busy", chatId, kind: "codex" }), {
           danger: true,
@@ -827,7 +820,6 @@ function renderManage(
   ));
   const dangerRow = document.createElement("div");
   dangerRow.className = "lmb-actions";
-  lessonMark(dangerRow, "codex.manage.startover");
   dangerRow.append(
     makeButton(tr("ui.tabs.codexTab.renderManage.rebuildCodex"), async () => {
       const ok = await confirmDelete(ctx, tr("ui.tabs.codexTab.ok.rebuildTheCodex"), tr("ui.tabs.codexTab.ok.memoriaWillEraseTheCodexAnd"));
@@ -899,7 +891,7 @@ function renderCodexTile(
 
   const tile = document.createElement("div");
   tile.className = `lmb-tile lmb-codex-tile ${locked ? "locked" : `${st}${stale || needsCatchup ? " stale" : ""}`}`;
-  lessonMark(tile, `codex.tile.${def.id}`);
+  opMark(tile, `codex.tile.${def.id}`);
   tile.title = tr("ui.tabs.codexTab.renderCodexTile.clickToCycle", { tileStateLabelSt: TILE_STATE_LABEL[st], choice: (stale) ? "yes" : "no", choice2: (needsCatchup) ? "yes" : "no" });
 
   const v = document.createElement("div");
@@ -1070,7 +1062,6 @@ function renderEntities(
   send: (msg: FrontendToBackend) => void,
 ): void {
   const sec = section(tr("ui.tabs.codexTab.sec.entities"));
-  lessonMark(sec.wrap, "codex.entities");
   sec.body.appendChild(textNode(
     tr("ui.tabs.codexTab.renderEntities.clickANameToOpenItsSheet"),
     "lmb-help",
@@ -1108,7 +1099,6 @@ function renderEntities(
       const addChip = document.createElement("button");
       addChip.type = "button";
       addChip.className = "lmb-chip add";
-      if (g.key === "characters") lessonMark(addChip, "codex.entities.add");
       addChip.textContent = tr("ui.tabs.codexTab.renderEntities.value", { singular: g.singular });
       addChip.addEventListener("click", () => {
         local.addFormGroup = local.addFormGroup === g.key ? null : g.key;
@@ -1142,8 +1132,6 @@ function renderAddForm(
 ): HTMLElement {
   const row = document.createElement("div");
   row.className = "lmb-add-form";
-  // Lesson do-steps keep their spotlight on this form as it appears.
-  lessonMark(row, "codex.entities.addform");
   const input = textInput({
     value: local.addFormName,
     placeholder: tr("ui.tabs.codexTab.input.name"),
@@ -1199,8 +1187,6 @@ function renderEntityCard(
 ): HTMLElement {
   const card = document.createElement("div");
   card.className = "lmb-entity-card";
-  // Where a do-step's spotlight lands once the sheet editor closes.
-  lessonMark(card, "codex.entities.card");
   const locked = e["locked"] === true;
   const sheetState = entitySheetState(e);
   const name = document.createElement("div");
@@ -1213,8 +1199,8 @@ function renderEntityCard(
     idEl.textContent = id;
     name.appendChild(idEl);
   }
-  if (sheetState === "held") name.appendChild(lessonMark(pill(tr("ui.tabs.codexTab.renderEntityCard.notInjected"), "warn"), "codex.entities.statepill"));
-  else if (locked) name.appendChild(lessonMark(pill(tr("ui.tabs.codexTab.renderEntityCard.locked"), "warn"), "codex.entities.statepill"));
+  if (sheetState === "held") name.appendChild(pill(tr("ui.tabs.codexTab.renderEntityCard.notInjected"), "warn"));
+  else if (locked) name.appendChild(pill(tr("ui.tabs.codexTab.renderEntityCard.locked"), "warn"));
   card.appendChild(name);
 
   const kv = document.createElement("div");
@@ -1252,7 +1238,7 @@ function renderEntityCard(
       local.entityDraft = makeDraft(group, e);
       rerender();
     }, { primary: true, small: true }),
-    lessonMark(makeButton(sheetStateLabel(e), () => {
+    makeButton(sheetStateLabel(e), () => {
       const list = (cache.parsed ?? parsed)[group];
       const next = list.map((x) => {
         if (str(x["id"]) !== id) return x;
@@ -1271,7 +1257,7 @@ function renderEntityCard(
     }, {
       small: true,
       title: SHEET_STATE_TITLE[sheetState],
-    }), "codex.entities.lock"),
+    }),
     makeButton(tr("ui.tabs.codexTab.renderEntityCard.delete"), async () => {
       const ok = await confirmDelete(ctx, tr("ui.tabs.codexTab.ok.deleteEntity"), tr("ui.tabs.codexTab.ok.memoriaWillRemoveFromTheCodexReferences", { str: str(e["name"]) }));
       if (!ok) return;
@@ -1290,8 +1276,6 @@ function renderEntityForm(
 ): HTMLElement {
   const card = document.createElement("div");
   card.className = "lmb-entity-card editing";
-  // Lesson do-steps expand their spotlight onto the open sheet editor.
-  lessonMark(card, "codex.entities.editor");
   const name = document.createElement("div");
   name.className = "lmb-entity-name";
   name.textContent = draft.fields["name"] || tr("ui.tabs.codexTab.renderEntityForm.newEntity");
@@ -1675,8 +1659,6 @@ function relationFormEl(
     refListId,
     () => saveRelationDraft(draft, state, send),
   );
-  // Lesson do-steps expand their spotlight onto the open relation form.
-  lessonMark(form, "codex.rel.form");
   // Type flips rebuild the form so the member/pair fields swap.
   form.querySelector("select")?.addEventListener("change", () => rerender());
   return form;
@@ -1696,7 +1678,6 @@ function renderRelations(
 
   const viewRow = document.createElement("div");
   viewRow.className = "lmb-actions";
-  lessonMark(viewRow, "codex.rel.view");
   viewRow.append(
     makeButton(tr("ui.tabs.codexTab.renderRelations.list"), () => {
       if (local.relationsView === "list") return;
@@ -1704,23 +1685,23 @@ function renderRelations(
       local.recordDraft = null;
       rerender();
     }, { small: true }),
-    lessonMark(makeButton(tr("ui.tabs.codexTab.renderRelations.graph"), () => {
+    makeButton(tr("ui.tabs.codexTab.renderRelations.graph"), () => {
       if (local.relationsView === "graph") return;
       local.relationsView = "graph";
       // An open editor doesn't exist in graph view: leaving it live would
       // strand a form the user can no longer see the context of.
       local.recordDraft = null;
       rerender();
-    }, { small: true }), "codex.rel.graphbtn"),
+    }, { small: true }),
   );
   (viewRow.children[local.relationsView === "list" ? 0 : 1] as HTMLElement).classList.add("active");
   if (relationsOn && local.relationsView === "list") {
     const spacer = document.createElement("span");
     spacer.className = "lmb-spacer";
-    viewRow.append(spacer, lessonMark(makeButton(tr("ui.tabs.codexTab.renderRelations.relation"), () => {
+    viewRow.append(spacer, makeButton(tr("ui.tabs.codexTab.renderRelations.relation"), () => {
       local.recordDraft = relationDraftFrom(null, -1);
       rerender();
-    }, { small: true, primary: true }), "codex.rel.add"));
+    }, { small: true, primary: true }));
   }
   sec.body.appendChild(viewRow);
 
@@ -2279,7 +2260,6 @@ function renderRelationGraph(
 
   const wrap = document.createElement("div");
   wrap.className = "lmb-graph-wrap";
-  lessonMark(wrap, "codex.rel.graph");
   wrap.appendChild(svg);
   wrap.appendChild(tools);
   host.appendChild(wrap);
@@ -2376,7 +2356,6 @@ function renderTimeline(
   send: (msg: FrontendToBackend) => void,
 ): void {
   const sec = section(tr("ui.tabs.codexTab.sec.timeline"));
-  lessonMark(sec.wrap, "codex.tl");
   const nameOf = makeNameResolver(parsed);
   const refListId = ensureRefDatalist(parsed);
 
@@ -2573,7 +2552,6 @@ function renderThreads(
   send: (msg: FrontendToBackend) => void,
 ): void {
   const sec = section(tr("ui.tabs.codexTab.sec.threads"));
-  lessonMark(sec.wrap, "codex.th");
 
   const toolbar = document.createElement("div");
   toolbar.className = "lmb-actions";
@@ -2832,7 +2810,6 @@ function renderLore(
   const draft = local.recordDraft;
 
   const world = section(tr("ui.tabs.codexTab.world.worldRules"));
-  lessonMark(world.wrap, "codex.lore");
   const worldBar = document.createElement("div");
   worldBar.className = "lmb-actions";
   worldBar.appendChild(makeButton(tr("ui.tabs.codexTab.renderLore.topic"), () => {
@@ -2923,7 +2900,6 @@ function renderSecrets(
   const draft = local.recordDraft;
 
   const secrets = section(tr("ui.tabs.codexTab.secrets.whoKnowsWhat"));
-  lessonMark(secrets.wrap, "codex.secrets");
   const secretBar = document.createElement("div");
   secretBar.className = "lmb-actions";
   secretBar.appendChild(makeButton(tr("ui.tabs.codexTab.renderSecrets.secret"), () => {

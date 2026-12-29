@@ -2,9 +2,7 @@ import { t as tr } from "../../i18n";
 import type { SpindleFrontendContext } from "lumiverse-spindle-types";
 import type { FrontendState, FrontendToBackend, ProfilePatch } from "../../types";
 import type { LMBProfile } from "../../shared";
-import { codexLessonGated } from "../../shared";
-import { applyCacheLocks, cacheLocked, checkbox, lessonMark, makeSubtabs, scrollPaneTop, section } from "../components";
-import { renderCodexPaneLock } from "../lessons/seal";
+import { applyCacheLocks, cacheLocked, checkbox, makeSubtabs, opMark, scrollPaneTop, section } from "../components";
 import {
   renderSummarySettings,
   renderBehavior,
@@ -105,8 +103,6 @@ export function renderTuningTab(
           renderRegex(body, profile, patch, send);
           renderGlobalSettings(body, state, send);
           renderResetSettings(body, state, send);
-        } else if (codexLessonGated(state.lessons)) {
-          renderCodexPaneLock(body, send);
         } else {
           renderCodexSettings(body, state, profile, patch);
         }
@@ -116,7 +112,7 @@ export function renderTuningTab(
         const btn = document.createElement("button");
         btn.type = "button";
         btn.textContent = o.label;
-        lessonMark(btn, `tuning.settings.${o.key}`);
+        opMark(btn, `tuning.settings.${o.key}`);
         btn.addEventListener("click", () => {
           if (local.settingsView === o.key) return;
           local.settingsView = o.key;
@@ -162,8 +158,8 @@ function renderGlobalSettings(
     onChange: (v) => send({ type: "save_settings", patch: { contextRelief: v }, chatId: state.activeChatId }),
   }));
 
-  sec.body.appendChild(cacheLocked(lessonMark(activationControl(tr("ui.tabs.tuningTab.renderGlobalSettings.summaryRecall"), state.settings.summaryActivationMode,
-    (mode) => send({ type: "set_summary_activation", mode, chatId: state.activeChatId }), tr("ui.activationControl.activationControl.constant")), "tuning.every.constant")));
+  sec.body.appendChild(cacheLocked(activationControl(tr("ui.tabs.tuningTab.renderGlobalSettings.summaryRecall"), state.settings.summaryActivationMode,
+    (mode) => send({ type: "set_summary_activation", mode, chatId: state.activeChatId }), tr("ui.activationControl.activationControl.constant"))));
   const hint = document.createElement("div");
   hint.className = "lmb-field-hint";
   hint.textContent = tr("ui.tabs.tuningTab.renderGlobalSettings.appliesToExistingAndFutureChapterAnd");

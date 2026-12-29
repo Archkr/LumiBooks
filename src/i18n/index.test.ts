@@ -17,7 +17,7 @@ describe("locale formatting and fallback", () => {
   });
 
   test("preserves English ranges and conditional labels", () => {
-    expect(t("ui.lessons.fixture.comment.msgs", { n: 72, title: "Title", first1: 56, last1: 67 })).toBe("#72 - Title (msgs 56-67)");
+    expect(t("ui.tabs.homeTab.where.msgs", { from1: 56, to1: 67 })).toBe("msgs 56–67 · ");
     expect(t("backend.pipeline.comment.arc", { choice: "yes", sceneNumber: 4, baseComment: "Test" })).toBe("[Root] Arc #4 - Test");
     expect(t("backend.pipeline.comment.arc", { choice: "no", sceneNumber: 4, baseComment: "Test" })).toBe("Arc #4 - Test");
     expect(t("backend.codex.index.reportCodexFailure.memoriaCouldnTTheCodex", { verb: "tidy", shortErrorText: "test" })).toBe("Couldn't tidy the Codex: test");

@@ -1,6 +1,6 @@
 // Shared closed vocabulary: arbitrary DOM, errors and message payloads never cross it.
 export const UI_KINDS = ["start", "stop", "view", "click", "change", "render", "error", "rejection", "resource", "send", "receive", "timeout", "overflow"] as const;
-export const UI_VIEWS = ["startup", "home", "books", "codex", "tuning", "stuff", "lesson", "unknown"] as const;
+export const UI_VIEWS = ["startup", "home", "books", "codex", "tuning", "stuff", "unknown"] as const;
 export const UI_CODES = ["ok", "failed", "unknown", "TypeError", "ReferenceError", "RangeError", "SyntaxError", "AbortError", "TimeoutError", "Error", "state", "prompt", "closed", "stale", "button", "input", "select", "textarea", "image", "stylesheet"] as const;
 export const UI_OPERATIONS = [
   "ready", "refresh", "prompt_breakdown", "regex_scripts_page", "save_settings", "save_profile", "save_samplers", "create_profile", "delete_profile", "set_active_profile",
@@ -10,7 +10,6 @@ export const UI_OPERATIONS = [
   "accept_preview", "discard_preview", "edit_preview", "rebase_root", "rebuild_root", "detach_root", "set_message_excluded",
   "codex_update_now", "codex_read", "codex_write_file", "codex_reset", "codex_rebuild", "codex_tidy", "codex_rebuild_files", "codex_clear_stale", "codex_refresh", "codex_set_file_state", "codex_backup", "codex_restore", "codex_undo", "codex_adopt",
   "summary_export", "summary_import", "summary_import_resolve", "wipe_books", "rebuild_books", "watch_stream",
-  "lesson_patch", "lesson_complete", "lesson_reset", "lesson_seal_skip",
   "state", "state_loading", "state_error", "toast", "busy", "error", "dry_run_result", "codex_files", "codex_file_state_saved", "stream_text", "summary_transfer_status", "summary_export_data", "codex_backup_data", "codex_tools_hint",
   "subtab.profile", "subtab.settings", "subtab.prompts", "subtab.shelf", "subtab.compose", "subtab.continuity", "subtab.entities", "subtab.relations", "subtab.world", "subtab.secrets", "subtab.manage",
   "tuning.settings.books", "tuning.settings.codex", "tab.home", "tab.books", "tab.codex", "tab.tuning", "tab.stuff",

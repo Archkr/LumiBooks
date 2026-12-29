@@ -90,9 +90,9 @@ export function observeUiDiagnostics(log: UiDiagnostics, source: string): () => 
     && !!target.closest(".lmb-root, .lmb-preview-overlay, .lmb-modal-form, .lmb-toast-stack");
   const interaction = (event: Event) => {
     if (!owned(event.target)) return;
-    const control = event.target.closest("button, input, select, textarea, [role=button], [data-lesson]");
+    const control = event.target.closest("button, input, select, textarea, [role=button], [data-ui-op]");
     if (!control) return;
-    const op = control.closest<HTMLElement>("[data-lesson]")?.dataset.lesson;
+    const op = control.closest<HTMLElement>("[data-ui-op]")?.dataset.uiOp;
     log.record(event.type === "click" ? "click" : "change", {
       code: control.tagName.toLowerCase() as UiDiagnostic["code"], op: op as UiDiagnostic["op"],
     });

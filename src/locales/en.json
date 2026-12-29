@@ -11,17 +11,17 @@
     "wrongHistory": "The original messages do not match this chat. Import the chat into Lumiverse first, then choose its matching entry.",
     "exists": "This chat already has all the saved memory types in the file. Existing data was left in place.",
     "transferred": "Imported {count} summaries and {codex} Codex files. Existing memory was left in place.",
-    "prefsDone": "Restored profiles, preferences and lessons. Check the connection and RegEx selections on this device.",
+    "prefsDone": "Restored profiles and preferences. Check the connection and RegEx selections on this device.",
     "transferBusy": "Transferring LumiBooks data…",
     "transfer": "Move to another installation",
     "takeAll": "Export all chats",
     "takeChat": "Export this chat",
     "readArchive": "Open transfer file",
-    "takePrefs": "Restore settings and lessons",
+    "takePrefs": "Restore settings",
     "restoreChat": "Restore into this chat",
-    "replacePrefs": "Replace this account’s LumiBooks settings, profiles, custom prompts and lesson progress with the file’s contents? Export your current settings first.",
+    "replacePrefs": "Replace this account’s LumiBooks settings, profiles and custom prompts with the file’s contents? Export your current settings first.",
     "fillChat": "Restore missing Books and Codex data into this chat? The original messages must match. Existing collections are skipped.",
-    "transferHelp": "Export active summaries, Codex records, settings, prompts and lessons. Transfer your chats separately in Lumiverse first. Open this file in each matching chat to restore it. The file contains private story text. Keep it safe.",
+    "transferHelp": "Export active summaries, Codex records, settings and prompts. Transfer your chats separately in Lumiverse first. Open this file in each matching chat to restore it. The file contains private story text. Keep it safe.",
     "oversize": "This section exceeds the host transfer limit. Use the separate Books or Codex export.",
     "source": "Source chat",
     "partial": "Transfer stopped. Some data may already have been saved. Check the shelf and Codex before retrying.",
@@ -32,7 +32,7 @@
     "books": "Books only",
     "codex": "Codex only",
     "off": "Off",
-    "priority": "Chat overrides character. Character overrides the profile. The main switch and lesson requirements still apply. Other chats update when opened.",
+    "priority": "Chat overrides character. Character overrides the profile. The main switch still applies. Other chats update when opened.",
     "chat": "This chat",
     "character": "This character",
     "paused": "A memory feature is off here. Check the chat and character settings under Home → Actions.",
@@ -393,7 +393,6 @@
         "memoriaRebuiltOntoInheritedMemorAndIs": "Added {count} inherited memor{count, plural, one {y} other {ies}}. Re-summarizing this chat.",
         "memoriaWillLeaveMessageUntouched": "Excluded {length} message{length, plural, one {} other {s}} from compression",
         "memoriaWillCompressMessageAgain": "Allowed compression for {length} message{length, plural, one {} other {s}}",
-        "memoriaTeachesTheCodexBeforeSheOpens": "Memoria teaches the Codex before she opens it, take her lesson first",
         "enableTheCodexInTuningFirst": "Enable the Codex in Tuning first",
         "acceptingCurrentCodexRecords": "Accepting current Codex records",
         "clearStaleTags": "clear stale tags",
@@ -466,14 +465,6 @@
       "buildInjection": {
         "memoriaCouldnTReadTheChatAnd": "Couldn''t read the chat. Summary injection skipped.",
         "memoriaCouldnTFindTheChatHistory": "Chat history wasn''t found in the prompt. Summary injection skipped."
-      }
-    },
-    "lessons": {
-      "loadFromDisk": {
-        "memoriaCouldnTReadHerLessonRegister": "Memoria couldn''t read her lesson register and unsealed the archive: {describeError}"
-      },
-      "mutateLessons": {
-        "memoriaCouldnTReadHerLessonRegister": "Memoria couldn''t read her lesson register so this change is not saved to disk yet"
       }
     },
     "memoria": {
@@ -842,7 +833,6 @@
       "filedMessageChanged": "That message is already filed, so this change will break the cache on a later update.",
       "codexMissedThisWindow": "The Codex missed this window and will catch up on the next one.",
       "windowFailed": "Cache Friendly update failed with {error}.",
-      "finishCodexCourse": "Finish the Codex course before you turn on Cache Friendly mode.",
       "needsLumiCache": "Cache Friendly mode needs the LumiCache extension to be enabled.",
       "enabledCost": "Cache Friendly mode is on, and the next update may also catch up older messages and move relations into entities.",
       "enabledNoCodex": "Cache Friendly mode is on, and the next update may also catch up older messages.",
@@ -971,12 +961,6 @@
     "codexBookNameFor": {
       "codexDoNotEdit": "{worldBookNamePrefix} Codex - {suffix}"
     },
-    "lessonGradeLabel": {
-      "gilded": "Gilded",
-      "silver": "Silver",
-      "bronze": "Bronze",
-      "apprentice": "Apprentice"
-    },
     "summaryKindTag": "{kind, select, chapter {CHAPTER} arc {ARC} volume {VOLUME} series {SERIES} saga {SAGA} library {LIBRARY} universe {UNIVERSE} codex {Codex} other {{kind}}}"
   },
   "ui": {
@@ -1005,9 +989,6 @@
       }
     },
     "app": {
-      "lessonSync": {
-        "pending": "Saving tutorial progress… It will retry automatically if the connection drops."
-      },
       "tab": {
         "lumiBooks": "LumiBooks",
         "books": "Books",
@@ -1062,628 +1043,6 @@
     "continuity": {
       "sec": {
         "continuityRoot": "Continuity (root)"
-      }
-    },
-    "lessons": {
-      "contentBooks": {
-        "courseBooks": {
-          "theLibrarianSPrimer": "The Librarian''s Primer",
-          "whyMemoriaExists": "Why Memoria exists",
-          "goodMorningWhyDoIExistAs": "GOOD MORNING!! Why do I exist? As you roleplay, you''ll notice that chats that are very large can''t fit in model''s context. Old messages get clipped out, and your model will soon forget important information. How do we fix that?",
-          "beholdMeITakeYourOlderMessages": "BEHOLD, ME. I take your older messages, and compact chunks of them them into summaries called chapters. When there are too many summaries, I compact them into arcs, and then volumes. Each summary is injected in place of the messages it replaces, so your chat history timeline is preserved!",
-          "compactedMessagesAreHiddenSoYourLlm": "Compacted messages are hidden so your LLM reads my compact summary instead. And if you delete a chapter, the messages that it once hid unhide again.",
-          "afterICompactMessagesOfRange1": "After I compact messages of range 1-18 into a chapter, what does the LLM model see for that range?",
-          "bothTheSummaryAndTheOriginalMessages": "Both the summary and the original messages",
-          "nothingItSForgotten": "Nothing, it''s forgotten!",
-          "theChapterSummariesThereInstead": "The chapter summaries there instead",
-          "aLorebookEntryInTheWorldInfo": "A lorebook entry in the world-info section of the prompt",
-          "theSummariesReplaceTheMessagesInPlace": "The summaries replace the messages in place :)",
-          "theFirstFiling": "The first filing",
-          "thisIsAPracticeChatIMade": "This is a practice chat I made just for teaching you 😾. These highlighted buttons are my quick actions.",
-          "thisPracticeStoryHasPlentyOfOld": "This practice story has plenty of old messages ready to compact into summaries. Press the File chapter button and watch what happens.",
-          "boomTheStoryIsNowMoreCompact": "BOOM💣. The story is now more compact, the new summary chapter is on my shelf, and this colored bar changed shape, because those messages now exist as a summary.",
-          "importantThereSAutomationTooNowYou": "IMPORTANT. There''s automation too! Now you may ask the very important question of: when do I summarize on my own?? And I''ll graciously answer that very important question! That depends on exactly about TWO 2️⃣ settings. Consider: Uncompressed messages are large, but hold detailed info so we don''t want to compress them right away right? Therefore, first setting is what I call the \"lag\", 65 by default. This represents the number of most recent messages we leave uncompressed always! 🗿",
-          "theSecondSettingIsTheWindowWe": "The second setting is the \"window\" 🪟. We don''t want to summarize every single message individually, instead we probably want to summarize like, 20, into one chapter! Turns out 20 is the default, what a coincidence! Once 20 old messages have piled up behind your lag, these two \"pills\" both say \"ready\", and I begin summarizing a chapter!",
-          "theDefaultValuesAreMadeFor200k": "The default values are made for 200k context chats. Adjust the lag and window to your liking, depending on your context, and your message size. But I do reccomend keeping context at 200k. Unless you''re living in 2028 when LLMs are long context GODS (presumably).",
-          "fileAllFilesChaptersUntilTheLag": "\"File all\" files chapters until the lag is reached. Bind arc takes my oldest chapters and compresses them into one smaller summary called an arc. When work is waiting to be done, a little pill appears here telling you how much.",
-          "everythingIFileIsStoredInA": "Everything I file is stored in a lorebook created just for this chat, named after it. It appears the first time a chapter is filed.",
-          "normallyYouNeverNeedTheseButtonsWith": "Normally you never need these buttons with automation on, I do all of this myself after each message. If a button looks dead, the small text under it says why, usually that I''m busy or you switched me off >:(",
-          "70OldMessagesLag65Window18": "50 old messages · lag 40 · window 20",
-          "thesePillsSayLagReadyButWindow": "These pills say lag ready but window building, and I''m not filing. Why not?",
-          "theLagHasNotFilledUpYet": "The lag has not filled up yet",
-          "theChatHasNoLorebookYet": "The chat has no lorebook yet",
-          "70MessagesMinusThe65ProtectedBy": "50 messages minus the 40 protected by the lag leaves only 10, and a chapter needs 20",
-          "aChapterCanOnlyBeFiledAfter": "A chapter can only be filed after an arc exists",
-          "theWindowOnlyCountsMessagesOlderThan": "The window only counts messages older than the lag. 50 minus 40 is 10, short of 20. This is also when I''d notify you that your story needs more messages if you click file~",
-          "theDesk": "The desk",
-          "thisColoredBarIsTheSpineA": "This colored bar is the spine, a map of your whole chat. Each block is a stretch of story, sized by how much prompt it costs. The pale block at the front is the Codex, that''s my second course (it''s really cool).",
-          "clickAnyColoredBlockAndILl": "Click any colored block and I''ll jump you straight to that chapter or arc on my shelf 🐰. Handy when you want to check what I wrote about a scene.",
-          "theListUnderItShowsTheSame": "The list under it shows the same picture in numbers: what my volumes, arcs, and chapters cost, plus the recent messages I haven''t touched yet.",
-          "theseTilesAreTheQuickSummaryFiled": "These tiles are the quick summary. Filed is how much of the chat I''ve compacted. Tail is the recent part I haven''t. Shelf counts everything I''ve made. The Codex tile belongs to my second course 🥷.",
-          "thePromptPanelShowsThePromptBreakdown": "The Prompt panel shows the prompt breakdown your last generation sent, split into groups. Simulate... simulates your next prompt (what a surprise). And if the prompt goes past 90% of the model''s limit, I warn you here. Bad things happen if you go past 100%... trust me 🤞",
-          "iWroteTooMuchThePreviousStep": "I wrote too much the previous step, so I''m continuing here. If you''re approaching 100%, turn down the lag! Anyways. While I write, a row like this appears. If you''re a creep 👾, watch lets you read my raw output live, thoughts included.",
-          "ifIFailEvenAfterRetryingThis": "If I fail even after retrying, this red box shows an error. Please read it.",
-          "arc154Msgs08kTokens": "ARC 1 · 54 msgs → 0.8k tokens",
-          "lookAtTheSpineTheArcBlock": "Look at the spine. The arc block at the far left covers 54 messages but is drawn as a thin sliver, while the uncompressed tail at the end takes most of the bar. Why?",
-          "witnessThePowerOfLumibooks": "WITNESS THE POWER OF LUMIBOOKS",
-          "newerStoryIsAlwaysDrawnBigger": "Newer story is always drawn bigger",
-          "theArcLostMostOfItsMessages": "The arc lost most of its messages",
-          "theBarShowsTimePassingNotSize": "The bar shows time passing, not size",
-          "theSpineIsACostMapThin": "The spine is a cost map. Thin blocks mean my awesome compression technology is working, the fat block are the uncompressed messages.",
-          "compressionIsRunningYetYourPromptIs": "Compression is running, yet your prompt is still huge. Which number here explains it?",
-          "theTailRecentMessagesAreUncompressedUntil": "The Tail, recent messages are uncompressed until they pass the lag+window",
-          "theFiledTileFilingGrowsThePrompt": "The Filed tile, filing grows the prompt",
-          "theShelfTileTooManyChapters": "The Shelf tile, too many chapters",
-          "theCodexTileEvenThoughYouDon": "The Codex tile, even though you don''t know what it is yet 🤥",
-          "theUncompressedTailIsUsuallyTheFat": "The uncompressed tail is usually the fat part of the prompt. If it doesn''t fit your context, lower the lag so I file closer to the present.",
-          "theShelf": "The Shelf",
-          "everythingIFileEndsUpOnMy": "Everything I file ends up on my Shelf. Let''s visit it. Tap the Books tab.",
-          "myShelf": "My shelf.",
-          "witnessMyShelfEverythingIVeFiled": "Witness my Shelf 😈. Everything I''ve filed for this chat lives here, sorted into volumes, arcs, and chapters.",
-          "entriesOpenWithAClickTapThe": "Entries open with a click. Tap the chapter called The Captain Asks Questions.",
-          "thereSTheWholeRecord": "There''s the whole record.",
-          "youLlSeeItsSizeBeforeAnd": "You''ll see its size before and after compacting, my little note, and four buttons. Edit rewrites the text. Regenerate throws the summary away and writes it again from the same messages. Release turns it into a normal lorebook entry that I stop managing. Delete removes it. Boring stuff 💤",
-          "fadedEntriesMeansAnArcOrVolume": "Faded entries means an arc or volume replaced them, like how chapters replace messages. Delete the arc and its chapters unhide again.",
-          "importantTheGhostTagMarksAChapter": "🚩IMPORTANT🚩 The GHOST tag marks a chapter I prepared early for Codex, but I don''t actually inject it or use it in the summaries yet until it passes the lag. My Codex course explains those. If you ask about this on Discord I will kill you.",
-          "youDeleteAnArcThatWasMade": "You delete an arc that was made from 3 chapters. What happens?",
-          "the3ChaptersUnhideAndInjectAgain": "The 3 chapters unhide and inject again, and the messages stay hidden",
-          "theChaptersAndAllTheirMessagesReturn": "The chapters and all their messages return to the prompt",
-          "the3ChaptersAreDeletedAlongWith": "The 3 chapters are deleted along with the arc",
-          "prolixTakesAShit": "Prolix takes a shit",
-          "deletingATierHandsTheJobBack": "Deleting a tier hands the job back down to the one below. The messages themselves only return when nothing covers them at all.",
-          "halfTheChaptersHereAreFadedAnd": "Half the chapters here are faded and labeled superseded. Did something break?",
-          "noAnArcReplacedThemTheyStay": "No, an arc replaced them, they stay stored while the arc speaks for those scenes",
-          "yesTheyFailedToSave": "Yes, they failed to save",
-          "yesTheirMessagesWereDeleted": "Yes, their messages were deleted",
-          "theyWereAccidentallyExcluded": "They were accidentally excluded",
-          "supersededIsNormalHousekeepingAfterAnArc": "Superseded is normal housekeeping after an arc binds. Delete the arc and those chapters wake up again.",
-          "whichOfTheseButtonsActuallyCallsThe": "Which of these buttons actually calls the AI model?",
-          "regenerate": "Regenerate",
-          "delete": "Delete",
-          "release": "Release",
-          "exclude": "Exclude",
-          "value": "🐌",
-          "composeManualControl": "Compose, manual control",
-          "anywayManualControlsNext": "Anyway. Manual controls next!",
-          "ready": "Ready?",
-          "theComposeTabIsManualModeFilter": "The Compose tab is manual mode. Filter or search these messages, tick the boxes, and shift-click (or long-press on a phone) to grab a whole range. A ✓ means already filed, a ⊘ means excluded.",
-          "compressFilesWhatYouSelectedIntoA": "Compress files what you selected into a chapter. Wow no way!",
-          "excludeProtectsMessagesFromMeCompletelyPerfect": "Exclude protects messages from me completely. Perfect for OOC notes or instructions that must stay word-for-word.",
-          "furtherDownYouCanPickChaptersTo": "Further down you can pick chapters to bind into an arc, and arcs to press into a volume. Volumes are the strongest compression. If you need more, you probably don''t.",
-          "whenIsExcludeTheRightToolInstead": "When is Exclude the right tool, instead of Delete?",
-          "whenAMessageMustStayInThe": "When a message must stay in the prompt word-for-word and never be summarized",
-          "whenYouWantAMessageGoneFrom": "When you want a message gone from the chat",
-          "whenAChapterCameOutBadly": "When a chapter came out badly",
-          "whenYouWishToDeceiveYourEnemy": "When you wish to deceive your enemy, and therefore, must deceive yourself 🐉",
-          "excludeKeepsTheMessageFromCompressionDelete": "Exclude keeps the message from compression. Delete removes it from the chat.",
-          "continuityAndRepair": "Continuity and repair",
-          "oneMoreIPromiseTapAdvanced": "ONE MORE I PROMISE. Tap Advanced.",
-          "theContinuityDesk": "The continuity desk.",
-          "continuityLetsANewChatInheritAn": "Continuity lets a new chat inherit an old chat''s memories. Rebase copies another chat''s chapters and arcs in as a frozen prologue, marked [Root], injected before your first message.",
-          "rebuildFromDeletesThisChatSOwn": "\"Rebuild from\"  deletes this chat''s own memories first, then starts over on top of the inherited ones. Detach removes inherited memories again. And if you branch a chat, the new branch inherits this.",
-          "maintenanceFixesThingsWhenTheShelfAnd": "Maintenance fixes things when the shelf and the chat disagree. Resync visibility unhides any message whose chapter no longer exists and re-hides the rest properly. Rebuild books wipes my work and re-summarizes the whole chat. Wipe books just wipes.",
-          "someRepairsIHandleMyselfDeleteOne": "Some repairs I handle myself. Delete one of my entries in the Lorebook drawer and I notice, unhide its messages, and toast you about it. If a chat''s lorebook link ever breaks, I try and re-link it. So don''t fuck with me >:)",
-          "youStartASequelChatItsShelf": "You start a sequel chat. Its shelf is empty, and you pick the old chat as a source. Rebase or Rebuild?",
-          "rebaseDuh": "Rebase, duh?",
-          "rebuildItIsAlwaysTheSaferOption": "Rebuild, it is always the safer option",
-          "neitherCopyTheEntriesOverByHand": "Neither, copy the entries over by hand like force of nature",
-          "detachFirstThenRebuild": "Detach first, then Rebuild",
-          "rebaseIsForFreshChatsRebuildIs": "Rebase is for fresh chats. Rebuild is for chats that already have their own memories that need replacing.",
-          "tuningThePress": "Tuning the press",
-          "okThisIsActuallyTheLastPart": "Ok this is ACTUALLY the last part. Tap the Tuning tab.",
-          "myDials": "My dials.",
-          "everythingIDoIsControlledByA": "Everything I do is controlled by a profile, and the active profile applies to all of your chats at once. The Extension checkbox is my master switch, off means I do nothing anywhere.",
-          "rightBelowSitsMyWritingDeskWhich": "Right below sits my writing desk: which AI connection I write with, plus my sampler settings. Empty sampler fields fall back to my summarizing defaults, temperature 0.4 among them. The big toggle up top switches to the Codex''s own connection and samplers, that''s my second course.",
-          "nextRoomTapSettings": "Next room. Tap Settings.",
-          "thePressRoom": "The press room.",
-          "thisIsThatWindowThingITold": "This is that window thing I told you about earlier! Change it here.",
-          "arcsCanBuildAutomaticallyAfterEnoughChapters": "Arcs can build automatically after enough chapters pile up, just like how chapters build after enough messages pile up.",
-          "andThisIsTheAutomationSettingI": "And this is the automation setting I talked about earlier too! Codex has its own, but do my second, shorter course for that one.",
-          "contextIsJustHowManyPreviousChapters": "Context is just how many previous chapters I read each time for, well, context. Some other boring stuff...",
-          "windowTokens18": "Window · tokens · 20",
-          "youSwitchTheWindowUnitFromMessages": "You switch the window unit from messages to tokens, but leave the value at 20. What did you just ask me for?",
-          "chaptersOfAbout18MessagesSameAs": "Chapters of about 20 messages, same as before",
-          "idk": "Idk",
-          "youAskedMeToConvert18Messages": "You asked me to convert 20 messages into tokens",
-          "chaptersWillAutomaticallyFileAfterOnly18": "Chapters will automatically file after only ~20 tokens of story, about one sentence each. Uh oh. ",
-          "theUnitChangesWhatTheNumberMeans": "The unit changes what the number means. Tokens are little word-pieces, one message is hundreds of them, so token windows want values in the thousands",
-          "lag10Messages": "Lag · 10 messages",
-          "youLowerTheLagFrom65Down": "You lower the lag from 40 down to 10. What changes?",
-          "iStartSummarizingMuchCloserToThe": "I start summarizing much closer to the present, only your 10 newest messages stay untouched",
-          "chaptersGetBigger": "Chapters get bigger",
-          "nothingUntilTheWindowAlsoChanges": "Nothing until the window also changes",
-          "iGoBackAndReSummarizeOld": "I go back and re-summarize old chapters",
-          "aSmallLagSavesMoreSpaceBut": "A small lag saves more space but summarizes your recent scenes sooner. Keep it just big enough for quality writing without hallucination.",
-          "window40TargetPercent4": "Window · 40 · Target percent · 4",
-          "youSetTheWindowTo40And": "You set the window to 40 and Target percent to 4% (defaults are 20 and 15%). What do your chapters become?",
-          "chaptersBecomeSmallerAndTheyCover40": "Chapters become smaller, and they cover 40 messages each.",
-          "chaptersBecomeSmallerAndMoreFrequent": "Chapters become smaller and more frequent",
-          "theSameTheRatioOnlyAffectsArcs": "The same, the ratio only affects arcs",
-          "unchangedUntilTheLagChangesToo": "Unchanged until the lag changes too",
-          "theWindowIsWhatGoesInThe": "The window is what goes in, the ratio is what comes out. 4% is wayy to aggresive compression, but it''s up to you in the end!",
-          "andTheLastPartOfTheSettings": "And the last part of the settings, tap Prompts.",
-          "myInstructions": "My instructions.",
-          "thePromptsPaneHoldsMyInstructionsFour": "The Prompts pane holds my instructions. Four built-in chapter styles, or duplicate one and edit it, or import your old STMB presets. Dry run shows the exact final prompt I would send, without spending a single token.",
-          "memoriaCouldnTFileTheChapterThe": "Couldn''t create chapter: The model didn''t return valid JSON",
-          "everyOneOfMyChaptersFailsLike": "Every one of my chapters fails like this, even after retries. The most likely fix?",
-          "giveMeAStrongerModelOrA": "Give me a stronger model or a different connection",
-          "raiseTheLag": "Raise the lag",
-          "turnOffMessageHiding": "Turn off message hiding",
-          "lowerTheRetryCount": "Lower the retry count",
-          "retriesCannotFixAModelThatKeeps": "Retries cannot fix a model that keeps writing broken JSON. Also check that custom prompts or regex scripts are not mangling my output.",
-          "finalFuckingLee": "Final Fucking Lee",
-          "practiceIsOverThisIsYourReal": "Practice is over. This is your REAL ui.",
-          "ifYourChatAlreadyHasEnoughStory": "If your chat already has enough story, press File chapter for real and watch me work. If not, skip this, I''ll start on my own once it does.",
-          "aRealChapterFiledByYourOwn": "A real chapter, filed by your own hand!",
-          "myAutomationSwitchLivesInTuningTap": "My automation switch lives in Tuning. Tap the Tuning tab, then Settings.",
-          "thereSTheSwitch": "There''s the switch.",
-          "turnRunAutomationOnAndILl": "Turn Run automation on, and I''ll handle the filing myself after every message from now on.",
-          "automationIsOnILlTakeIt": "Automation is on. I''ll take it from here!",
-          "wellDoneMousepadHasLetMeKnow": "Well done! Mousepad has let me know, that they want to tell me to tell you that they are very proud of you for getting through this 🏆. Sign and take your diploma! The shorter Codex course is waiting whenever you''re curious :)"
-        }
-      },
-      "contentCodex": {
-        "courseCodex": {
-          "theArchivistSCodex": "The Archivist''s Codex",
-          "whyACodex": "Why a Codex",
-          "summaryChaptersAreAGoodOutlineBut": "Summary chapters are a good outline. But if you compress a story enough you''ll start losing information, like secrets, location details, and specific object info. This means that somehow, we must separately track the important parts of the story as we compress it.",
-          "beholdTheKnowledgeCodexLetSWalk": "BEHOLD the Knowledge Codex 😎. Let''s walk though a practice one for a little murder mystery to help you understand it. Tap the Codex tab up top.",
-          "thereItIs": "There it is.",
-          "eightRecordsMakeTheCodexCharactersLocations": "Eight records make the Codex: characters, locations, things, relations, a timeline, story threads, world rules, and secrets. A small agent reads your new messages on a schedule and updates it all 💪. Each record becomes a lorebook entry. Timeline and threads stay constant; the others use Keywords by default. In Tuning → Settings → Codex, choose Always, Vector + keywords, or Vector only for different recall. Vector only also makes Timeline and Threads retrievable and has no keyword fallback. Vector recall needs embeddings set up in Lumiverse.",
-          "yourCharacterCardSaysEliasHasA": "Your character card says Elias has a scar. It never comes up in the story, and the Codex never records it. Is that a bug?",
-          "noTheCodexOnlyRecordsWhatThe": "No. The Codex only records what the story itself mentions",
-          "yesTheCodexShouldCopyEverythingFrom": "Yes, the Codex should copy everything from the card",
-          "theCardHasToBeImportedInto": "The card has to be imported into the Codex first",
-          "theCodexOnlyTracksCharactersYouAdd": "The Codex only tracks characters you add by hand",
-          "iReadYourLoreAsReferenceFor": "I read your lore as reference for names and spellings, but copying it in would be duplicating information.",
-          "readingTheCodex": "Reading the Codex",
-          "theLineUpTopIsMyLedger": "The line up top is my ledger. It tells you whether a Codex exists, how many new messages I haven''t read yet, and when I last ran.",
-          "theseAreTheEverydayActionsUpdateNow": "These are the everyday actions. Update now makes me read everything up to your newest message, tidy makes the Codex smaller, and undo reverts my last change. Rebuild and Wipe live in the Manage tab, along with import and export.",
-          "everyTileIsOneRecordItsCount": "Every tile is one record, its count, and token usage. These tiles are also buttons. Click the Relations tile once.",
-          "dashedMeansNotInjectedButStillUpdated": "Dashed means not injected but still updated. A second click freezes updates completely, a third turns it back on. Try clicking it more if you want.🖱️🖱️🖱️🖱️",
-          "youFrozeRelations40MessagesAgoAnd": "You froze Relations 40 messages ago and it now says stale. What happens when you re-enable it?",
-          "itSMarkedAsNeedingACatch": "It''s marked as needing a catch-up. A refresh does that from the summaries and recent messages",
-          "theGapFillsInAutomaticallyOnThe": "The gap fills in automatically on the next normal update",
-          "nothingCanRecoverTheMissedEventsExcept": "Nothing can recover the missed events except a full rebuild",
-          "tidyItTidyingReReadsTheMissed": "Tidy it, tidying re-reads the missed messages",
-          "myReadingPositionIsAlreadyPastThose": "My reading position is already past those messages, so normal updates wont fix it. The Overview offers a one-pass catch-up for re-enabled records.",
-          "rebuildCodexAndWipeCodexBothErase": "Rebuild Codex and Wipe Codex both erase everything. What is actually different afterward?",
-          "wipeHelpsLumiAgentWipeHerAss": "Wipe helps LumiAgent wipe her ass.",
-          "rebuildKeepsYourEntriesAndOnlyRewrites": "Rebuild keeps your entries and only rewrites the stale ones",
-          "wipeAlsoDeletesYourChaptersAndArcs": "Wipe also deletes your chapters and arcs",
-          "rebuildKeepsYourTileSettingsAndRemakes": "Rebuild keeps your tile settings and remakes the Codex from scratch, whereas wipe destroys it all.",
-          "bothEraseTheRecordsAndMyReading": "Both erase the records and my reading position. The difference is when the re-reading happens and whether your tile switches survive.",
-          "theRecordsHandsOn": "The records, hands on",
-          "tapEntitiesAndBehold": "Tap Entities and behold...",
-          "thePeoplePlacesAndThings": "The people, places, and things! 🌎",
-          "everyChipIsAnEntityClickOne": "Every \"chip\" is an entity. Click one to open its sheet. Poke around as much as you like.",
-          "iAddAndUpdateAllOfThese": "I add and update all of these myself as the story goes, you never have to! But you can, if I ever write something strange, and it''s a good way to learn the interface now. Try it: click the + character chip, type a name, Mousepad maybe, then press Save on the sheet.",
-          "savedYourEditsAreCanonNowI": "Saved. Your edits are canon now, I read them as truth and build on them.",
-          "charElias": "char:elias",
-          "theStoryHasMovedOnEliasIsn": "The story has moved on, Elias isn''t hiding anymore, but his sheet still says \"hiding in the tannery loft\". What''s happening?",
-          "theAgentHasnTReadThatFar": "The agent hasn''t read that far yet. It catches up on its own.",
-          "theCodexIsBrokenDeleteTheExtension": "The Codex is broken, delete the extension",
-          "sheetsNeverChangeOnceWritten": "Sheets never change once written",
-          "youHaveToDeleteEliasAndRe": "You have to delete Elias and re-add him",
-          "theCodexUpdatesOnAScheduleSo": "The Codex updates on a schedule, so it can trail the story by a few messages. Hand edits are safe and treated as if I wrote them.",
-          "charCaptain": "char:captain",
-          "considerTheCaptainLetSSayThat": "Consider the Captain. Let''s say that his character card describes him well. This means I don''t need him in the Codex as well. See here how it says locked after 1 click? That''s bad! I won''t write to his sheet, but right now it still is added to prompts :(. Click the button one more time.",
-          "greatHeIsNoLongerUpdatedOr": "Great, he is no longer updated OR injected into the prompt. You can do this to entries or entry sub-sections too!",
-          "letSExploreTheWorldWideWeb": "Let''s explore the world wide web. Tap Relations.",
-          "thisIsTheListView": "This is the list view.",
-          "iCreateTheseAndKeepTheseUpdated": "I create these and keep these updated on my own too, but again, we can edit them manually too. Let''s try it so you can see the fields. Press + Relation, connect your new character to someone. The From and To boxes suggest ids as you type. Give it a kind, like owes, and a short state, then Save.",
-          "recorded": "Recorded!",
-          "youJustAddedARelationByHand": "You just added a relation by hand. Will my agent overwrite or delete your work on its next pass?",
-          "noYourEditsBecomePartOfThe": "No. Your edits become part of the record, the agent builds on them and only rewrites what the story contradicts",
-          "yesTheAgentRewritesEverythingFromScratch": "Yes, the agent rewrites everything from scratch each pass",
-          "yesUnlessYouFreezeTheRelationsTile": "Yes, unless you freeze the Relations tile first",
-          "handEditsOnlySurviveWhileTheRelations": "Hand edits only survive while the relations table is off",
-          "theAgentAlwaysStartsFromTheCurrent": "The agent always starts from the current records, so your corrections are canon it preserves. Freezing is only for stopping updates entirely.",
-          "tapGraph": "Tap Graph.",
-          "thereSYourWebARealStory": "There''s your web. A real story will look much more complex.",
-          "thisIsTheWebForThisSmall": "This is the web for this small demo. If you tap a line, the relationship description will be under the graph, tap a diamond to open that entity''s sheet, and drag nodes around freely. The remaining panes hold the rest of the Codex: Timeline keeps dated events, Threads tracks open storylines, Lore holds world rules, and Secrets holds the who-knows-what. Browse them any time.",
-          "theAgentAndItsDials": "The agent and its dials",
-          "lastStopMyRulesOpenTheTuning": "Last stop, my rules. Open the Tuning tab, its Settings pane, then the Codex side.",
-          "myDials": "My dials.",
-          "myCodexSettingsLiveHereByDefault": "My Codex settings live here. By default, I lag by 6 messages, then read 20 per update.",
-          "codexLag65": "Codex lag · 40",
-          "youRaiseTheCodexLagFrom6": "You raise the Codex lag from 6 up to 40, same as the chapter lag. What changes?",
-          "theCodexAlwaysRuns65MessagesBehind": "The Codex always runs ~40 messages behind, which may be too far behind for what you want!",
-          "nothingTheLagOnlyAffectsChapters": "Nothing, the lag only affects chapters",
-          "theCodexGetsCheaperWithNoDownside": "The Codex gets cheaper with no downside",
-          "theAgentRunsMoreOften": "The agent runs more often",
-          "chaptersActAsReplacementsOfOldMessages": "Chapters act as replacements of old messages, where the Codex is a snapshot of the truth of the chat. It may be a good idea to keep it closer to the present.",
-          "twoMoreThingsRelationsTableOffMoves": "Two more things. Relations table off moves connections onto each sheet as short notes, an easier format for weaker models. Extra context mode has me write chapters early as ghosts so I can use them as small context snippets. My own model connection and samplers live on the Connection pane, behind its Codex toggle, and Use tool calls lives there too for providers that support tools.",
-          "oneMoreThingEditAnyRecordWhenever": "One more thing! Edit any record whenever you like, and if you edit or delete an old message that was Codex-recorded, my next run notices, rewinds, and corrects the Codex.",
-          "memoriaCouldnTUpdateTheCodexThe": "Couldn''t update the Codex: The Codex agent didn''t call tools.",
-          "everyCodexRunFailsWithThisWhat": "Every Codex run fails with this. What is the most likely cause?",
-          "theCodexModelCannotMakeToolCalls": "The Codex model cannot make tool calls, pick one that can under Codex connection",
-          "theChatIsTooLong": "The chat is too long",
-          "aCodexFileIsCorrupted": "A Codex file is corrupted",
-          "theRelationsTableIsOff": "The Relations table is off",
-          "withUseToolCallsOnTheAgent": "With Use tool calls on, the agent writes its records through tool calls, and a model that can only write prose cannot keep the Codex that way. Turning it back off (Connection pane, Codex toggle) returns me to JSON mode, which works on every connection.",
-          "withExtraContextModeOnAChapter": "With extra context mode on, a chapter shows up on your Shelf tagged GHOST, and it isn''t in the prompt. Is something wrong?",
-          "noItSAChapterWrittenEarly": "No. It''s a chapter written early to feed the Codex, but isn''t used before summary lag!",
-          "pleaseReadThisOneCarefullyOrMousepad": "PLEASE READ THIS ONE CAREFULLY OR MOUSEPAD WILL BE MAD",
-          "yesItSCorruptedDeleteItAnd": "Yes, it''s corrupted, delete it and resync",
-          "itSADraftWaitingForYour": "It''s a draft waiting for your approval",
-          "ghostsGiveTheCodexContextEarlyAnd": "Ghosts give the Codex context early, and are eventually turned into real summaries later down the line. ",
-          "openingCeremony": "Opening ceremony",
-          "practiceIsOverThisIsYourReal": "Practice is over, this is your real archive. Walk to your own Codex pane: the Tuning tab, then Settings, then its Codex side.",
-          "alreadyThereGood": "Already there. Good.",
-          "flipEnableCodexOnTheDefaultSettings": "Flip Enable Codex on. The default settings below suit most chats.",
-          "enabledFromNowOnIKeepYour": "Enabled! From now on I keep your Codex current after every message.",
-          "homeHasAnUpdateCodexButtonNow": "Home has an Update Codex button now. Let''s go find it. Tap Home.",
-          "pressItAndILlReadThis": "Press it and I''ll read this chat right away, or skip and I''ll do it later!",
-          "readingWatchTheBusyRowOnHome": "Reading! Watch the busy row on Home if you want to see me think.",
-          "thatSAllGoForthAndMake": "That''s all, go forth and make some awesome stories!✨"
-        }
-      },
-      "diagrams": {
-        "diagramRot": {
-          "theContextWindow": "the context window"
-        },
-        "caption": {
-          "newTurnsPushInTheOldestGet": "new turns push in, the oldest get clipped out",
-          "thePlotSurvivesTheStructuredFactsThin": "the plot survives, the structured facts thin out"
-        },
-        "diagramFold": {
-          "yourChatHistory": "your chat history"
-        },
-        "states": {
-          "oldMessagesPileUp": "old messages pile up…",
-          "ch1": "CH 1",
-          "theOldestFoldIntoAChapterIn": "…the oldest fold into a chapter, in place…",
-          "ch2": "CH 2",
-          "thenTheNextWindowFolds": "…then the next window folds…",
-          "arc1": "ARC 1",
-          "andChaptersBindIntoASingleArc": "…and chapters bind into a single arc."
-        },
-        "diagramUnfold": {
-          "theShelf": "the shelf"
-        },
-        "filed": {
-          "ch3": "CH 3",
-          "aChapterCoversMessages3754They": "a chapter covers messages 37-54, they ride hidden"
-        },
-        "deleted": {
-          "deleteItAndTheMessagesComeRight": "delete it and the messages come right back"
-        },
-        "fadeChips": {
-          "eliasMaraLovesHerHidesIt": "Elias → Mara: loves her, hides it",
-          "captainWronglyBelievesBandits": "captain wrongly believes: bandits",
-          "day12SheSawTheFall": "day 12: she saw the fall",
-          "openThreadTheReceipt": "open thread: the receipt"
-        },
-        "diagramFade": {
-          "oneSummaryCompressedAgainAndAgain": "one summary, compressed again and again",
-          "arc": "arc",
-          "volume": "volume",
-          "withACodex": "with a Codex",
-          "theCodexTracksThemExplicitlyOutsideThe": "the Codex tracks them explicitly, outside the summaries"
-        },
-        "tier": {
-          "chapter": "chapter"
-        },
-        "reset": {
-          "chapter": "chapter",
-          "thePlotSurvivesTheStructuredFactsThin": "the plot survives, the structured facts thin out"
-        }
-      },
-      "diploma": {
-        "gradeRemark": {
-          "notAPageOutOfPlaceMy": "Not a page out of place. My favorite reader, nyaa.",
-          "nearlyFlawlessFilingTheShelfApproves": "Nearly flawless filing. The shelf approves.",
-          "aSolidApprenticeshipTheStacksWillTeach": "A solid apprenticeship. The stacks will teach the rest.",
-          "theLibraryForgivesRetakeASectionWhenever": "The library forgives. Retake a section whenever you like."
-        },
-        "renderRegister": {
-          "signTheRegister": "Sign the register",
-          "theNameGoesOnYourDiploma": "The name goes on your diploma."
-        },
-        "input": {
-          "reader": "Reader"
-        },
-        "sign": {
-          "sign": "Sign",
-          "reader": "Reader"
-        },
-        "renderDiploma": {
-          "lumibooksAcademy": "LUMIBOOKS ACADEMY",
-          "certifiesThat": "certifies that",
-          "hasReadTheStacksAndUnderstoodThem": "has read the stacks and understood them",
-          "ofGoldStamps": "{gold} of {total} gold stamps · {toLocaleDateString}",
-          "saveAsImage": "Save as image",
-          "prefersReducedMotionReduce": "(prefers-reduced-motion: reduce)"
-        },
-        "makeConfetti": {
-          "value": "◆"
-        },
-        "downloadDiploma": {
-          "lUMIBOO": "L U M I B O O K S   A C A D E M Y",
-          "certifiesThat": "certifies that",
-          "hasReadTheStacksAndUnderstoodThem": "has read the stacks and understood them",
-          "ofGoldStamps": "{gold} of {total} gold stamps · {toLocaleDateString}",
-          "memoriaLibrarian": "— Memoria, Librarian"
-        }
-      },
-      "engine": {
-        "buildStage": {
-          "exam": "{title} · Exam",
-          "value": "✕",
-          "leaveTheExamAnUnfinishedExamIs": "Leave the exam, an unfinished exam is not saved",
-          "leaveAnytimeYourDiplomaAndPreviousGrade": "Leave anytime, your diploma and previous grade stand",
-          "leaveTheLessonProgressIsSaved": "Leave the lesson, progress is saved",
-          "leaveTheLesson": "Leave the lesson",
-          "collapseTheDialogue": "Collapse the dialogue"
-        },
-        "renderRail": {
-          "questionOf": "Question {examIdx1} of {length}"
-        },
-        "table": {
-          "ix": "IX",
-          "iv": "IV"
-        },
-        "makeSandboxSend": {
-          "memoriaSavedJson": "Memoria saved {file}.json"
-        },
-        "runDoScript": {
-          "memoriaIsFilingAChapter1s": "Memoria is filing a chapter (1s)",
-          "memoriaOpensAFreshPageForYou": "Memoria opens a fresh page for you, nya",
-          "memoriaSlidTheChapterOntoYourShelf": "Memoria slid the chapter onto your shelf, nyaa~",
-          "memoriaSavedJson": "Memoria saved {file}.json"
-        },
-        "renderDemoFor": {
-          "noChatIsOpenRightNowSkip": "No chat is open right now, skip this step."
-        },
-        "renderCover": {
-          "value": "◆ ◇ ◆"
-        },
-        "positionSpotlight": {
-          "value": "◆ {chip}"
-        },
-        "renderStep": {
-          "signTheRegister": "Sign the register"
-        },
-        "renderSheet": {
-          "rightWhereWeNeedToBe": "Right where we need to be.",
-          "back": "Back",
-          "skip": "Skip",
-          "yourMove": "your move…",
-          "next": "Next",
-          "working": "working…"
-        },
-        "renderQuiz": {
-          "alreadyStampedGoldFromTheExamOr": "Already stamped gold, from the exam or an earlier pass.",
-          "answeredOnAnEarlierPass": "Answered on an earlier pass.",
-          "back": "Back",
-          "next": "Next",
-          "filed": "Filed! ◆",
-          "notQuite": "Not quite.",
-          "continue": "Continue",
-          "skipMarkForRevisit": "Skip, mark for revisit",
-          "holdToPeekAtThePane": "Hold to peek at the pane"
-        },
-        "finishExam": {
-          "ofThePassedTopicsStayStampedWhile": "{correct} of {length}, the passed topics stay stamped while we walk the rest"
-        },
-        "renderStepExamPass": {
-          "signTheRegister": "Sign the register"
-        },
-        "data": {
-          "reader": "Reader"
-        },
-        "renderDiplomaPhase": {
-          "enterTheArchive": "Enter the Archive",
-          "openTheCodex": "Open the Codex",
-          "close": "Close",
-          "yourDiplomaAsFiledInTheAcademy": "Your diploma, as filed in the Academy.",
-          "signedStampedAndShelvedCongratulationsNyaa": "Signed, stamped, and shelved. Congratulations, nyaa."
-        }
-      },
-      "fixture": {
-        "lines": {
-          "theRainHadNotLetUpSince": "The rain had not let up since the duke''s carriage was found empty on the north road.",
-          "eliasPressedTheSilverLocketIntoHis": "Elias pressed the silver locket into his palm until the clasp bit skin.",
-          "youWereThereMaraSaidQuietlyNot": "\"You were there,\" Mara said quietly, not looking up from her stitching.",
-          "theCaptainSMenWentDoorTo": "The captain''s men went door to door along Wren Street before dawn.",
-          "iKeepMyVoiceLevelAndAsk": "I keep my voice level and ask what the pawnbroker wanted for his silence.",
-          "ashfordManorStoodDarkExceptForA": "Ashford Manor stood dark except for a single lamp in the study window.",
-          "banditsTheCaptainRepeatedWritingItDown": "\"Bandits,\" the captain repeated, writing it down like he believed it.",
-          "maraFoldedTheReceiptIntoTheHem": "Mara folded the receipt into the hem of her sleeve and said nothing.",
-          "theBellsRangForTheDukeAt": "The bells rang for the duke at noon, and half the city wore borrowed black.",
-          "eliasSleptInTheLoftAboveThe": "Elias slept in the loft above the tannery and dreamed of the study door.",
-          "ifTheyFindTheLocketTheyFind": "\"If they find the locket, they find you,\" she whispered on the bridge.",
-          "theFerrymanSScarCaughtTheLight": "The ferryman''s scar caught the light when he took my coin."
-        },
-        "makeMeta": {
-          "msgs": "{title} (msgs {first1}-{last1})"
-        },
-        "tag": {
-          "vol": "Vol",
-          "arc": "Arc"
-        },
-        "comment": {
-          "msgs": "#{n} - {title} (msgs {first1}-{last1})",
-          "msgs2": "{tag} #{n} - {title} (msgs {first1}-{last1})"
-        },
-        "ch": {
-          "theDukeFalls": "The Duke Falls",
-          "1stSummaryChapterContaining18PriorTurns": "1st Summary Chapter Containing 18 Prior Turns\n\nDay 3. The Duke of Ashford is found dead in his study. Elias, the duke''s valet, flees through the servant stair carrying the silver locket. Mara sees him cross the yard with blood on his cuff and says nothing. The city watch seals the manor by nightfall.",
-          "neatlyFiledOneNefariousNightOnThe": "Neatly filed, one nefarious night on the shelf.",
-          "aSeamstressSSilence": "A Seamstress''s Silence",
-          "2ndSummaryChapterContaining18PriorTurns": "2nd Summary Chapter Containing 18 Prior Turns\n\nDay 5. The captain interviews the manor staff. Mara claims she saw bandits on the north road and is dismissed. Elias hides in the tannery loft and pays the pawnbroker to hold the locket. Mara keeps the pawnbroker''s receipt sewn into her sleeve.",
-          "secretsStitchedIntoASleeveSoTidy": "Secrets stitched into a sleeve, so tidy nya.",
-          "thePawnbrokerSReceipt": "The Pawnbroker''s Receipt",
-          "3rdSummaryChapterContaining18PriorTurns": "3rd Summary Chapter Containing 18 Prior Turns\n\nDay 8. The pawnbroker raises his price for silence. Elias and Mara meet on the bridge and argue about running. The captain announces the bandit theory publicly at the duke''s funeral while quietly reopening the staff interviews.",
-          "priceyPromisesPressedBetweenThePages": "Pricey promises pressed between the pages.",
-          "theCaptainAsksQuestions": "The Captain Asks Questions",
-          "4thSummaryChapterContaining18PriorTurns": "4th Summary Chapter Containing 18 Prior Turns\n\nDay 11. The captain searches the tannery district on a tip. Elias escapes over the rooftops but drops a glove with the manor''s crest. Mara burns her bloodied stitching and tells the captain she is leaving the city to mourn.",
-          "curiousCaptainsCollectSuchClumsyClues": "Curious captains collect such clumsy clues.",
-          "locketAtTheBridge": "Locket at the Bridge",
-          "5thSummaryChapterContaining18PriorTurns": "5th Summary Chapter Containing 18 Prior Turns\n\nDay 14. The pawnbroker sells the locket''s description to the captain. Elias buys it back with the last of his wages minutes before the watch arrives. On the bridge, Mara tells Elias she saw everything on day 3, and that she has kept the receipt as leverage of her own.",
-          "bridgesBearTheBestAndBoldestBargains": "Bridges bear the best and boldest bargains.",
-          "rooftopConfessions": "Rooftop Confessions",
-          "6thSummaryChapterContaining18PriorTurns": "6th Summary Chapter Containing 18 Prior Turns\n\nDay 16. Elias admits the killing was not planned: the duke caught him returning the locket Mara''s mother once pawned. The pair agree to frame the ferryman, then abandon the plan when Mara recognizes his scar.",
-          "ghostlyGossipGlidesInBeforeTheGlue": "Ghostly gossip glides in before the glue dries."
-        },
-        "arc1": {
-          "theMurderAtAshfordManor": "The Murder at Ashford Manor",
-          "1stSummaryArcContaining3PriorChapters": "1st Summary ARC Containing 3 Prior Chapters and 54 Prior Turns\n\nDays 3-8. The duke dies, Elias flees with the silver locket, and Mara chooses silence over safety. The captain publicly blames bandits while privately doubting the staff. The pawnbroker becomes the hinge every secret turns on.",
-          "anArcOfAlibisBoundAndBeautifully": "An arc of alibis, bound and beautifully shelved."
-        },
-        "files": {
-          "elias": "Elias",
-          "theDukeSFormerValetFugitive": "the duke''s former valet, fugitive",
-          "hidingInTheTanneryLoft": "hiding in the tannery loft",
-          "quickOverRooftops": "quick over rooftops",
-          "keepTheLocket": "keep the locket",
-          "keepMaraOutOfIt": "keep Mara out of it",
-          "killedTheDukeOnDay3": "killed the duke on day 3",
-          "mara": "Mara",
-          "seamstressAtAshfordManor": "seamstress at Ashford Manor",
-          "publiclyMourningPrivatelyBargaining": "publicly mourning, privately bargaining",
-          "leverageOverElias": "leverage over Elias",
-          "leaveTheCity": "leave the city",
-          "theCaptain": "The Captain",
-          "leadsTheCityWatch": "leads the city watch",
-          "publiclyBacksTheBanditTheory": "publicly backs the bandit theory",
-          "reopenTheStaffInterviewsQuietly": "reopen the staff interviews quietly",
-          "ashfordManor": "Ashford Manor",
-          "theDukeSSeatSealedByThe": "the duke''s seat, sealed by the watch, dark except the study lamp",
-          "theBridge": "The Bridge",
-          "whereEliasAndMaraTradeTruths": "where Elias and Mara trade truths",
-          "theSilverLocket": "The Silver Locket",
-          "backInEliasSCoat": "back in Elias''s coat",
-          "tiesEliasToTheStudyOnDay": "ties Elias to the study on day 3",
-          "trustsHerWithHisLifeNotHis": "trusts her with his life, not his reasons",
-          "day3SheSawHimFlee": "day 3: she saw him flee",
-          "day14SheRevealedSheKeptThe": "day 14: she revealed she kept the receipt",
-          "carriesItEverywhereBoughtItBackTwice": "carries it everywhere, bought it back twice",
-          "doubtsHerBanditStoryLacksProof": "doubts her bandit story, lacks proof",
-          "silenceAboutTheMurderUneasySinceThe": "silence about the murder, uneasy since the bridge",
-          "day3": "day 3",
-          "theDukeOfAshfordIsKilledIn": "The Duke of Ashford is killed in his study",
-          "eliasFleesWithTheLocket": "Elias flees with the locket",
-          "day5": "day 5",
-          "maraTellsTheCaptainSheSawBandits": "Mara tells the captain she saw bandits",
-          "day8": "day 8",
-          "thePawnbrokerRaisesHisPriceForSilence": "The pawnbroker raises his price for silence",
-          "eliasRunsOutOfMoney": "Elias runs out of money",
-          "day11": "day 11",
-          "eliasEscapesTheTannerySearchDropsA": "Elias escapes the tannery search, drops a crested glove",
-          "day14": "day 14",
-          "maraRevealsSheKeptThePawnbrokerS": "Mara reveals she kept the pawnbroker''s receipt",
-          "theDukeSMurder": "The duke''s murder",
-          "theCaptainSBanditTheoryIsPublic": "The captain''s bandit theory is public cover while he reworks the staff interviews.",
-          "aCrestedGloveIsInTheWatch": "a crested glove is in the watch''s evidence box",
-          "thePawnbrokerKeptAReceipt": "the pawnbroker kept a receipt",
-          "leavingTheCity": "Leaving the city",
-          "maraWantsOutBeforeTheInterviewsResume": "Mara wants out before the interviews resume, Elias will not leave the locket.",
-          "unexplainedScarOnTheFerrymanSHand": "unexplained scar on the ferryman''s hand",
-          "theCityWatch": "The City Watch",
-          "answersToTheMagistrateNotTheCrown": "answers to the magistrate, not the crown",
-          "funeralCustomBarsArrestsDuringMourningBells": "funeral custom bars arrests during mourning bells",
-          "mourningCustoms": "Mourning customs",
-          "halfBlackWornForAWeekBy": "half-black worn for a week by anyone the deceased employed",
-          "eliasKilledTheDuke": "Elias killed the duke",
-          "banditsDidIt": "bandits did it",
-          "maraKeepsThePawnbrokerSReceiptSewn": "Mara keeps the pawnbroker''s receipt sewn in her sleeve",
-          "herLeverageIfEliasRunsAlone": "her leverage if Elias runs alone",
-          "human": "human",
-          "careful": "careful",
-          "sentimental": "sentimental",
-          "observant": "observant",
-          "steady": "steady",
-          "estate": "estate",
-          "landmark": "landmark",
-          "heirloom": "heirloom",
-          "bond": "bond",
-          "owns": "owns",
-          "suspects": "suspects",
-          "pact": "pact"
-        },
-        "profile": {
-          "default": "Default"
-        },
-        "buildFixture": {
-          "theAshfordCase": "The Ashford Case",
-          "elias": "Elias",
-          "lumiBooksTheAshfordCase": "LumiBooks - The Ashford Case",
-          "storyteller": "Storyteller",
-          "memoriaIsWritingAChapter13kt": "Memoria is writing a chapter (~1.3kt written, ~0.8kt thought, 24s)",
-          "noTokenWithin60sTheProviderMay": "No token within 60s, the provider may be slow or unreachable",
-          "theAshfordCaseVol1": "The Ashford Case, Vol. 1"
-        },
-        "fixtureBusyFiling": {
-          "memoriaIsFilingAChapter2s": "Memoria is filing a chapter (2s)"
-        }
-      },
-      "seal": {
-        "memoriaSprite": {
-          "memoria": "Memoria"
-        },
-        "runeButton": {
-          "value": "◆ ◇ ◆ ◇ ◆ ◇ ◆ ◇"
-        },
-        "renderSealPanel": {
-          "lessonsFromMemoria": "Lessons from Memoria",
-          "welcomeTutorial": "Welcome Tutorial",
-          "hiUserIMTeachingATutorial": "Hi user! I''m teaching a tutorial on LumiBooks, you''ll have to attend (˶ᵔ ᵕ ᵔ˶)",
-          "resumeTheLesson": "Resume the Lesson",
-          "takeLessonFromMemoria": "Take Lesson from Memoria",
-          "sitTheExam": "Sit the Exam",
-          "tenQuestionsFromTheCourse9Of": "Ten questions from the course. 9 of 10 graduates you.",
-          "skipForNow": "Skip for now",
-          "progressSavedAtSection": "Progress saved at section {sec}."
-        },
-        "renderGrumpySkip": {
-          "hmphFine": "Hmph. Fine.",
-          "skipIfYouMustButYouHad": "Skip if you must. But you had better not go asking my creator for help before taking my course (¬`‸´¬) A reminder will wait for you on Home.",
-          "fineTeachMe": "Fine, Teach Me",
-          "skipAnyway": "Skip anyway"
-        },
-        "updateSealBusy": {
-          "abort": "Abort",
-          "lastAttemptFailed": "Last {kind} attempt failed",
-          "retry": "Retry"
-        },
-        "previewTiles": {
-          "characters": "Characters",
-          "240Tokens": "~240 tokens",
-          "locations": "Locations",
-          "90Tokens": "~90 tokens",
-          "things": "Things",
-          "50Tokens": "~50 tokens",
-          "relations": "Relations",
-          "170Tokens": "~170 tokens",
-          "timeline": "Timeline",
-          "160Tokens": "~160 tokens",
-          "threads": "Threads",
-          "120Tokens": "~120 tokens",
-          "lore": "Lore",
-          "110Tokens": "~110 tokens",
-          "secrets": "Secrets"
-        },
-        "renderCodexTabLock": {
-          "example": "example",
-          "theKnowledgeCodex": "The Knowledge Codex",
-          "aCodexAnAgentKeepsFor": "A Codex an agent keeps for you: characters, relations, timeline, threads, secrets. Take the lesson first to use this module."
-        },
-        "renderCodexPaneLock": {
-          "sealedUntilTheLesson": "Sealed until the lesson",
-          "theCodexSettingsUnlockWhenYouFinish": "The Codex settings unlock when you finish The Archivist''s Codex. The final step is flipping this very pane on."
-        },
-        "codexSealCard": {
-          "takeALessonFromMemoria": "Take a Lesson from Memoria",
-          "skipForNow": "Skip for now"
-        },
-        "renderCodexGrumpySkip": {
-          "hmphFine": "Hmph. Fine.",
-          "skipIfYouMustTheCodexUnlocks": "Skip if you must (¬`‸´¬) The Codex unlocks, but the agent stays off until you enable it in Tuning. A reminder will wait for you on Home.",
-          "fineTeachMe": "Fine, Teach Me",
-          "skipAnyway": "Skip anyway"
-        }
       }
     },
     "modals": {
@@ -1747,15 +1106,6 @@
         "donTShowThisAgain": "Don''t show this again",
         "keepToolCalls": "Keep tool calls",
         "switchToJsonMode": "Switch to JSON mode"
-      },
-      "showCacheFriendlyCodexModal": {
-        "title": "You haven''t done the Codex tutorial yet",
-        "lead": "You can run Cache Friendly mode with the Codex disabled, force the Codex on anyway, or do the tutorial first.",
-        "cancel": "Cancel",
-        "withoutCodex": "Run without Codex",
-        "forceCodex": "Force Codex on",
-        "forceCodexHint": "Skips the Codex course for now. You can still take it later from Home.",
-        "tutorialFirst": "Do the tutorial first"
       },
       "openEditModal": {
         "label": "Label",
@@ -1839,26 +1189,7 @@
           "acknowledgements": "Acknowledgements"
         },
         "sec": {
-          "memoriaSAcademy": "Memoria''s Academy",
           "privateDiagnostics": "Private diagnostics"
-        },
-        "renderAcademy": {
-          "bothCoursesLiveHereForRetakesPer": "Courses open for review."
-        },
-        "courseCard": {
-          "completedAttempt": "Completed{choice, select, yes { by {signedName}} other {}}, {attempts} attempt{attempts, plural, one {} other {s}}.",
-          "inProgressSection": "In progress, section {section1}.",
-          "lockedBehindNothingButYourTimeThis": "Locked behind your efforts. Complete to enable Codex.",
-          "theMandatoryPrimer": "The mandatory tutorial.",
-          "viewDiploma": "View diploma",
-          "retakeCourse": "Retake course",
-          "leaveAnytimeTheCourseStaysCompletedOn": "Leave anytime~",
-          "resume": "Resume",
-          "start": "Start",
-          "sitTheExam": "Sit the Exam",
-          "value": "{i1}. {title}{choice, select, yes { ◇} other { ◆}}",
-          "hasSilverOrSkippedStampsRetakeTo": "Retake the course to aim for gold",
-          "allGold": "All gold"
         },
         "renderDiagnostics": {
           "turnOffLocalLogsThisIsNot": "Turn off local logs. This isn''t recommended",
@@ -2474,12 +1805,7 @@
           "closeTheLiveView": "Close the live view",
           "waitingForTheFirstTokensFromThe": "Waiting for model output…"
         },
-        "lessonReminder": {
-          "takeALesson": "Take a Lesson"
-        },
         "renderHomeTab": {
-          "myLessonIsStillWaitingForYou": "My lesson is still waiting for you",
-          "theCodexLessonIsStillWaitingFor": "The Codex lesson is still waiting for you",
           "openAChatAndMemoriaWillSet": "Open a chat to use LumiBooks"
         },
         "empty": {
@@ -2494,18 +1820,6 @@
           "sidecar": "Sidecar",
           "extensions": "Extensions",
           "system": "System"
-        },
-        "groups": {
-          "promptBlocks": "Prompt blocks",
-          "chatHistory": "Chat history",
-          "worldInfo": "World info",
-          "extensions": "Extensions"
-        },
-        "renderLessonPromptPanel": {
-          "tokens": "{label} · {tokens} tokens",
-          "promptVsContextWindow": "Prompt vs context window",
-          "value": "{formatTokens} / {formatTokens2} ({round}%)",
-          "simulatedExampleTheLivePanelReadsYour": "Simulated example, the live panel reads your host''s real prompt."
         },
         "sec": {
           "thePrompt": "The Prompt",
@@ -2587,11 +1901,6 @@
           "volArcChap": "vol · arc · chap",
           "uncompressedSummariesHoverForExistingHigherTiers": "Active summaries. Hover for higher tiers."
         },
-        "locked": {
-          "codex": "Codex",
-          "takeALesson": "take a lesson",
-          "theKnowledgeCodexUnlocksAfterMemoriaS": "The Knowledge Codex unlocks after Memoria''s Codex lesson"
-        },
         "subText": {
           "msgsUnindexedManualOnly": "msgs unindexed, manual only",
           "msgsUnindexed": "msgs unindexed",
@@ -2655,10 +1964,6 @@
           "theExtensionIsOffFlipItOn": "Extension is off. Enable it in Tuning.",
           "memoriaWillCreateThisChatSWorld": "The lorebook is created when the first chapter is filed",
           "worldBookWhereChaptersAndArcsAre": "This chat''s summary lorebook"
-        },
-        "lockedBtn": {
-          "codexTakeALesson": "🔒 Codex · take a lesson",
-          "theCodexUnlocksAfterMemoriaSCodex": "The Codex unlocks after Memoria''s Codex lesson"
         },
         "tag": {
           "bookReady": "Book ready"

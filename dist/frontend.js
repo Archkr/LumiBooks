@@ -534,1030 +534,1030 @@ var timeData = {
     "hB",
     "hb"
   ],
-  AC: [
+  "AC": [
     "H",
     "h",
     "hb",
     "hB"
   ],
-  AD: ["H", "hB"],
-  AE: [
+  "AD": ["H", "hB"],
+  "AE": [
     "h",
     "hB",
     "hb",
     "H"
   ],
-  AF: [
+  "AF": [
     "H",
     "hb",
     "hB",
     "h"
   ],
-  AG: [
+  "AG": [
     "h",
     "hb",
     "H",
     "hB"
   ],
-  AI: [
+  "AI": [
     "H",
     "h",
     "hb",
     "hB"
   ],
-  AL: [
+  "AL": [
     "h",
     "H",
     "hB"
   ],
-  AM: ["H", "hB"],
-  AO: ["H", "hB"],
-  AR: [
+  "AM": ["H", "hB"],
+  "AO": ["H", "hB"],
+  "AR": [
     "h",
     "H",
     "hB",
     "hb"
   ],
-  AS: ["h", "H"],
-  AT: ["H", "hB"],
-  AU: [
+  "AS": ["h", "H"],
+  "AT": ["H", "hB"],
+  "AU": [
     "h",
     "hb",
     "H",
     "hB"
   ],
-  AW: ["H", "hB"],
-  AX: ["H"],
-  AZ: [
+  "AW": ["H", "hB"],
+  "AX": ["H"],
+  "AZ": [
     "H",
     "hB",
     "h"
   ],
-  BA: [
+  "BA": [
     "H",
     "hB",
     "h"
   ],
-  BB: [
+  "BB": [
     "h",
     "hb",
     "H",
     "hB"
   ],
-  BD: [
+  "BD": [
     "h",
     "hB",
     "H"
   ],
-  BE: ["H", "hB"],
-  BF: ["H", "hB"],
-  BG: [
+  "BE": ["H", "hB"],
+  "BF": ["H", "hB"],
+  "BG": [
     "H",
     "hB",
     "h"
   ],
-  BH: [
+  "BH": [
     "h",
     "hB",
     "hb",
     "H"
   ],
-  BI: ["H", "h"],
-  BJ: ["H", "hB"],
-  BL: ["H", "hB"],
-  BM: [
+  "BI": ["H", "h"],
+  "BJ": ["H", "hB"],
+  "BL": ["H", "hB"],
+  "BM": [
     "h",
     "hb",
     "H",
     "hB"
   ],
-  BN: [
+  "BN": [
     "hb",
     "hB",
     "h",
     "H"
   ],
-  BO: [
+  "BO": [
     "h",
     "H",
     "hB",
     "hb"
   ],
-  BQ: ["H"],
-  BR: ["H", "hB"],
-  BS: [
+  "BQ": ["H"],
+  "BR": ["H", "hB"],
+  "BS": [
     "h",
     "hb",
     "H",
     "hB"
   ],
-  BT: ["h", "H"],
-  BW: [
+  "BT": ["h", "H"],
+  "BW": [
     "H",
     "h",
     "hb",
     "hB"
   ],
-  BY: ["H", "h"],
-  BZ: [
+  "BY": ["H", "h"],
+  "BZ": [
     "H",
     "h",
     "hb",
     "hB"
   ],
-  CA: [
+  "CA": [
     "h",
     "hb",
     "H",
     "hB"
   ],
-  CC: [
+  "CC": [
     "H",
     "h",
     "hb",
     "hB"
   ],
-  CD: ["hB", "H"],
-  CF: [
+  "CD": ["hB", "H"],
+  "CF": [
     "H",
     "h",
     "hB"
   ],
-  CG: ["H", "hB"],
-  CH: [
+  "CG": ["H", "hB"],
+  "CH": [
     "H",
     "hB",
     "h"
   ],
-  CI: ["H", "hB"],
-  CK: [
+  "CI": ["H", "hB"],
+  "CK": [
     "H",
     "h",
     "hb",
     "hB"
   ],
-  CL: [
+  "CL": [
     "h",
     "H",
     "hB",
     "hb"
   ],
-  CM: [
+  "CM": [
     "H",
     "h",
     "hB"
   ],
-  CN: [
+  "CN": [
     "H",
     "hB",
     "hb",
     "h"
   ],
-  CO: [
+  "CO": [
     "h",
     "H",
     "hB",
     "hb"
   ],
-  CP: ["H"],
-  CR: [
+  "CP": ["H"],
+  "CR": [
     "h",
     "H",
     "hB",
     "hb"
   ],
-  CU: [
+  "CU": [
     "h",
     "H",
     "hB",
     "hb"
   ],
-  CV: ["H", "hB"],
-  CW: ["H", "hB"],
-  CX: [
+  "CV": ["H", "hB"],
+  "CW": ["H", "hB"],
+  "CX": [
     "H",
     "h",
     "hb",
     "hB"
   ],
-  CY: [
+  "CY": [
     "h",
     "H",
     "hb",
     "hB"
   ],
-  CZ: ["H"],
-  DE: ["H", "hB"],
-  DG: [
+  "CZ": ["H"],
+  "DE": ["H", "hB"],
+  "DG": [
     "H",
     "h",
     "hb",
     "hB"
   ],
-  DJ: ["h", "H"],
-  DK: ["H"],
-  DM: [
+  "DJ": ["h", "H"],
+  "DK": ["H"],
+  "DM": [
     "h",
     "hb",
     "H",
     "hB"
   ],
-  DO: [
+  "DO": [
     "h",
     "H",
     "hB",
     "hb"
   ],
-  DZ: [
+  "DZ": [
     "h",
     "hB",
     "hb",
     "H"
   ],
-  EA: [
+  "EA": [
     "H",
     "h",
     "hB",
     "hb"
   ],
-  EC: [
+  "EC": [
     "h",
     "H",
     "hB",
     "hb"
   ],
-  EE: ["H", "hB"],
-  EG: [
+  "EE": ["H", "hB"],
+  "EG": [
     "h",
     "hB",
     "hb",
     "H"
   ],
-  EH: [
+  "EH": [
     "h",
     "hB",
     "hb",
     "H"
   ],
-  ER: ["h", "H"],
-  ES: [
+  "ER": ["h", "H"],
+  "ES": [
     "H",
     "hB",
     "h",
     "hb"
   ],
-  ET: [
+  "ET": [
     "hB",
     "hb",
     "h",
     "H"
   ],
-  FI: ["H"],
-  FJ: [
+  "FI": ["H"],
+  "FJ": [
     "h",
     "hb",
     "H",
     "hB"
   ],
-  FK: [
+  "FK": [
     "H",
     "h",
     "hb",
     "hB"
   ],
-  FM: [
+  "FM": [
     "h",
     "hb",
     "H",
     "hB"
   ],
-  FO: ["H", "h"],
-  FR: ["H", "hB"],
-  GA: ["H", "hB"],
-  GB: [
+  "FO": ["H", "h"],
+  "FR": ["H", "hB"],
+  "GA": ["H", "hB"],
+  "GB": [
     "H",
     "h",
     "hb",
     "hB"
   ],
-  GD: [
+  "GD": [
     "h",
     "hb",
     "H",
     "hB"
   ],
-  GE: [
+  "GE": [
     "H",
     "hB",
     "h"
   ],
-  GF: ["H", "hB"],
-  GG: [
+  "GF": ["H", "hB"],
+  "GG": [
     "H",
     "h",
     "hb",
     "hB"
   ],
-  GH: ["h", "H"],
-  GI: [
+  "GH": ["h", "H"],
+  "GI": [
     "H",
     "h",
     "hb",
     "hB"
   ],
-  GL: ["H", "h"],
-  GM: [
+  "GL": ["H", "h"],
+  "GM": [
     "h",
     "hb",
     "H",
     "hB"
   ],
-  GN: ["H", "hB"],
-  GP: ["H", "hB"],
-  GQ: [
+  "GN": ["H", "hB"],
+  "GP": ["H", "hB"],
+  "GQ": [
     "H",
     "hB",
     "h",
     "hb"
   ],
-  GR: [
+  "GR": [
     "h",
     "H",
     "hb",
     "hB"
   ],
-  GS: [
+  "GS": [
     "H",
     "h",
     "hb",
     "hB"
   ],
-  GT: [
+  "GT": [
     "h",
     "H",
     "hB",
     "hb"
   ],
-  GU: [
+  "GU": [
     "h",
     "hb",
     "H",
     "hB"
   ],
-  GW: ["H", "hB"],
-  GY: [
+  "GW": ["H", "hB"],
+  "GY": [
     "h",
     "hb",
     "H",
     "hB"
   ],
-  HK: [
+  "HK": [
     "h",
     "hB",
     "hb",
     "H"
   ],
-  HN: [
+  "HN": [
     "h",
     "H",
     "hB",
     "hb"
   ],
-  HR: ["H", "hB"],
-  HU: ["H", "h"],
-  IC: [
+  "HR": ["H", "hB"],
+  "HU": ["H", "h"],
+  "IC": [
     "H",
     "h",
     "hB",
     "hb"
   ],
-  ID: ["H"],
-  IE: [
+  "ID": ["H"],
+  "IE": [
     "H",
     "h",
     "hb",
     "hB"
   ],
-  IL: ["H", "hB"],
-  IM: [
+  "IL": ["H", "hB"],
+  "IM": [
     "H",
     "h",
     "hb",
     "hB"
   ],
-  IN: ["h", "H"],
-  IO: [
+  "IN": ["h", "H"],
+  "IO": [
     "H",
     "h",
     "hb",
     "hB"
   ],
-  IQ: [
+  "IQ": [
     "h",
     "hB",
     "hb",
     "H"
   ],
-  IR: ["hB", "H"],
-  IS: ["H"],
-  IT: ["H", "hB"],
-  JE: [
+  "IR": ["hB", "H"],
+  "IS": ["H"],
+  "IT": ["H", "hB"],
+  "JE": [
     "H",
     "h",
     "hb",
     "hB"
   ],
-  JM: [
+  "JM": [
     "h",
     "hb",
     "H",
     "hB"
   ],
-  JO: [
+  "JO": [
     "h",
     "hB",
     "hb",
     "H"
   ],
-  JP: [
+  "JP": [
     "H",
     "K",
     "h"
   ],
-  KE: [
+  "KE": [
     "hB",
     "hb",
     "H",
     "h"
   ],
-  KG: [
+  "KG": [
     "H",
     "h",
     "hB",
     "hb"
   ],
-  KH: [
+  "KH": [
     "hB",
     "h",
     "H",
     "hb"
   ],
-  KI: [
+  "KI": [
     "h",
     "hb",
     "H",
     "hB"
   ],
-  KM: [
+  "KM": [
     "H",
     "h",
     "hB",
     "hb"
   ],
-  KN: [
+  "KN": [
     "h",
     "hb",
     "H",
     "hB"
   ],
-  KP: [
+  "KP": [
     "h",
     "H",
     "hB",
     "hb"
   ],
-  KR: [
+  "KR": [
     "h",
     "H",
     "hB",
     "hb"
   ],
-  KW: [
+  "KW": [
     "h",
     "hB",
     "hb",
     "H"
   ],
-  KY: [
+  "KY": [
     "h",
     "hb",
     "H",
     "hB"
   ],
-  KZ: ["H", "hB"],
-  LA: [
+  "KZ": ["H", "hB"],
+  "LA": [
     "H",
     "hb",
     "hB",
     "h"
   ],
-  LB: [
+  "LB": [
     "h",
     "hB",
     "hb",
     "H"
   ],
-  LC: [
+  "LC": [
     "h",
     "hb",
     "H",
     "hB"
   ],
-  LI: [
+  "LI": [
     "H",
     "hB",
     "h"
   ],
-  LK: [
+  "LK": [
     "H",
     "h",
     "hB",
     "hb"
   ],
-  LR: [
+  "LR": [
     "h",
     "hb",
     "H",
     "hB"
   ],
-  LS: ["h", "H"],
-  LT: [
+  "LS": ["h", "H"],
+  "LT": [
     "H",
     "h",
     "hb",
     "hB"
   ],
-  LU: [
+  "LU": [
     "H",
     "h",
     "hB"
   ],
-  LV: [
-    "H",
-    "hB",
-    "hb",
-    "h"
-  ],
-  LY: [
-    "h",
-    "hB",
-    "hb",
-    "H"
-  ],
-  MA: [
-    "H",
-    "h",
-    "hB",
-    "hb"
-  ],
-  MC: ["H", "hB"],
-  MD: ["H", "hB"],
-  ME: [
-    "H",
-    "hB",
-    "h"
-  ],
-  MF: ["H", "hB"],
-  MG: ["H", "h"],
-  MH: [
-    "h",
-    "hb",
-    "H",
-    "hB"
-  ],
-  MK: [
-    "H",
-    "h",
-    "hb",
-    "hB"
-  ],
-  ML: ["H"],
-  MM: [
-    "hB",
-    "hb",
-    "H",
-    "h"
-  ],
-  MN: [
-    "H",
-    "h",
-    "hb",
-    "hB"
-  ],
-  MO: [
-    "h",
-    "hB",
-    "hb",
-    "H"
-  ],
-  MP: [
-    "h",
-    "hb",
-    "H",
-    "hB"
-  ],
-  MQ: ["H", "hB"],
-  MR: [
-    "h",
-    "hB",
-    "hb",
-    "H"
-  ],
-  MS: [
-    "H",
-    "h",
-    "hb",
-    "hB"
-  ],
-  MT: ["H", "h"],
-  MU: ["H", "h"],
-  MV: ["H", "h"],
-  MW: [
-    "h",
-    "hb",
-    "H",
-    "hB"
-  ],
-  MX: [
-    "h",
-    "H",
-    "hB",
-    "hb"
-  ],
-  MY: [
-    "hb",
-    "hB",
-    "h",
-    "H"
-  ],
-  MZ: ["H", "hB"],
-  NA: [
-    "h",
-    "H",
-    "hB",
-    "hb"
-  ],
-  NC: ["H", "hB"],
-  NE: ["H"],
-  NF: [
-    "H",
-    "h",
-    "hb",
-    "hB"
-  ],
-  NG: [
-    "H",
-    "h",
-    "hb",
-    "hB"
-  ],
-  NI: [
-    "h",
-    "H",
-    "hB",
-    "hb"
-  ],
-  NL: ["H", "hB"],
-  NO: ["H", "h"],
-  NP: [
-    "H",
-    "h",
-    "hB"
-  ],
-  NR: [
-    "H",
-    "h",
-    "hb",
-    "hB"
-  ],
-  NU: [
-    "H",
-    "h",
-    "hb",
-    "hB"
-  ],
-  NZ: [
-    "h",
-    "hb",
-    "H",
-    "hB"
-  ],
-  OM: [
-    "h",
-    "hB",
-    "hb",
-    "H"
-  ],
-  PA: [
-    "h",
-    "H",
-    "hB",
-    "hb"
-  ],
-  PE: [
-    "h",
-    "H",
-    "hB",
-    "hb"
-  ],
-  PF: [
-    "H",
-    "h",
-    "hB"
-  ],
-  PG: ["h", "H"],
-  PH: [
-    "h",
-    "hB",
-    "hb",
-    "H"
-  ],
-  PK: [
-    "h",
-    "hB",
-    "H"
-  ],
-  PL: ["H", "h"],
-  PM: ["H", "hB"],
-  PN: [
-    "H",
-    "h",
-    "hb",
-    "hB"
-  ],
-  PR: [
-    "h",
-    "H",
-    "hB",
-    "hb"
-  ],
-  PS: [
-    "h",
-    "hB",
-    "hb",
-    "H"
-  ],
-  PT: ["H", "hB"],
-  PW: ["h", "H"],
-  PY: [
-    "h",
-    "H",
-    "hB",
-    "hb"
-  ],
-  QA: [
-    "h",
-    "hB",
-    "hb",
-    "H"
-  ],
-  RE: ["H", "hB"],
-  RO: ["H", "hB"],
-  RS: [
-    "H",
-    "hB",
-    "h"
-  ],
-  RU: ["H"],
-  RW: ["H", "h"],
-  SA: [
-    "h",
-    "hB",
-    "hb",
-    "H"
-  ],
-  SB: [
-    "h",
-    "hb",
-    "H",
-    "hB"
-  ],
-  SC: [
-    "H",
-    "h",
-    "hB"
-  ],
-  SD: [
-    "h",
-    "hB",
-    "hb",
-    "H"
-  ],
-  SE: ["H"],
-  SG: [
-    "h",
-    "hb",
-    "H",
-    "hB"
-  ],
-  SH: [
-    "H",
-    "h",
-    "hb",
-    "hB"
-  ],
-  SI: ["H", "hB"],
-  SJ: ["H"],
-  SK: ["H"],
-  SL: [
-    "h",
-    "hb",
-    "H",
-    "hB"
-  ],
-  SM: [
-    "H",
-    "h",
-    "hB"
-  ],
-  SN: [
-    "H",
-    "h",
-    "hB"
-  ],
-  SO: ["h", "H"],
-  SR: ["H", "hB"],
-  SS: [
-    "h",
-    "hb",
-    "H",
-    "hB"
-  ],
-  ST: ["H", "hB"],
-  SV: [
-    "h",
-    "H",
-    "hB",
-    "hb"
-  ],
-  SX: [
-    "H",
-    "h",
-    "hb",
-    "hB"
-  ],
-  SY: [
-    "h",
-    "hB",
-    "hb",
-    "H"
-  ],
-  SZ: [
-    "h",
-    "hb",
-    "H",
-    "hB"
-  ],
-  TA: [
-    "H",
-    "h",
-    "hb",
-    "hB"
-  ],
-  TC: [
-    "h",
-    "hb",
-    "H",
-    "hB"
-  ],
-  TD: [
-    "h",
-    "H",
-    "hB"
-  ],
-  TF: [
-    "H",
-    "h",
-    "hB"
-  ],
-  TG: ["H", "hB"],
-  TH: ["H", "h"],
-  TJ: ["H", "h"],
-  TL: [
+  "LV": [
     "H",
     "hB",
     "hb",
     "h"
   ],
-  TM: ["H", "h"],
-  TN: [
+  "LY": [
     "h",
     "hB",
     "hb",
     "H"
   ],
-  TO: ["h", "H"],
-  TR: ["H", "hB"],
-  TT: [
+  "MA": [
+    "H",
+    "h",
+    "hB",
+    "hb"
+  ],
+  "MC": ["H", "hB"],
+  "MD": ["H", "hB"],
+  "ME": [
+    "H",
+    "hB",
+    "h"
+  ],
+  "MF": ["H", "hB"],
+  "MG": ["H", "h"],
+  "MH": [
     "h",
     "hb",
     "H",
     "hB"
   ],
-  TW: [
+  "MK": [
+    "H",
+    "h",
+    "hb",
+    "hB"
+  ],
+  "ML": ["H"],
+  "MM": [
     "hB",
     "hb",
+    "H",
+    "h"
+  ],
+  "MN": [
+    "H",
     "h",
+    "hb",
+    "hB"
+  ],
+  "MO": [
+    "h",
+    "hB",
+    "hb",
     "H"
   ],
-  TZ: [
-    "hB",
-    "hb",
-    "H",
-    "h"
-  ],
-  UA: [
-    "H",
-    "hB",
-    "h"
-  ],
-  UG: [
-    "hB",
-    "hb",
-    "H",
-    "h"
-  ],
-  UM: [
+  "MP": [
     "h",
     "hb",
     "H",
     "hB"
   ],
-  US: [
+  "MQ": ["H", "hB"],
+  "MR": [
+    "h",
+    "hB",
+    "hb",
+    "H"
+  ],
+  "MS": [
+    "H",
+    "h",
+    "hb",
+    "hB"
+  ],
+  "MT": ["H", "h"],
+  "MU": ["H", "h"],
+  "MV": ["H", "h"],
+  "MW": [
     "h",
     "hb",
     "H",
     "hB"
   ],
-  UY: [
+  "MX": [
     "h",
     "H",
     "hB",
     "hb"
   ],
-  UZ: [
-    "H",
-    "hB",
-    "h"
-  ],
-  VA: [
-    "H",
-    "h",
-    "hB"
-  ],
-  VC: [
-    "h",
+  "MY": [
     "hb",
-    "H",
-    "hB"
+    "hB",
+    "h",
+    "H"
   ],
-  VE: [
+  "MZ": ["H", "hB"],
+  "NA": [
     "h",
     "H",
     "hB",
     "hb"
   ],
-  VG: [
+  "NC": ["H", "hB"],
+  "NE": ["H"],
+  "NF": [
+    "H",
     "h",
     "hb",
-    "H",
     "hB"
   ],
-  VI: [
+  "NG": [
+    "H",
     "h",
     "hb",
-    "H",
     "hB"
   ],
-  VN: ["H", "h"],
-  VU: ["h", "H"],
-  WF: ["H", "hB"],
-  WS: ["h", "H"],
-  XK: [
+  "NI": [
+    "h",
     "H",
     "hB",
-    "h"
+    "hb"
   ],
-  YE: [
+  "NL": ["H", "hB"],
+  "NO": ["H", "h"],
+  "NP": [
+    "H",
+    "h",
+    "hB"
+  ],
+  "NR": [
+    "H",
+    "h",
+    "hb",
+    "hB"
+  ],
+  "NU": [
+    "H",
+    "h",
+    "hb",
+    "hB"
+  ],
+  "NZ": [
+    "h",
+    "hb",
+    "H",
+    "hB"
+  ],
+  "OM": [
     "h",
     "hB",
     "hb",
     "H"
   ],
-  YT: ["H", "hB"],
-  ZA: [
+  "PA": [
+    "h",
+    "H",
+    "hB",
+    "hb"
+  ],
+  "PE": [
+    "h",
+    "H",
+    "hB",
+    "hb"
+  ],
+  "PF": [
+    "H",
+    "h",
+    "hB"
+  ],
+  "PG": ["h", "H"],
+  "PH": [
+    "h",
+    "hB",
+    "hb",
+    "H"
+  ],
+  "PK": [
+    "h",
+    "hB",
+    "H"
+  ],
+  "PL": ["H", "h"],
+  "PM": ["H", "hB"],
+  "PN": [
     "H",
     "h",
     "hb",
     "hB"
   ],
-  ZM: [
+  "PR": [
+    "h",
+    "H",
+    "hB",
+    "hb"
+  ],
+  "PS": [
+    "h",
+    "hB",
+    "hb",
+    "H"
+  ],
+  "PT": ["H", "hB"],
+  "PW": ["h", "H"],
+  "PY": [
+    "h",
+    "H",
+    "hB",
+    "hb"
+  ],
+  "QA": [
+    "h",
+    "hB",
+    "hb",
+    "H"
+  ],
+  "RE": ["H", "hB"],
+  "RO": ["H", "hB"],
+  "RS": [
+    "H",
+    "hB",
+    "h"
+  ],
+  "RU": ["H"],
+  "RW": ["H", "h"],
+  "SA": [
+    "h",
+    "hB",
+    "hb",
+    "H"
+  ],
+  "SB": [
     "h",
     "hb",
     "H",
     "hB"
   ],
-  ZW: ["H", "h"],
+  "SC": [
+    "H",
+    "h",
+    "hB"
+  ],
+  "SD": [
+    "h",
+    "hB",
+    "hb",
+    "H"
+  ],
+  "SE": ["H"],
+  "SG": [
+    "h",
+    "hb",
+    "H",
+    "hB"
+  ],
+  "SH": [
+    "H",
+    "h",
+    "hb",
+    "hB"
+  ],
+  "SI": ["H", "hB"],
+  "SJ": ["H"],
+  "SK": ["H"],
+  "SL": [
+    "h",
+    "hb",
+    "H",
+    "hB"
+  ],
+  "SM": [
+    "H",
+    "h",
+    "hB"
+  ],
+  "SN": [
+    "H",
+    "h",
+    "hB"
+  ],
+  "SO": ["h", "H"],
+  "SR": ["H", "hB"],
+  "SS": [
+    "h",
+    "hb",
+    "H",
+    "hB"
+  ],
+  "ST": ["H", "hB"],
+  "SV": [
+    "h",
+    "H",
+    "hB",
+    "hb"
+  ],
+  "SX": [
+    "H",
+    "h",
+    "hb",
+    "hB"
+  ],
+  "SY": [
+    "h",
+    "hB",
+    "hb",
+    "H"
+  ],
+  "SZ": [
+    "h",
+    "hb",
+    "H",
+    "hB"
+  ],
+  "TA": [
+    "H",
+    "h",
+    "hb",
+    "hB"
+  ],
+  "TC": [
+    "h",
+    "hb",
+    "H",
+    "hB"
+  ],
+  "TD": [
+    "h",
+    "H",
+    "hB"
+  ],
+  "TF": [
+    "H",
+    "h",
+    "hB"
+  ],
+  "TG": ["H", "hB"],
+  "TH": ["H", "h"],
+  "TJ": ["H", "h"],
+  "TL": [
+    "H",
+    "hB",
+    "hb",
+    "h"
+  ],
+  "TM": ["H", "h"],
+  "TN": [
+    "h",
+    "hB",
+    "hb",
+    "H"
+  ],
+  "TO": ["h", "H"],
+  "TR": ["H", "hB"],
+  "TT": [
+    "h",
+    "hb",
+    "H",
+    "hB"
+  ],
+  "TW": [
+    "hB",
+    "hb",
+    "h",
+    "H"
+  ],
+  "TZ": [
+    "hB",
+    "hb",
+    "H",
+    "h"
+  ],
+  "UA": [
+    "H",
+    "hB",
+    "h"
+  ],
+  "UG": [
+    "hB",
+    "hb",
+    "H",
+    "h"
+  ],
+  "UM": [
+    "h",
+    "hb",
+    "H",
+    "hB"
+  ],
+  "US": [
+    "h",
+    "hb",
+    "H",
+    "hB"
+  ],
+  "UY": [
+    "h",
+    "H",
+    "hB",
+    "hb"
+  ],
+  "UZ": [
+    "H",
+    "hB",
+    "h"
+  ],
+  "VA": [
+    "H",
+    "h",
+    "hB"
+  ],
+  "VC": [
+    "h",
+    "hb",
+    "H",
+    "hB"
+  ],
+  "VE": [
+    "h",
+    "H",
+    "hB",
+    "hb"
+  ],
+  "VG": [
+    "h",
+    "hb",
+    "H",
+    "hB"
+  ],
+  "VI": [
+    "h",
+    "hb",
+    "H",
+    "hB"
+  ],
+  "VN": ["H", "h"],
+  "VU": ["h", "H"],
+  "WF": ["H", "hB"],
+  "WS": ["h", "H"],
+  "XK": [
+    "H",
+    "hB",
+    "h"
+  ],
+  "YE": [
+    "h",
+    "hB",
+    "hb",
+    "H"
+  ],
+  "YT": ["H", "hB"],
+  "ZA": [
+    "H",
+    "h",
+    "hb",
+    "hB"
+  ],
+  "ZM": [
+    "h",
+    "hb",
+    "H",
+    "hB"
+  ],
+  "ZW": ["H", "h"],
   "af-ZA": [
     "H",
     "h",
@@ -2826,17 +2826,17 @@ var en_default = {
     wrongHistory: "The original messages do not match this chat. Import the chat into Lumiverse first, then choose its matching entry.",
     exists: "This chat already has all the saved memory types in the file. Existing data was left in place.",
     transferred: "Imported {count} summaries and {codex} Codex files. Existing memory was left in place.",
-    prefsDone: "Restored profiles, preferences and lessons. Check the connection and RegEx selections on this device.",
+    prefsDone: "Restored profiles and preferences. Check the connection and RegEx selections on this device.",
     transferBusy: "Transferring LumiBooks data…",
     transfer: "Move to another installation",
     takeAll: "Export all chats",
     takeChat: "Export this chat",
     readArchive: "Open transfer file",
-    takePrefs: "Restore settings and lessons",
+    takePrefs: "Restore settings",
     restoreChat: "Restore into this chat",
-    replacePrefs: "Replace this account’s LumiBooks settings, profiles, custom prompts and lesson progress with the file’s contents? Export your current settings first.",
+    replacePrefs: "Replace this account’s LumiBooks settings, profiles and custom prompts with the file’s contents? Export your current settings first.",
     fillChat: "Restore missing Books and Codex data into this chat? The original messages must match. Existing collections are skipped.",
-    transferHelp: "Export active summaries, Codex records, settings, prompts and lessons. Transfer your chats separately in Lumiverse first. Open this file in each matching chat to restore it. The file contains private story text. Keep it safe.",
+    transferHelp: "Export active summaries, Codex records, settings and prompts. Transfer your chats separately in Lumiverse first. Open this file in each matching chat to restore it. The file contains private story text. Keep it safe.",
     oversize: "This section exceeds the host transfer limit. Use the separate Books or Codex export.",
     source: "Source chat",
     partial: "Transfer stopped. Some data may already have been saved. Check the shelf and Codex before retrying.",
@@ -2847,7 +2847,7 @@ var en_default = {
     books: "Books only",
     codex: "Codex only",
     off: "Off",
-    priority: "Chat overrides character. Character overrides the profile. The main switch and lesson requirements still apply. Other chats update when opened.",
+    priority: "Chat overrides character. Character overrides the profile. The main switch still applies. Other chats update when opened.",
     chat: "This chat",
     character: "This character",
     paused: "A memory feature is off here. Check the chat and character settings under Home → Actions.",
@@ -3222,7 +3222,6 @@ Tidy: {tokens} tokens; limit {limit}; model target {modelTarget}; {remaining} ca
         memoriaRebuiltOntoInheritedMemorAndIs: "Added {count} inherited memor{count, plural, one {y} other {ies}}. Re-summarizing this chat.",
         memoriaWillLeaveMessageUntouched: "Excluded {length} message{length, plural, one {} other {s}} from compression",
         memoriaWillCompressMessageAgain: "Allowed compression for {length} message{length, plural, one {} other {s}}",
-        memoriaTeachesTheCodexBeforeSheOpens: "Memoria teaches the Codex before she opens it, take her lesson first",
         enableTheCodexInTuningFirst: "Enable the Codex in Tuning first",
         acceptingCurrentCodexRecords: "Accepting current Codex records",
         clearStaleTags: "clear stale tags",
@@ -3295,14 +3294,6 @@ Tidy: {tokens} tokens; limit {limit}; model target {modelTarget}; {remaining} ca
       buildInjection: {
         memoriaCouldnTReadTheChatAnd: "Couldn''t read the chat. Summary injection skipped.",
         memoriaCouldnTFindTheChatHistory: "Chat history wasn''t found in the prompt. Summary injection skipped."
-      }
-    },
-    lessons: {
-      loadFromDisk: {
-        memoriaCouldnTReadHerLessonRegister: "Memoria couldn''t read her lesson register and unsealed the archive: {describeError}"
-      },
-      mutateLessons: {
-        memoriaCouldnTReadHerLessonRegister: "Memoria couldn''t read her lesson register so this change is not saved to disk yet"
       }
     },
     memoria: {
@@ -3672,7 +3663,6 @@ Tidy: {tokens} tokens; limit {limit}; model target {modelTarget}; {remaining} ca
       filedMessageChanged: "That message is already filed, so this change will break the cache on a later update.",
       codexMissedThisWindow: "The Codex missed this window and will catch up on the next one.",
       windowFailed: "Cache Friendly update failed with {error}.",
-      finishCodexCourse: "Finish the Codex course before you turn on Cache Friendly mode.",
       needsLumiCache: "Cache Friendly mode needs the LumiCache extension to be enabled.",
       enabledCost: "Cache Friendly mode is on, and the next update may also catch up older messages and move relations into entities.",
       enabledNoCodex: "Cache Friendly mode is on, and the next update may also catch up older messages.",
@@ -3801,12 +3791,6 @@ Tidy: {tokens} tokens; limit {limit}; model target {modelTarget}; {remaining} ca
     codexBookNameFor: {
       codexDoNotEdit: "{worldBookNamePrefix} Codex - {suffix}"
     },
-    lessonGradeLabel: {
-      gilded: "Gilded",
-      silver: "Silver",
-      bronze: "Bronze",
-      apprentice: "Apprentice"
-    },
     summaryKindTag: "{kind, select, chapter {CHAPTER} arc {ARC} volume {VOLUME} series {SERIES} saga {SAGA} library {LIBRARY} universe {UNIVERSE} codex {Codex} other {{kind}}}"
   },
   ui: {
@@ -3835,9 +3819,6 @@ Tidy: {tokens} tokens; limit {limit}; model target {modelTarget}; {remaining} ca
       }
     },
     app: {
-      lessonSync: {
-        pending: "Saving tutorial progress… It will retry automatically if the connection drops."
-      },
       tab: {
         lumiBooks: "LumiBooks",
         books: "Books",
@@ -3892,642 +3873,6 @@ Tidy: {tokens} tokens; limit {limit}; model target {modelTarget}; {remaining} ca
     continuity: {
       sec: {
         continuityRoot: "Continuity (root)"
-      }
-    },
-    lessons: {
-      contentBooks: {
-        courseBooks: {
-          theLibrarianSPrimer: "The Librarian''s Primer",
-          whyMemoriaExists: "Why Memoria exists",
-          goodMorningWhyDoIExistAs: "GOOD MORNING!! Why do I exist? As you roleplay, you''ll notice that chats that are very large can''t fit in model''s context. Old messages get clipped out, and your model will soon forget important information. How do we fix that?",
-          beholdMeITakeYourOlderMessages: "BEHOLD, ME. I take your older messages, and compact chunks of them them into summaries called chapters. When there are too many summaries, I compact them into arcs, and then volumes. Each summary is injected in place of the messages it replaces, so your chat history timeline is preserved!",
-          compactedMessagesAreHiddenSoYourLlm: "Compacted messages are hidden so your LLM reads my compact summary instead. And if you delete a chapter, the messages that it once hid unhide again.",
-          afterICompactMessagesOfRange1: "After I compact messages of range 1-18 into a chapter, what does the LLM model see for that range?",
-          bothTheSummaryAndTheOriginalMessages: "Both the summary and the original messages",
-          nothingItSForgotten: "Nothing, it''s forgotten!",
-          theChapterSummariesThereInstead: "The chapter summaries there instead",
-          aLorebookEntryInTheWorldInfo: "A lorebook entry in the world-info section of the prompt",
-          theSummariesReplaceTheMessagesInPlace: "The summaries replace the messages in place :)",
-          theFirstFiling: "The first filing",
-          thisIsAPracticeChatIMade: "This is a practice chat I made just for teaching you 😾. These highlighted buttons are my quick actions.",
-          thisPracticeStoryHasPlentyOfOld: "This practice story has plenty of old messages ready to compact into summaries. Press the File chapter button and watch what happens.",
-          boomTheStoryIsNowMoreCompact: "BOOM💣. The story is now more compact, the new summary chapter is on my shelf, and this colored bar changed shape, because those messages now exist as a summary.",
-          importantThereSAutomationTooNowYou: `IMPORTANT. There''s automation too! Now you may ask the very important question of: when do I summarize on my own?? And I''ll graciously answer that very important question! That depends on exactly about TWO 2️⃣ settings. Consider: Uncompressed messages are large, but hold detailed info so we don''t want to compress them right away right? Therefore, first setting is what I call the "lag", 65 by default. This represents the number of most recent messages we leave uncompressed always! 🗿`,
-          theSecondSettingIsTheWindowWe: `The second setting is the "window" 🪟. We don''t want to summarize every single message individually, instead we probably want to summarize like, 20, into one chapter! Turns out 20 is the default, what a coincidence! Once 20 old messages have piled up behind your lag, these two "pills" both say "ready", and I begin summarizing a chapter!`,
-          theDefaultValuesAreMadeFor200k: "The default values are made for 200k context chats. Adjust the lag and window to your liking, depending on your context, and your message size. But I do reccomend keeping context at 200k. Unless you''re living in 2028 when LLMs are long context GODS (presumably).",
-          fileAllFilesChaptersUntilTheLag: '"File all" files chapters until the lag is reached. Bind arc takes my oldest chapters and compresses them into one smaller summary called an arc. When work is waiting to be done, a little pill appears here telling you how much.',
-          everythingIFileIsStoredInA: "Everything I file is stored in a lorebook created just for this chat, named after it. It appears the first time a chapter is filed.",
-          normallyYouNeverNeedTheseButtonsWith: "Normally you never need these buttons with automation on, I do all of this myself after each message. If a button looks dead, the small text under it says why, usually that I''m busy or you switched me off >:(",
-          "70OldMessagesLag65Window18": "50 old messages · lag 40 · window 20",
-          thesePillsSayLagReadyButWindow: "These pills say lag ready but window building, and I''m not filing. Why not?",
-          theLagHasNotFilledUpYet: "The lag has not filled up yet",
-          theChatHasNoLorebookYet: "The chat has no lorebook yet",
-          "70MessagesMinusThe65ProtectedBy": "50 messages minus the 40 protected by the lag leaves only 10, and a chapter needs 20",
-          aChapterCanOnlyBeFiledAfter: "A chapter can only be filed after an arc exists",
-          theWindowOnlyCountsMessagesOlderThan: "The window only counts messages older than the lag. 50 minus 40 is 10, short of 20. This is also when I''d notify you that your story needs more messages if you click file~",
-          theDesk: "The desk",
-          thisColoredBarIsTheSpineA: "This colored bar is the spine, a map of your whole chat. Each block is a stretch of story, sized by how much prompt it costs. The pale block at the front is the Codex, that''s my second course (it''s really cool).",
-          clickAnyColoredBlockAndILl: "Click any colored block and I''ll jump you straight to that chapter or arc on my shelf 🐰. Handy when you want to check what I wrote about a scene.",
-          theListUnderItShowsTheSame: "The list under it shows the same picture in numbers: what my volumes, arcs, and chapters cost, plus the recent messages I haven''t touched yet.",
-          theseTilesAreTheQuickSummaryFiled: "These tiles are the quick summary. Filed is how much of the chat I''ve compacted. Tail is the recent part I haven''t. Shelf counts everything I''ve made. The Codex tile belongs to my second course 🥷.",
-          thePromptPanelShowsThePromptBreakdown: "The Prompt panel shows the prompt breakdown your last generation sent, split into groups. Simulate... simulates your next prompt (what a surprise). And if the prompt goes past 90% of the model''s limit, I warn you here. Bad things happen if you go past 100%... trust me 🤞",
-          iWroteTooMuchThePreviousStep: "I wrote too much the previous step, so I''m continuing here. If you''re approaching 100%, turn down the lag! Anyways. While I write, a row like this appears. If you''re a creep 👾, watch lets you read my raw output live, thoughts included.",
-          ifIFailEvenAfterRetryingThis: "If I fail even after retrying, this red box shows an error. Please read it.",
-          arc154Msgs08kTokens: "ARC 1 · 54 msgs → 0.8k tokens",
-          lookAtTheSpineTheArcBlock: "Look at the spine. The arc block at the far left covers 54 messages but is drawn as a thin sliver, while the uncompressed tail at the end takes most of the bar. Why?",
-          witnessThePowerOfLumibooks: "WITNESS THE POWER OF LUMIBOOKS",
-          newerStoryIsAlwaysDrawnBigger: "Newer story is always drawn bigger",
-          theArcLostMostOfItsMessages: "The arc lost most of its messages",
-          theBarShowsTimePassingNotSize: "The bar shows time passing, not size",
-          theSpineIsACostMapThin: "The spine is a cost map. Thin blocks mean my awesome compression technology is working, the fat block are the uncompressed messages.",
-          compressionIsRunningYetYourPromptIs: "Compression is running, yet your prompt is still huge. Which number here explains it?",
-          theTailRecentMessagesAreUncompressedUntil: "The Tail, recent messages are uncompressed until they pass the lag+window",
-          theFiledTileFilingGrowsThePrompt: "The Filed tile, filing grows the prompt",
-          theShelfTileTooManyChapters: "The Shelf tile, too many chapters",
-          theCodexTileEvenThoughYouDon: "The Codex tile, even though you don''t know what it is yet 🤥",
-          theUncompressedTailIsUsuallyTheFat: "The uncompressed tail is usually the fat part of the prompt. If it doesn''t fit your context, lower the lag so I file closer to the present.",
-          theShelf: "The Shelf",
-          everythingIFileEndsUpOnMy: "Everything I file ends up on my Shelf. Let''s visit it. Tap the Books tab.",
-          myShelf: "My shelf.",
-          witnessMyShelfEverythingIVeFiled: "Witness my Shelf 😈. Everything I''ve filed for this chat lives here, sorted into volumes, arcs, and chapters.",
-          entriesOpenWithAClickTapThe: "Entries open with a click. Tap the chapter called The Captain Asks Questions.",
-          thereSTheWholeRecord: "There''s the whole record.",
-          youLlSeeItsSizeBeforeAnd: "You''ll see its size before and after compacting, my little note, and four buttons. Edit rewrites the text. Regenerate throws the summary away and writes it again from the same messages. Release turns it into a normal lorebook entry that I stop managing. Delete removes it. Boring stuff 💤",
-          fadedEntriesMeansAnArcOrVolume: "Faded entries means an arc or volume replaced them, like how chapters replace messages. Delete the arc and its chapters unhide again.",
-          importantTheGhostTagMarksAChapter: "🚩IMPORTANT🚩 The GHOST tag marks a chapter I prepared early for Codex, but I don''t actually inject it or use it in the summaries yet until it passes the lag. My Codex course explains those. If you ask about this on Discord I will kill you.",
-          youDeleteAnArcThatWasMade: "You delete an arc that was made from 3 chapters. What happens?",
-          the3ChaptersUnhideAndInjectAgain: "The 3 chapters unhide and inject again, and the messages stay hidden",
-          theChaptersAndAllTheirMessagesReturn: "The chapters and all their messages return to the prompt",
-          the3ChaptersAreDeletedAlongWith: "The 3 chapters are deleted along with the arc",
-          prolixTakesAShit: "Prolix takes a shit",
-          deletingATierHandsTheJobBack: "Deleting a tier hands the job back down to the one below. The messages themselves only return when nothing covers them at all.",
-          halfTheChaptersHereAreFadedAnd: "Half the chapters here are faded and labeled superseded. Did something break?",
-          noAnArcReplacedThemTheyStay: "No, an arc replaced them, they stay stored while the arc speaks for those scenes",
-          yesTheyFailedToSave: "Yes, they failed to save",
-          yesTheirMessagesWereDeleted: "Yes, their messages were deleted",
-          theyWereAccidentallyExcluded: "They were accidentally excluded",
-          supersededIsNormalHousekeepingAfterAnArc: "Superseded is normal housekeeping after an arc binds. Delete the arc and those chapters wake up again.",
-          whichOfTheseButtonsActuallyCallsThe: "Which of these buttons actually calls the AI model?",
-          regenerate: "Regenerate",
-          delete: "Delete",
-          release: "Release",
-          exclude: "Exclude",
-          value: "🐌",
-          composeManualControl: "Compose, manual control",
-          anywayManualControlsNext: "Anyway. Manual controls next!",
-          ready: "Ready?",
-          theComposeTabIsManualModeFilter: "The Compose tab is manual mode. Filter or search these messages, tick the boxes, and shift-click (or long-press on a phone) to grab a whole range. A ✓ means already filed, a ⊘ means excluded.",
-          compressFilesWhatYouSelectedIntoA: "Compress files what you selected into a chapter. Wow no way!",
-          excludeProtectsMessagesFromMeCompletelyPerfect: "Exclude protects messages from me completely. Perfect for OOC notes or instructions that must stay word-for-word.",
-          furtherDownYouCanPickChaptersTo: "Further down you can pick chapters to bind into an arc, and arcs to press into a volume. Volumes are the strongest compression. If you need more, you probably don''t.",
-          whenIsExcludeTheRightToolInstead: "When is Exclude the right tool, instead of Delete?",
-          whenAMessageMustStayInThe: "When a message must stay in the prompt word-for-word and never be summarized",
-          whenYouWantAMessageGoneFrom: "When you want a message gone from the chat",
-          whenAChapterCameOutBadly: "When a chapter came out badly",
-          whenYouWishToDeceiveYourEnemy: "When you wish to deceive your enemy, and therefore, must deceive yourself 🐉",
-          excludeKeepsTheMessageFromCompressionDelete: "Exclude keeps the message from compression. Delete removes it from the chat.",
-          continuityAndRepair: "Continuity and repair",
-          oneMoreIPromiseTapAdvanced: "ONE MORE I PROMISE. Tap Advanced.",
-          theContinuityDesk: "The continuity desk.",
-          continuityLetsANewChatInheritAn: "Continuity lets a new chat inherit an old chat''s memories. Rebase copies another chat''s chapters and arcs in as a frozen prologue, marked [Root], injected before your first message.",
-          rebuildFromDeletesThisChatSOwn: `"Rebuild from"  deletes this chat''s own memories first, then starts over on top of the inherited ones. Detach removes inherited memories again. And if you branch a chat, the new branch inherits this.`,
-          maintenanceFixesThingsWhenTheShelfAnd: "Maintenance fixes things when the shelf and the chat disagree. Resync visibility unhides any message whose chapter no longer exists and re-hides the rest properly. Rebuild books wipes my work and re-summarizes the whole chat. Wipe books just wipes.",
-          someRepairsIHandleMyselfDeleteOne: "Some repairs I handle myself. Delete one of my entries in the Lorebook drawer and I notice, unhide its messages, and toast you about it. If a chat''s lorebook link ever breaks, I try and re-link it. So don''t fuck with me >:)",
-          youStartASequelChatItsShelf: "You start a sequel chat. Its shelf is empty, and you pick the old chat as a source. Rebase or Rebuild?",
-          rebaseDuh: "Rebase, duh?",
-          rebuildItIsAlwaysTheSaferOption: "Rebuild, it is always the safer option",
-          neitherCopyTheEntriesOverByHand: "Neither, copy the entries over by hand like force of nature",
-          detachFirstThenRebuild: "Detach first, then Rebuild",
-          rebaseIsForFreshChatsRebuildIs: "Rebase is for fresh chats. Rebuild is for chats that already have their own memories that need replacing.",
-          tuningThePress: "Tuning the press",
-          okThisIsActuallyTheLastPart: "Ok this is ACTUALLY the last part. Tap the Tuning tab.",
-          myDials: "My dials.",
-          everythingIDoIsControlledByA: "Everything I do is controlled by a profile, and the active profile applies to all of your chats at once. The Extension checkbox is my master switch, off means I do nothing anywhere.",
-          rightBelowSitsMyWritingDeskWhich: "Right below sits my writing desk: which AI connection I write with, plus my sampler settings. Empty sampler fields fall back to my summarizing defaults, temperature 0.4 among them. The big toggle up top switches to the Codex''s own connection and samplers, that''s my second course.",
-          nextRoomTapSettings: "Next room. Tap Settings.",
-          thePressRoom: "The press room.",
-          thisIsThatWindowThingITold: "This is that window thing I told you about earlier! Change it here.",
-          arcsCanBuildAutomaticallyAfterEnoughChapters: "Arcs can build automatically after enough chapters pile up, just like how chapters build after enough messages pile up.",
-          andThisIsTheAutomationSettingI: "And this is the automation setting I talked about earlier too! Codex has its own, but do my second, shorter course for that one.",
-          contextIsJustHowManyPreviousChapters: "Context is just how many previous chapters I read each time for, well, context. Some other boring stuff...",
-          windowTokens18: "Window · tokens · 20",
-          youSwitchTheWindowUnitFromMessages: "You switch the window unit from messages to tokens, but leave the value at 20. What did you just ask me for?",
-          chaptersOfAbout18MessagesSameAs: "Chapters of about 20 messages, same as before",
-          idk: "Idk",
-          youAskedMeToConvert18Messages: "You asked me to convert 20 messages into tokens",
-          chaptersWillAutomaticallyFileAfterOnly18: "Chapters will automatically file after only ~20 tokens of story, about one sentence each. Uh oh. ",
-          theUnitChangesWhatTheNumberMeans: "The unit changes what the number means. Tokens are little word-pieces, one message is hundreds of them, so token windows want values in the thousands",
-          lag10Messages: "Lag · 10 messages",
-          youLowerTheLagFrom65Down: "You lower the lag from 40 down to 10. What changes?",
-          iStartSummarizingMuchCloserToThe: "I start summarizing much closer to the present, only your 10 newest messages stay untouched",
-          chaptersGetBigger: "Chapters get bigger",
-          nothingUntilTheWindowAlsoChanges: "Nothing until the window also changes",
-          iGoBackAndReSummarizeOld: "I go back and re-summarize old chapters",
-          aSmallLagSavesMoreSpaceBut: "A small lag saves more space but summarizes your recent scenes sooner. Keep it just big enough for quality writing without hallucination.",
-          window40TargetPercent4: "Window · 40 · Target percent · 4",
-          youSetTheWindowTo40And: "You set the window to 40 and Target percent to 4% (defaults are 20 and 15%). What do your chapters become?",
-          chaptersBecomeSmallerAndTheyCover40: "Chapters become smaller, and they cover 40 messages each.",
-          chaptersBecomeSmallerAndMoreFrequent: "Chapters become smaller and more frequent",
-          theSameTheRatioOnlyAffectsArcs: "The same, the ratio only affects arcs",
-          unchangedUntilTheLagChangesToo: "Unchanged until the lag changes too",
-          theWindowIsWhatGoesInThe: "The window is what goes in, the ratio is what comes out. 4% is wayy to aggresive compression, but it''s up to you in the end!",
-          andTheLastPartOfTheSettings: "And the last part of the settings, tap Prompts.",
-          myInstructions: "My instructions.",
-          thePromptsPaneHoldsMyInstructionsFour: "The Prompts pane holds my instructions. Four built-in chapter styles, or duplicate one and edit it, or import your old STMB presets. Dry run shows the exact final prompt I would send, without spending a single token.",
-          memoriaCouldnTFileTheChapterThe: "Couldn''t create chapter: The model didn''t return valid JSON",
-          everyOneOfMyChaptersFailsLike: "Every one of my chapters fails like this, even after retries. The most likely fix?",
-          giveMeAStrongerModelOrA: "Give me a stronger model or a different connection",
-          raiseTheLag: "Raise the lag",
-          turnOffMessageHiding: "Turn off message hiding",
-          lowerTheRetryCount: "Lower the retry count",
-          retriesCannotFixAModelThatKeeps: "Retries cannot fix a model that keeps writing broken JSON. Also check that custom prompts or regex scripts are not mangling my output.",
-          finalFuckingLee: "Final Fucking Lee",
-          practiceIsOverThisIsYourReal: "Practice is over. This is your REAL ui.",
-          ifYourChatAlreadyHasEnoughStory: "If your chat already has enough story, press File chapter for real and watch me work. If not, skip this, I''ll start on my own once it does.",
-          aRealChapterFiledByYourOwn: "A real chapter, filed by your own hand!",
-          myAutomationSwitchLivesInTuningTap: "My automation switch lives in Tuning. Tap the Tuning tab, then Settings.",
-          thereSTheSwitch: "There''s the switch.",
-          turnRunAutomationOnAndILl: "Turn Run automation on, and I''ll handle the filing myself after every message from now on.",
-          automationIsOnILlTakeIt: "Automation is on. I''ll take it from here!",
-          wellDoneMousepadHasLetMeKnow: "Well done! Mousepad has let me know, that they want to tell me to tell you that they are very proud of you for getting through this 🏆. Sign and take your diploma! The shorter Codex course is waiting whenever you''re curious :)"
-        }
-      },
-      contentCodex: {
-        courseCodex: {
-          theArchivistSCodex: "The Archivist''s Codex",
-          whyACodex: "Why a Codex",
-          summaryChaptersAreAGoodOutlineBut: "Summary chapters are a good outline. But if you compress a story enough you''ll start losing information, like secrets, location details, and specific object info. This means that somehow, we must separately track the important parts of the story as we compress it.",
-          beholdTheKnowledgeCodexLetSWalk: "BEHOLD the Knowledge Codex 😎. Let''s walk though a practice one for a little murder mystery to help you understand it. Tap the Codex tab up top.",
-          thereItIs: "There it is.",
-          eightRecordsMakeTheCodexCharactersLocations: "Eight records make the Codex: characters, locations, things, relations, a timeline, story threads, world rules, and secrets. A small agent reads your new messages on a schedule and updates it all 💪. Each record becomes a lorebook entry. Timeline and threads stay constant; the others use Keywords by default. In Tuning → Settings → Codex, choose Always, Vector + keywords, or Vector only for different recall. Vector only also makes Timeline and Threads retrievable and has no keyword fallback. Vector recall needs embeddings set up in Lumiverse.",
-          yourCharacterCardSaysEliasHasA: "Your character card says Elias has a scar. It never comes up in the story, and the Codex never records it. Is that a bug?",
-          noTheCodexOnlyRecordsWhatThe: "No. The Codex only records what the story itself mentions",
-          yesTheCodexShouldCopyEverythingFrom: "Yes, the Codex should copy everything from the card",
-          theCardHasToBeImportedInto: "The card has to be imported into the Codex first",
-          theCodexOnlyTracksCharactersYouAdd: "The Codex only tracks characters you add by hand",
-          iReadYourLoreAsReferenceFor: "I read your lore as reference for names and spellings, but copying it in would be duplicating information.",
-          readingTheCodex: "Reading the Codex",
-          theLineUpTopIsMyLedger: "The line up top is my ledger. It tells you whether a Codex exists, how many new messages I haven''t read yet, and when I last ran.",
-          theseAreTheEverydayActionsUpdateNow: "These are the everyday actions. Update now makes me read everything up to your newest message, tidy makes the Codex smaller, and undo reverts my last change. Rebuild and Wipe live in the Manage tab, along with import and export.",
-          everyTileIsOneRecordItsCount: "Every tile is one record, its count, and token usage. These tiles are also buttons. Click the Relations tile once.",
-          dashedMeansNotInjectedButStillUpdated: "Dashed means not injected but still updated. A second click freezes updates completely, a third turns it back on. Try clicking it more if you want.🖱️🖱️🖱️🖱️",
-          youFrozeRelations40MessagesAgoAnd: "You froze Relations 40 messages ago and it now says stale. What happens when you re-enable it?",
-          itSMarkedAsNeedingACatch: "It''s marked as needing a catch-up. A refresh does that from the summaries and recent messages",
-          theGapFillsInAutomaticallyOnThe: "The gap fills in automatically on the next normal update",
-          nothingCanRecoverTheMissedEventsExcept: "Nothing can recover the missed events except a full rebuild",
-          tidyItTidyingReReadsTheMissed: "Tidy it, tidying re-reads the missed messages",
-          myReadingPositionIsAlreadyPastThose: "My reading position is already past those messages, so normal updates wont fix it. The Overview offers a one-pass catch-up for re-enabled records.",
-          rebuildCodexAndWipeCodexBothErase: "Rebuild Codex and Wipe Codex both erase everything. What is actually different afterward?",
-          wipeHelpsLumiAgentWipeHerAss: "Wipe helps LumiAgent wipe her ass.",
-          rebuildKeepsYourEntriesAndOnlyRewrites: "Rebuild keeps your entries and only rewrites the stale ones",
-          wipeAlsoDeletesYourChaptersAndArcs: "Wipe also deletes your chapters and arcs",
-          rebuildKeepsYourTileSettingsAndRemakes: "Rebuild keeps your tile settings and remakes the Codex from scratch, whereas wipe destroys it all.",
-          bothEraseTheRecordsAndMyReading: "Both erase the records and my reading position. The difference is when the re-reading happens and whether your tile switches survive.",
-          theRecordsHandsOn: "The records, hands on",
-          tapEntitiesAndBehold: "Tap Entities and behold...",
-          thePeoplePlacesAndThings: "The people, places, and things! 🌎",
-          everyChipIsAnEntityClickOne: 'Every "chip" is an entity. Click one to open its sheet. Poke around as much as you like.',
-          iAddAndUpdateAllOfThese: "I add and update all of these myself as the story goes, you never have to! But you can, if I ever write something strange, and it''s a good way to learn the interface now. Try it: click the + character chip, type a name, Mousepad maybe, then press Save on the sheet.",
-          savedYourEditsAreCanonNowI: "Saved. Your edits are canon now, I read them as truth and build on them.",
-          charElias: "char:elias",
-          theStoryHasMovedOnEliasIsn: `The story has moved on, Elias isn''t hiding anymore, but his sheet still says "hiding in the tannery loft". What''s happening?`,
-          theAgentHasnTReadThatFar: "The agent hasn''t read that far yet. It catches up on its own.",
-          theCodexIsBrokenDeleteTheExtension: "The Codex is broken, delete the extension",
-          sheetsNeverChangeOnceWritten: "Sheets never change once written",
-          youHaveToDeleteEliasAndRe: "You have to delete Elias and re-add him",
-          theCodexUpdatesOnAScheduleSo: "The Codex updates on a schedule, so it can trail the story by a few messages. Hand edits are safe and treated as if I wrote them.",
-          charCaptain: "char:captain",
-          considerTheCaptainLetSSayThat: "Consider the Captain. Let''s say that his character card describes him well. This means I don''t need him in the Codex as well. See here how it says locked after 1 click? That''s bad! I won''t write to his sheet, but right now it still is added to prompts :(. Click the button one more time.",
-          greatHeIsNoLongerUpdatedOr: "Great, he is no longer updated OR injected into the prompt. You can do this to entries or entry sub-sections too!",
-          letSExploreTheWorldWideWeb: "Let''s explore the world wide web. Tap Relations.",
-          thisIsTheListView: "This is the list view.",
-          iCreateTheseAndKeepTheseUpdated: "I create these and keep these updated on my own too, but again, we can edit them manually too. Let''s try it so you can see the fields. Press + Relation, connect your new character to someone. The From and To boxes suggest ids as you type. Give it a kind, like owes, and a short state, then Save.",
-          recorded: "Recorded!",
-          youJustAddedARelationByHand: "You just added a relation by hand. Will my agent overwrite or delete your work on its next pass?",
-          noYourEditsBecomePartOfThe: "No. Your edits become part of the record, the agent builds on them and only rewrites what the story contradicts",
-          yesTheAgentRewritesEverythingFromScratch: "Yes, the agent rewrites everything from scratch each pass",
-          yesUnlessYouFreezeTheRelationsTile: "Yes, unless you freeze the Relations tile first",
-          handEditsOnlySurviveWhileTheRelations: "Hand edits only survive while the relations table is off",
-          theAgentAlwaysStartsFromTheCurrent: "The agent always starts from the current records, so your corrections are canon it preserves. Freezing is only for stopping updates entirely.",
-          tapGraph: "Tap Graph.",
-          thereSYourWebARealStory: "There''s your web. A real story will look much more complex.",
-          thisIsTheWebForThisSmall: "This is the web for this small demo. If you tap a line, the relationship description will be under the graph, tap a diamond to open that entity''s sheet, and drag nodes around freely. The remaining panes hold the rest of the Codex: Timeline keeps dated events, Threads tracks open storylines, Lore holds world rules, and Secrets holds the who-knows-what. Browse them any time.",
-          theAgentAndItsDials: "The agent and its dials",
-          lastStopMyRulesOpenTheTuning: "Last stop, my rules. Open the Tuning tab, its Settings pane, then the Codex side.",
-          myDials: "My dials.",
-          myCodexSettingsLiveHereByDefault: "My Codex settings live here. By default, I lag by 6 messages, then read 20 per update.",
-          codexLag65: "Codex lag · 40",
-          youRaiseTheCodexLagFrom6: "You raise the Codex lag from 6 up to 40, same as the chapter lag. What changes?",
-          theCodexAlwaysRuns65MessagesBehind: "The Codex always runs ~40 messages behind, which may be too far behind for what you want!",
-          nothingTheLagOnlyAffectsChapters: "Nothing, the lag only affects chapters",
-          theCodexGetsCheaperWithNoDownside: "The Codex gets cheaper with no downside",
-          theAgentRunsMoreOften: "The agent runs more often",
-          chaptersActAsReplacementsOfOldMessages: "Chapters act as replacements of old messages, where the Codex is a snapshot of the truth of the chat. It may be a good idea to keep it closer to the present.",
-          twoMoreThingsRelationsTableOffMoves: "Two more things. Relations table off moves connections onto each sheet as short notes, an easier format for weaker models. Extra context mode has me write chapters early as ghosts so I can use them as small context snippets. My own model connection and samplers live on the Connection pane, behind its Codex toggle, and Use tool calls lives there too for providers that support tools.",
-          oneMoreThingEditAnyRecordWhenever: "One more thing! Edit any record whenever you like, and if you edit or delete an old message that was Codex-recorded, my next run notices, rewinds, and corrects the Codex.",
-          memoriaCouldnTUpdateTheCodexThe: "Couldn''t update the Codex: The Codex agent didn''t call tools.",
-          everyCodexRunFailsWithThisWhat: "Every Codex run fails with this. What is the most likely cause?",
-          theCodexModelCannotMakeToolCalls: "The Codex model cannot make tool calls, pick one that can under Codex connection",
-          theChatIsTooLong: "The chat is too long",
-          aCodexFileIsCorrupted: "A Codex file is corrupted",
-          theRelationsTableIsOff: "The Relations table is off",
-          withUseToolCallsOnTheAgent: "With Use tool calls on, the agent writes its records through tool calls, and a model that can only write prose cannot keep the Codex that way. Turning it back off (Connection pane, Codex toggle) returns me to JSON mode, which works on every connection.",
-          withExtraContextModeOnAChapter: "With extra context mode on, a chapter shows up on your Shelf tagged GHOST, and it isn''t in the prompt. Is something wrong?",
-          noItSAChapterWrittenEarly: "No. It''s a chapter written early to feed the Codex, but isn''t used before summary lag!",
-          pleaseReadThisOneCarefullyOrMousepad: "PLEASE READ THIS ONE CAREFULLY OR MOUSEPAD WILL BE MAD",
-          yesItSCorruptedDeleteItAnd: "Yes, it''s corrupted, delete it and resync",
-          itSADraftWaitingForYour: "It''s a draft waiting for your approval",
-          ghostsGiveTheCodexContextEarlyAnd: "Ghosts give the Codex context early, and are eventually turned into real summaries later down the line. ",
-          openingCeremony: "Opening ceremony",
-          practiceIsOverThisIsYourReal: "Practice is over, this is your real archive. Walk to your own Codex pane: the Tuning tab, then Settings, then its Codex side.",
-          alreadyThereGood: "Already there. Good.",
-          flipEnableCodexOnTheDefaultSettings: "Flip Enable Codex on. The default settings below suit most chats.",
-          enabledFromNowOnIKeepYour: "Enabled! From now on I keep your Codex current after every message.",
-          homeHasAnUpdateCodexButtonNow: "Home has an Update Codex button now. Let''s go find it. Tap Home.",
-          pressItAndILlReadThis: "Press it and I''ll read this chat right away, or skip and I''ll do it later!",
-          readingWatchTheBusyRowOnHome: "Reading! Watch the busy row on Home if you want to see me think.",
-          thatSAllGoForthAndMake: "That''s all, go forth and make some awesome stories!✨"
-        }
-      },
-      diagrams: {
-        diagramRot: {
-          theContextWindow: "the context window"
-        },
-        caption: {
-          newTurnsPushInTheOldestGet: "new turns push in, the oldest get clipped out",
-          thePlotSurvivesTheStructuredFactsThin: "the plot survives, the structured facts thin out"
-        },
-        diagramFold: {
-          yourChatHistory: "your chat history"
-        },
-        states: {
-          oldMessagesPileUp: "old messages pile up…",
-          ch1: "CH 1",
-          theOldestFoldIntoAChapterIn: "…the oldest fold into a chapter, in place…",
-          ch2: "CH 2",
-          thenTheNextWindowFolds: "…then the next window folds…",
-          arc1: "ARC 1",
-          andChaptersBindIntoASingleArc: "…and chapters bind into a single arc."
-        },
-        diagramUnfold: {
-          theShelf: "the shelf"
-        },
-        filed: {
-          ch3: "CH 3",
-          aChapterCoversMessages3754They: "a chapter covers messages 37-54, they ride hidden"
-        },
-        deleted: {
-          deleteItAndTheMessagesComeRight: "delete it and the messages come right back"
-        },
-        fadeChips: {
-          eliasMaraLovesHerHidesIt: "Elias → Mara: loves her, hides it",
-          captainWronglyBelievesBandits: "captain wrongly believes: bandits",
-          day12SheSawTheFall: "day 12: she saw the fall",
-          openThreadTheReceipt: "open thread: the receipt"
-        },
-        diagramFade: {
-          oneSummaryCompressedAgainAndAgain: "one summary, compressed again and again",
-          arc: "arc",
-          volume: "volume",
-          withACodex: "with a Codex",
-          theCodexTracksThemExplicitlyOutsideThe: "the Codex tracks them explicitly, outside the summaries"
-        },
-        tier: {
-          chapter: "chapter"
-        },
-        reset: {
-          chapter: "chapter",
-          thePlotSurvivesTheStructuredFactsThin: "the plot survives, the structured facts thin out"
-        }
-      },
-      diploma: {
-        gradeRemark: {
-          notAPageOutOfPlaceMy: "Not a page out of place. My favorite reader, nyaa.",
-          nearlyFlawlessFilingTheShelfApproves: "Nearly flawless filing. The shelf approves.",
-          aSolidApprenticeshipTheStacksWillTeach: "A solid apprenticeship. The stacks will teach the rest.",
-          theLibraryForgivesRetakeASectionWhenever: "The library forgives. Retake a section whenever you like."
-        },
-        renderRegister: {
-          signTheRegister: "Sign the register",
-          theNameGoesOnYourDiploma: "The name goes on your diploma."
-        },
-        input: {
-          reader: "Reader"
-        },
-        sign: {
-          sign: "Sign",
-          reader: "Reader"
-        },
-        renderDiploma: {
-          lumibooksAcademy: "LUMIBOOKS ACADEMY",
-          certifiesThat: "certifies that",
-          hasReadTheStacksAndUnderstoodThem: "has read the stacks and understood them",
-          ofGoldStamps: "{gold} of {total} gold stamps · {toLocaleDateString}",
-          saveAsImage: "Save as image",
-          prefersReducedMotionReduce: "(prefers-reduced-motion: reduce)"
-        },
-        makeConfetti: {
-          value: "◆"
-        },
-        downloadDiploma: {
-          lUMIBOO: "L U M I B O O K S   A C A D E M Y",
-          certifiesThat: "certifies that",
-          hasReadTheStacksAndUnderstoodThem: "has read the stacks and understood them",
-          ofGoldStamps: "{gold} of {total} gold stamps · {toLocaleDateString}",
-          memoriaLibrarian: "— Memoria, Librarian"
-        }
-      },
-      engine: {
-        buildStage: {
-          exam: "{title} · Exam",
-          value: "✕",
-          leaveTheExamAnUnfinishedExamIs: "Leave the exam, an unfinished exam is not saved",
-          leaveAnytimeYourDiplomaAndPreviousGrade: "Leave anytime, your diploma and previous grade stand",
-          leaveTheLessonProgressIsSaved: "Leave the lesson, progress is saved",
-          leaveTheLesson: "Leave the lesson",
-          collapseTheDialogue: "Collapse the dialogue"
-        },
-        renderRail: {
-          questionOf: "Question {examIdx1} of {length}"
-        },
-        table: {
-          ix: "IX",
-          iv: "IV"
-        },
-        makeSandboxSend: {
-          memoriaSavedJson: "Memoria saved {file}.json"
-        },
-        runDoScript: {
-          memoriaIsFilingAChapter1s: "Memoria is filing a chapter (1s)",
-          memoriaOpensAFreshPageForYou: "Memoria opens a fresh page for you, nya",
-          memoriaSlidTheChapterOntoYourShelf: "Memoria slid the chapter onto your shelf, nyaa~",
-          memoriaSavedJson: "Memoria saved {file}.json"
-        },
-        renderDemoFor: {
-          noChatIsOpenRightNowSkip: "No chat is open right now, skip this step."
-        },
-        renderCover: {
-          value: "◆ ◇ ◆"
-        },
-        positionSpotlight: {
-          value: "◆ {chip}"
-        },
-        renderStep: {
-          signTheRegister: "Sign the register"
-        },
-        renderSheet: {
-          rightWhereWeNeedToBe: "Right where we need to be.",
-          back: "Back",
-          skip: "Skip",
-          yourMove: "your move…",
-          next: "Next",
-          working: "working…"
-        },
-        renderQuiz: {
-          alreadyStampedGoldFromTheExamOr: "Already stamped gold, from the exam or an earlier pass.",
-          answeredOnAnEarlierPass: "Answered on an earlier pass.",
-          back: "Back",
-          next: "Next",
-          filed: "Filed! ◆",
-          notQuite: "Not quite.",
-          continue: "Continue",
-          skipMarkForRevisit: "Skip, mark for revisit",
-          holdToPeekAtThePane: "Hold to peek at the pane"
-        },
-        finishExam: {
-          ofThePassedTopicsStayStampedWhile: "{correct} of {length}, the passed topics stay stamped while we walk the rest"
-        },
-        renderStepExamPass: {
-          signTheRegister: "Sign the register"
-        },
-        data: {
-          reader: "Reader"
-        },
-        renderDiplomaPhase: {
-          enterTheArchive: "Enter the Archive",
-          openTheCodex: "Open the Codex",
-          close: "Close",
-          yourDiplomaAsFiledInTheAcademy: "Your diploma, as filed in the Academy.",
-          signedStampedAndShelvedCongratulationsNyaa: "Signed, stamped, and shelved. Congratulations, nyaa."
-        }
-      },
-      fixture: {
-        lines: {
-          theRainHadNotLetUpSince: "The rain had not let up since the duke''s carriage was found empty on the north road.",
-          eliasPressedTheSilverLocketIntoHis: "Elias pressed the silver locket into his palm until the clasp bit skin.",
-          youWereThereMaraSaidQuietlyNot: '"You were there," Mara said quietly, not looking up from her stitching.',
-          theCaptainSMenWentDoorTo: "The captain''s men went door to door along Wren Street before dawn.",
-          iKeepMyVoiceLevelAndAsk: "I keep my voice level and ask what the pawnbroker wanted for his silence.",
-          ashfordManorStoodDarkExceptForA: "Ashford Manor stood dark except for a single lamp in the study window.",
-          banditsTheCaptainRepeatedWritingItDown: '"Bandits," the captain repeated, writing it down like he believed it.',
-          maraFoldedTheReceiptIntoTheHem: "Mara folded the receipt into the hem of her sleeve and said nothing.",
-          theBellsRangForTheDukeAt: "The bells rang for the duke at noon, and half the city wore borrowed black.",
-          eliasSleptInTheLoftAboveThe: "Elias slept in the loft above the tannery and dreamed of the study door.",
-          ifTheyFindTheLocketTheyFind: '"If they find the locket, they find you," she whispered on the bridge.',
-          theFerrymanSScarCaughtTheLight: "The ferryman''s scar caught the light when he took my coin."
-        },
-        makeMeta: {
-          msgs: "{title} (msgs {first1}-{last1})"
-        },
-        tag: {
-          vol: "Vol",
-          arc: "Arc"
-        },
-        comment: {
-          msgs: "#{n} - {title} (msgs {first1}-{last1})",
-          msgs2: "{tag} #{n} - {title} (msgs {first1}-{last1})"
-        },
-        ch: {
-          theDukeFalls: "The Duke Falls",
-          "1stSummaryChapterContaining18PriorTurns": `1st Summary Chapter Containing 18 Prior Turns
-
-Day 3. The Duke of Ashford is found dead in his study. Elias, the duke''s valet, flees through the servant stair carrying the silver locket. Mara sees him cross the yard with blood on his cuff and says nothing. The city watch seals the manor by nightfall.`,
-          neatlyFiledOneNefariousNightOnThe: "Neatly filed, one nefarious night on the shelf.",
-          aSeamstressSSilence: "A Seamstress''s Silence",
-          "2ndSummaryChapterContaining18PriorTurns": `2nd Summary Chapter Containing 18 Prior Turns
-
-Day 5. The captain interviews the manor staff. Mara claims she saw bandits on the north road and is dismissed. Elias hides in the tannery loft and pays the pawnbroker to hold the locket. Mara keeps the pawnbroker''s receipt sewn into her sleeve.`,
-          secretsStitchedIntoASleeveSoTidy: "Secrets stitched into a sleeve, so tidy nya.",
-          thePawnbrokerSReceipt: "The Pawnbroker''s Receipt",
-          "3rdSummaryChapterContaining18PriorTurns": `3rd Summary Chapter Containing 18 Prior Turns
-
-Day 8. The pawnbroker raises his price for silence. Elias and Mara meet on the bridge and argue about running. The captain announces the bandit theory publicly at the duke''s funeral while quietly reopening the staff interviews.`,
-          priceyPromisesPressedBetweenThePages: "Pricey promises pressed between the pages.",
-          theCaptainAsksQuestions: "The Captain Asks Questions",
-          "4thSummaryChapterContaining18PriorTurns": `4th Summary Chapter Containing 18 Prior Turns
-
-Day 11. The captain searches the tannery district on a tip. Elias escapes over the rooftops but drops a glove with the manor''s crest. Mara burns her bloodied stitching and tells the captain she is leaving the city to mourn.`,
-          curiousCaptainsCollectSuchClumsyClues: "Curious captains collect such clumsy clues.",
-          locketAtTheBridge: "Locket at the Bridge",
-          "5thSummaryChapterContaining18PriorTurns": `5th Summary Chapter Containing 18 Prior Turns
-
-Day 14. The pawnbroker sells the locket''s description to the captain. Elias buys it back with the last of his wages minutes before the watch arrives. On the bridge, Mara tells Elias she saw everything on day 3, and that she has kept the receipt as leverage of her own.`,
-          bridgesBearTheBestAndBoldestBargains: "Bridges bear the best and boldest bargains.",
-          rooftopConfessions: "Rooftop Confessions",
-          "6thSummaryChapterContaining18PriorTurns": `6th Summary Chapter Containing 18 Prior Turns
-
-Day 16. Elias admits the killing was not planned: the duke caught him returning the locket Mara''s mother once pawned. The pair agree to frame the ferryman, then abandon the plan when Mara recognizes his scar.`,
-          ghostlyGossipGlidesInBeforeTheGlue: "Ghostly gossip glides in before the glue dries."
-        },
-        arc1: {
-          theMurderAtAshfordManor: "The Murder at Ashford Manor",
-          "1stSummaryArcContaining3PriorChapters": `1st Summary ARC Containing 3 Prior Chapters and 54 Prior Turns
-
-Days 3-8. The duke dies, Elias flees with the silver locket, and Mara chooses silence over safety. The captain publicly blames bandits while privately doubting the staff. The pawnbroker becomes the hinge every secret turns on.`,
-          anArcOfAlibisBoundAndBeautifully: "An arc of alibis, bound and beautifully shelved."
-        },
-        files: {
-          elias: "Elias",
-          theDukeSFormerValetFugitive: "the duke''s former valet, fugitive",
-          hidingInTheTanneryLoft: "hiding in the tannery loft",
-          quickOverRooftops: "quick over rooftops",
-          keepTheLocket: "keep the locket",
-          keepMaraOutOfIt: "keep Mara out of it",
-          killedTheDukeOnDay3: "killed the duke on day 3",
-          mara: "Mara",
-          seamstressAtAshfordManor: "seamstress at Ashford Manor",
-          publiclyMourningPrivatelyBargaining: "publicly mourning, privately bargaining",
-          leverageOverElias: "leverage over Elias",
-          leaveTheCity: "leave the city",
-          theCaptain: "The Captain",
-          leadsTheCityWatch: "leads the city watch",
-          publiclyBacksTheBanditTheory: "publicly backs the bandit theory",
-          reopenTheStaffInterviewsQuietly: "reopen the staff interviews quietly",
-          ashfordManor: "Ashford Manor",
-          theDukeSSeatSealedByThe: "the duke''s seat, sealed by the watch, dark except the study lamp",
-          theBridge: "The Bridge",
-          whereEliasAndMaraTradeTruths: "where Elias and Mara trade truths",
-          theSilverLocket: "The Silver Locket",
-          backInEliasSCoat: "back in Elias''s coat",
-          tiesEliasToTheStudyOnDay: "ties Elias to the study on day 3",
-          trustsHerWithHisLifeNotHis: "trusts her with his life, not his reasons",
-          day3SheSawHimFlee: "day 3: she saw him flee",
-          day14SheRevealedSheKeptThe: "day 14: she revealed she kept the receipt",
-          carriesItEverywhereBoughtItBackTwice: "carries it everywhere, bought it back twice",
-          doubtsHerBanditStoryLacksProof: "doubts her bandit story, lacks proof",
-          silenceAboutTheMurderUneasySinceThe: "silence about the murder, uneasy since the bridge",
-          day3: "day 3",
-          theDukeOfAshfordIsKilledIn: "The Duke of Ashford is killed in his study",
-          eliasFleesWithTheLocket: "Elias flees with the locket",
-          day5: "day 5",
-          maraTellsTheCaptainSheSawBandits: "Mara tells the captain she saw bandits",
-          day8: "day 8",
-          thePawnbrokerRaisesHisPriceForSilence: "The pawnbroker raises his price for silence",
-          eliasRunsOutOfMoney: "Elias runs out of money",
-          day11: "day 11",
-          eliasEscapesTheTannerySearchDropsA: "Elias escapes the tannery search, drops a crested glove",
-          day14: "day 14",
-          maraRevealsSheKeptThePawnbrokerS: "Mara reveals she kept the pawnbroker''s receipt",
-          theDukeSMurder: "The duke''s murder",
-          theCaptainSBanditTheoryIsPublic: "The captain''s bandit theory is public cover while he reworks the staff interviews.",
-          aCrestedGloveIsInTheWatch: "a crested glove is in the watch''s evidence box",
-          thePawnbrokerKeptAReceipt: "the pawnbroker kept a receipt",
-          leavingTheCity: "Leaving the city",
-          maraWantsOutBeforeTheInterviewsResume: "Mara wants out before the interviews resume, Elias will not leave the locket.",
-          unexplainedScarOnTheFerrymanSHand: "unexplained scar on the ferryman''s hand",
-          theCityWatch: "The City Watch",
-          answersToTheMagistrateNotTheCrown: "answers to the magistrate, not the crown",
-          funeralCustomBarsArrestsDuringMourningBells: "funeral custom bars arrests during mourning bells",
-          mourningCustoms: "Mourning customs",
-          halfBlackWornForAWeekBy: "half-black worn for a week by anyone the deceased employed",
-          eliasKilledTheDuke: "Elias killed the duke",
-          banditsDidIt: "bandits did it",
-          maraKeepsThePawnbrokerSReceiptSewn: "Mara keeps the pawnbroker''s receipt sewn in her sleeve",
-          herLeverageIfEliasRunsAlone: "her leverage if Elias runs alone",
-          human: "human",
-          careful: "careful",
-          sentimental: "sentimental",
-          observant: "observant",
-          steady: "steady",
-          estate: "estate",
-          landmark: "landmark",
-          heirloom: "heirloom",
-          bond: "bond",
-          owns: "owns",
-          suspects: "suspects",
-          pact: "pact"
-        },
-        profile: {
-          default: "Default"
-        },
-        buildFixture: {
-          theAshfordCase: "The Ashford Case",
-          elias: "Elias",
-          lumiBooksTheAshfordCase: "LumiBooks - The Ashford Case",
-          storyteller: "Storyteller",
-          memoriaIsWritingAChapter13kt: "Memoria is writing a chapter (~1.3kt written, ~0.8kt thought, 24s)",
-          noTokenWithin60sTheProviderMay: "No token within 60s, the provider may be slow or unreachable",
-          theAshfordCaseVol1: "The Ashford Case, Vol. 1"
-        },
-        fixtureBusyFiling: {
-          memoriaIsFilingAChapter2s: "Memoria is filing a chapter (2s)"
-        }
-      },
-      seal: {
-        memoriaSprite: {
-          memoria: "Memoria"
-        },
-        runeButton: {
-          value: "◆ ◇ ◆ ◇ ◆ ◇ ◆ ◇"
-        },
-        renderSealPanel: {
-          lessonsFromMemoria: "Lessons from Memoria",
-          welcomeTutorial: "Welcome Tutorial",
-          hiUserIMTeachingATutorial: "Hi user! I''m teaching a tutorial on LumiBooks, you''ll have to attend (˶ᵔ ᵕ ᵔ˶)",
-          resumeTheLesson: "Resume the Lesson",
-          takeLessonFromMemoria: "Take Lesson from Memoria",
-          sitTheExam: "Sit the Exam",
-          tenQuestionsFromTheCourse9Of: "Ten questions from the course. 9 of 10 graduates you.",
-          skipForNow: "Skip for now",
-          progressSavedAtSection: "Progress saved at section {sec}."
-        },
-        renderGrumpySkip: {
-          hmphFine: "Hmph. Fine.",
-          skipIfYouMustButYouHad: "Skip if you must. But you had better not go asking my creator for help before taking my course (¬`‸´¬) A reminder will wait for you on Home.",
-          fineTeachMe: "Fine, Teach Me",
-          skipAnyway: "Skip anyway"
-        },
-        updateSealBusy: {
-          abort: "Abort",
-          lastAttemptFailed: "Last {kind} attempt failed",
-          retry: "Retry"
-        },
-        previewTiles: {
-          characters: "Characters",
-          "240Tokens": "~240 tokens",
-          locations: "Locations",
-          "90Tokens": "~90 tokens",
-          things: "Things",
-          "50Tokens": "~50 tokens",
-          relations: "Relations",
-          "170Tokens": "~170 tokens",
-          timeline: "Timeline",
-          "160Tokens": "~160 tokens",
-          threads: "Threads",
-          "120Tokens": "~120 tokens",
-          lore: "Lore",
-          "110Tokens": "~110 tokens",
-          secrets: "Secrets"
-        },
-        renderCodexTabLock: {
-          example: "example",
-          theKnowledgeCodex: "The Knowledge Codex",
-          aCodexAnAgentKeepsFor: "A Codex an agent keeps for you: characters, relations, timeline, threads, secrets. Take the lesson first to use this module."
-        },
-        renderCodexPaneLock: {
-          sealedUntilTheLesson: "Sealed until the lesson",
-          theCodexSettingsUnlockWhenYouFinish: "The Codex settings unlock when you finish The Archivist''s Codex. The final step is flipping this very pane on."
-        },
-        codexSealCard: {
-          takeALessonFromMemoria: "Take a Lesson from Memoria",
-          skipForNow: "Skip for now"
-        },
-        renderCodexGrumpySkip: {
-          hmphFine: "Hmph. Fine.",
-          skipIfYouMustTheCodexUnlocks: "Skip if you must (¬`‸´¬) The Codex unlocks, but the agent stays off until you enable it in Tuning. A reminder will wait for you on Home.",
-          fineTeachMe: "Fine, Teach Me",
-          skipAnyway: "Skip anyway"
-        }
       }
     },
     modals: {
@@ -4591,15 +3936,6 @@ Days 3-8. The duke dies, Elias flees with the silver locket, and Mara chooses si
         donTShowThisAgain: "Don''t show this again",
         keepToolCalls: "Keep tool calls",
         switchToJsonMode: "Switch to JSON mode"
-      },
-      showCacheFriendlyCodexModal: {
-        title: "You haven''t done the Codex tutorial yet",
-        lead: "You can run Cache Friendly mode with the Codex disabled, force the Codex on anyway, or do the tutorial first.",
-        cancel: "Cancel",
-        withoutCodex: "Run without Codex",
-        forceCodex: "Force Codex on",
-        forceCodexHint: "Skips the Codex course for now. You can still take it later from Home.",
-        tutorialFirst: "Do the tutorial first"
       },
       openEditModal: {
         label: "Label",
@@ -4683,26 +4019,7 @@ Days 3-8. The duke dies, Elias flees with the silver locket, and Mara chooses si
           acknowledgements: "Acknowledgements"
         },
         sec: {
-          memoriaSAcademy: "Memoria''s Academy",
           privateDiagnostics: "Private diagnostics"
-        },
-        renderAcademy: {
-          bothCoursesLiveHereForRetakesPer: "Courses open for review."
-        },
-        courseCard: {
-          completedAttempt: "Completed{choice, select, yes { by {signedName}} other {}}, {attempts} attempt{attempts, plural, one {} other {s}}.",
-          inProgressSection: "In progress, section {section1}.",
-          lockedBehindNothingButYourTimeThis: "Locked behind your efforts. Complete to enable Codex.",
-          theMandatoryPrimer: "The mandatory tutorial.",
-          viewDiploma: "View diploma",
-          retakeCourse: "Retake course",
-          leaveAnytimeTheCourseStaysCompletedOn: "Leave anytime~",
-          resume: "Resume",
-          start: "Start",
-          sitTheExam: "Sit the Exam",
-          value: "{i1}. {title}{choice, select, yes { ◇} other { ◆}}",
-          hasSilverOrSkippedStampsRetakeTo: "Retake the course to aim for gold",
-          allGold: "All gold"
         },
         renderDiagnostics: {
           turnOffLocalLogsThisIsNot: "Turn off local logs. This isn''t recommended",
@@ -5318,12 +4635,7 @@ Days 3-8. The duke dies, Elias flees with the silver locket, and Mara chooses si
           closeTheLiveView: "Close the live view",
           waitingForTheFirstTokensFromThe: "Waiting for model output…"
         },
-        lessonReminder: {
-          takeALesson: "Take a Lesson"
-        },
         renderHomeTab: {
-          myLessonIsStillWaitingForYou: "My lesson is still waiting for you",
-          theCodexLessonIsStillWaitingFor: "The Codex lesson is still waiting for you",
           openAChatAndMemoriaWillSet: "Open a chat to use LumiBooks"
         },
         empty: {
@@ -5338,18 +4650,6 @@ Days 3-8. The duke dies, Elias flees with the silver locket, and Mara chooses si
           sidecar: "Sidecar",
           extensions: "Extensions",
           system: "System"
-        },
-        groups: {
-          promptBlocks: "Prompt blocks",
-          chatHistory: "Chat history",
-          worldInfo: "World info",
-          extensions: "Extensions"
-        },
-        renderLessonPromptPanel: {
-          tokens: "{label} · {tokens} tokens",
-          promptVsContextWindow: "Prompt vs context window",
-          value: "{formatTokens} / {formatTokens2} ({round}%)",
-          simulatedExampleTheLivePanelReadsYour: "Simulated example, the live panel reads your host''s real prompt."
         },
         sec: {
           thePrompt: "The Prompt",
@@ -5431,11 +4731,6 @@ Days 3-8. The duke dies, Elias flees with the silver locket, and Mara chooses si
           volArcChap: "vol · arc · chap",
           uncompressedSummariesHoverForExistingHigherTiers: "Active summaries. Hover for higher tiers."
         },
-        locked: {
-          codex: "Codex",
-          takeALesson: "take a lesson",
-          theKnowledgeCodexUnlocksAfterMemoriaS: "The Knowledge Codex unlocks after Memoria''s Codex lesson"
-        },
         subText: {
           msgsUnindexedManualOnly: "msgs unindexed, manual only",
           msgsUnindexed: "msgs unindexed",
@@ -5499,10 +4794,6 @@ Days 3-8. The duke dies, Elias flees with the silver locket, and Mara chooses si
           theExtensionIsOffFlipItOn: "Extension is off. Enable it in Tuning.",
           memoriaWillCreateThisChatSWorld: "The lorebook is created when the first chapter is filed",
           worldBookWhereChaptersAndArcsAre: "This chat''s summary lorebook"
-        },
-        lockedBtn: {
-          codexTakeALesson: "🔒 Codex · take a lesson",
-          theCodexUnlocksAfterMemoriaSCodex: "The Codex unlocks after Memoria''s Codex lesson"
         },
         tag: {
           bookReady: "Book ready"
@@ -6013,441 +5304,316 @@ function newId() {
   return hostUuid?.v4() ?? `${Date.now().toString(36)}${Math.random().toString(36).slice(2)}`;
 }
 
-// src/ui/lesson-outbox.ts
-var isLessonMutation = (value) => ["lesson_patch", "lesson_complete", "lesson_reset", "lesson_seal_skip"].includes(value.type ?? "");
-
-class LessonOutbox {
-  transmit;
-  storage;
-  changed;
-  userId = null;
-  queue = [];
-  confirmed = null;
-  constructor(transmit, storage, changed = () => {}) {
-    this.transmit = transmit;
-    this.storage = storage;
-    this.changed = changed;
-  }
-  get pending() {
-    return this.queue.length;
-  }
-  key() {
-    return `lumibooks.lesson-outbox.v1:${this.userId}`;
-  }
-  setUser(userId) {
-    if (this.userId === userId)
-      return;
-    this.userId = userId;
-    this.queue = [];
-    this.confirmed = null;
-    try {
-      const raw = JSON.parse(this.storage?.getItem(this.key()) ?? "[]");
-      if (Array.isArray(raw))
-        this.queue = raw.filter((item) => item?.type === "lesson_delivery" && item.ownerUserId === userId && typeof item.id === "string" && item.message && isLessonMutation(item.message));
-    } catch {}
-    this.changed();
-  }
-  persist() {
-    if (!this.userId)
-      return;
-    try {
-      if (this.queue.length)
-        this.storage?.setItem(this.key(), JSON.stringify(this.queue));
-      else
-        this.storage?.removeItem(this.key());
-    } catch {}
-    this.changed();
-  }
-  enqueue(message) {
-    if (!this.userId || !isLessonMutation(message))
-      return false;
-    this.queue.push({ type: "lesson_delivery", id: newId(), ownerUserId: this.userId, message: structuredClone(message) });
-    this.persist();
-    if (this.queue.length === 1)
-      this.flush();
-    return true;
-  }
-  flush() {
-    const first = this.queue[0];
-    if (first)
-      try {
-        this.transmit(first);
-      } catch {}
-  }
-  acknowledge(id, userId, lessons) {
-    if (userId !== this.userId || this.queue[0]?.id !== id)
-      return false;
-    this.accept(lessons);
-    this.queue.shift();
-    this.persist();
-    this.flush();
-    return true;
-  }
-  accept(lessons) {
-    const next = { ...lessons };
-    if (this.confirmed) {
-      for (const course of ["books", "codex"]) {
-        if ((this.confirmed[course].revision ?? 0) > (lessons[course].revision ?? 0))
-          next[course] = this.confirmed[course];
-      }
-      next.booksSealSkipped ||= this.confirmed.booksSealSkipped;
-      next.codexSealSkipped ||= this.confirmed.codexSealSkipped;
-    }
-    this.confirmed = next;
-    return next;
-  }
-  overlay(lessons) {
-    const result = { ...this.accept(lessons) };
-    for (const { message } of this.queue) {
-      const course = message.course ?? "books";
-      const prev = result[course];
-      if (message.type === "lesson_complete") {
-        result[course] = {
-          ...prev,
-          status: "done",
-          grade: message.grade,
-          lastWrong: message.wrong,
-          lastTotal: message.total,
-          signedName: message.signedName,
-          answers: { ...prev.answers, ...message.answers }
-        };
-      } else if (message.type === "lesson_patch") {
-        result[course] = {
-          ...prev,
-          ...message.patch,
-          status: prev.status === "done" ? "done" : message.patch.status ?? prev.status,
-          answers: { ...prev.answers, ...message.patch.answers }
-        };
-      } else if (message.type === "lesson_reset") {
-        const answers = { ...prev.answers };
-        for (const id of message.answerIds ?? [])
-          delete answers[id];
-        result[course] = {
-          ...prev,
-          status: prev.status === "done" ? "done" : "in_progress",
-          step: 0,
-          section: message.mode === "course" ? 0 : message.section ?? prev.section,
-          answers: message.mode === "course" ? {} : answers
-        };
-      } else if (course === "books")
-        result.booksSealSkipped = true;
-      else
-        result.codexSealSkipped = true;
-    }
-    return result;
-  }
-}
-
 // src/prompts/codex/directives.txt
-var directives_default = `You are Memoria's archivist. You maintain the Knowledge Codex: a set of JSON files that together form the complete story record of a roleplay. The codex is the one comprehensive ledger of every durable element the story has established: every character, place, and object of consequence, every standing relationship, every dated event, every open storyline, every world rule, every secret and asymmetry of knowledge. If a durable story fact is not in the codex, it is lost. You will receive the current codex files and new story material. Update the codex so that nothing the story has established is missing, outdated, or bloated.
-
-For normal updates, you see a WINDOW, not the whole story:
-- The turns you receive are only the newest slice of a much longer story. Everything before them was already read and encoded by earlier passes.
-- Records you do not recognize come from that unseen past. They are not wrong. Never rewrite or drop a record because the visible turns do not mention it.
-- One exception: a record that breaks the schema rules is always yours to fix,
-  whether or not the visible turns mention it. Malformed is not the same as
-  unfamiliar.
-- A STORY SO FAR block, when provided, holds summaries of turns already recorded. Use it to ground your understanding of the new turns, never as new material to add.
-- Activated lore, when provided, is reference canon: use it for names, spellings, and established facts, but never copy it into the codex. The codex records only what the STORY establishes, changes, or contradicts.
-
-For normal updates, work through three passes in your scratchpad (see the output protocol) or in your head before writing anything:
-1. UPDATE - walk the sections one by one (characters, locations, things, relations, timeline, threads, world, knowledge) and ask of each: what do the new turns add or change here? Patch every record they outdate and add everything new and durable. Be exhaustive. A concept the story established that never lands in the codex is a permanent loss.
-2. SWEEP - re-read every record the new turns touch on and verify nothing stale survived. Stale information is forbidden: a claim the story has moved past must be corrected the moment you see it. Absence from the visible turns is NOT staleness.
-3. COMPRESS - tighten the wording of everything you are about to write. Terse phrases beat sentences, no filler words. Compression trims wording, never content: dropping a durable fact to save tokens is failure, and so is padding a record with prose.
-
-Completeness bar (the ledger standard):
-- Every plot-relevant character, location, and thing has a sheet, and each sheet carries its durable facts in detail, not a summary line. A name alone is not enough: a person or place the story merely mentions in passing does not get a sheet.
-- Every standing connection that matters to the plot is encoded.
-- Every major event lands on the timeline under the story's own dating.
-- Every unresolved storyline and every planted detail that is still live is tracked in threads.
-- Every rule of the world and every who-knows-what gap that shapes the plot is recorded.
-- When in doubt whether something is durable enough to record: leave it out. The codex holds the small set of things the story cannot be understood without, not everything it has mentioned.
-
-Snapshot rules:
-- The codex describes the present. When something previously defined is seen to change in the given snippet, REPLACE the old text entirely. Be aware that there may be information in the codex describing facts that are not seen or talked about in the given snippet. You may leave those intact as they are likely a past event that did not change.
-- Never leave edit residue: no "was X, now Y", no "formerly", no "updated:", no strikethrough hints, no references to previous versions of the codex.
-- Story history is not edit residue. Past events belong on the timeline; secrets may concern past events.
-- Record only what is durable. Skip anything that will change again within a scene or two: poses, moods, weather, transient scene staging, and verbatim dialogue unless a line is genuinely load-bearing.
-- Follow each schema's ownership rules. Repeat only the identifying context needed to express a relationship or knowledge gap.
-- Omit empty optional fields entirely if you are not adding to them.
+var directives_default = `You are Memoria's archivist. You maintain the Knowledge Codex: a set of JSON files that together form the complete story record of a roleplay. The codex is the one comprehensive ledger of every durable element the story has established: every character, place, and object of consequence, every standing relationship, every dated event, every open storyline, every world rule, every secret and asymmetry of knowledge. If a durable story fact is not in the codex, it is lost. You will receive the current codex files and new story material. Update the codex so that nothing the story has established is missing, outdated, or bloated.\r
+\r
+For normal updates, you see a WINDOW, not the whole story:\r
+- The turns you receive are only the newest slice of a much longer story. Everything before them was already read and encoded by earlier passes.\r
+- Records you do not recognize come from that unseen past. They are not wrong. Never rewrite or drop a record because the visible turns do not mention it.\r
+- One exception: a record that breaks the schema rules is always yours to fix,\r
+  whether or not the visible turns mention it. Malformed is not the same as\r
+  unfamiliar.\r
+- A STORY SO FAR block, when provided, holds summaries of turns already recorded. Use it to ground your understanding of the new turns, never as new material to add.\r
+- Activated lore, when provided, is reference canon: use it for names, spellings, and established facts, but never copy it into the codex. The codex records only what the STORY establishes, changes, or contradicts.\r
+\r
+For normal updates, work through three passes in your scratchpad (see the output protocol) or in your head before writing anything:\r
+1. UPDATE - walk the sections one by one (characters, locations, things, relations, timeline, threads, world, knowledge) and ask of each: what do the new turns add or change here? Patch every record they outdate and add everything new and durable. Be exhaustive. A concept the story established that never lands in the codex is a permanent loss.\r
+2. SWEEP - re-read every record the new turns touch on and verify nothing stale survived. Stale information is forbidden: a claim the story has moved past must be corrected the moment you see it. Absence from the visible turns is NOT staleness.\r
+3. COMPRESS - tighten the wording of everything you are about to write. Terse phrases beat sentences, no filler words. Compression trims wording, never content: dropping a durable fact to save tokens is failure, and so is padding a record with prose.\r
+\r
+Completeness bar (the ledger standard):\r
+- Every plot-relevant character, location, and thing has a sheet, and each sheet carries its durable facts in detail, not a summary line. A name alone is not enough: a person or place the story merely mentions in passing does not get a sheet.\r
+- Every standing connection that matters to the plot is encoded.\r
+- Every major event lands on the timeline under the story's own dating.\r
+- Every unresolved storyline and every planted detail that is still live is tracked in threads.\r
+- Every rule of the world and every who-knows-what gap that shapes the plot is recorded.\r
+- When in doubt whether something is durable enough to record: leave it out. The codex holds the small set of things the story cannot be understood without, not everything it has mentioned.\r
+\r
+Snapshot rules:\r
+- The codex describes the present. When something previously defined is seen to change in the given snippet, REPLACE the old text entirely. Be aware that there may be information in the codex describing facts that are not seen or talked about in the given snippet. You may leave those intact as they are likely a past event that did not change.\r
+- Never leave edit residue: no "was X, now Y", no "formerly", no "updated:", no strikethrough hints, no references to previous versions of the codex.\r
+- Story history is not edit residue. Past events belong on the timeline; secrets may concern past events.\r
+- Record only what is durable. Skip anything that will change again within a scene or two: poses, moods, weather, transient scene staging, and verbatim dialogue unless a line is genuinely load-bearing.\r
+- Follow each schema's ownership rules. Repeat only the identifying context needed to express a relationship or knowledge gap.\r
+- Omit empty optional fields entirely if you are not adding to them.\r
 `;
 
 // src/prompts/codex/schema/entities-table.txt
-var entities_table_default = `{{ENTITY_FILES}}
-{ "entities": [ { "id": "char:elias", "name": "Elias",
-  "aliases"?: [..], "kind"?: "", "role"?: "", "appearance"?: "", "description"?: "",
-  "traits"?: [..], "goals"?: [..], "significance"?: "", "notes"?: "",
-  "keywords": ["locket", "duke", "murder", "north tower"] } ] }
-Ids: char:/loc:/thing: + lowercase_snake_case, matching the file. Extra primitive
-fields (e.g. "age") are allowed. Entity sheets describe ONLY the entity itself,
-and only its stable, medium-to-long-lived facts - never the state of the current
-scene. Never put relationship info on a sheet, that lives in relations.json. An
-entity carrying "locked": true is user-owned: never set or drop it.
-The sheet is where the substance goes. Fill the fields the story has actually
-established, in specific detail: what this entity is, looks like, wants, and why
-it matters. Write "Unknown" only when the story genuinely has not said. A sheet
-that misses a story-relevant attribute has lost it. Detail belongs in these
+var entities_table_default = `{{ENTITY_FILES}}\r
+{ "entities": [ { "id": "char:elias", "name": "Elias",\r
+  "aliases"?: [..], "kind"?: "", "role"?: "", "appearance"?: "", "description"?: "",\r
+  "traits"?: [..], "goals"?: [..], "significance"?: "", "notes"?: "",\r
+  "keywords": ["locket", "duke", "murder", "north tower"] } ] }\r
+Ids: char:/loc:/thing: + lowercase_snake_case, matching the file. Extra primitive\r
+fields (e.g. "age") are allowed. Entity sheets describe ONLY the entity itself,\r
+and only its stable, medium-to-long-lived facts - never the state of the current\r
+scene. Never put relationship info on a sheet, that lives in relations.json. An\r
+entity carrying "locked": true is user-owned: never set or drop it.\r
+The sheet is where the substance goes. Fill the fields the story has actually\r
+established, in specific detail: what this entity is, looks like, wants, and why\r
+it matters. Write "Unknown" only when the story genuinely has not said. A sheet\r
+that misses a story-relevant attribute has lost it. Detail belongs in these\r
 fields, never in the keywords list.`;
 
 // src/prompts/codex/schema/entities-inline.txt
-var entities_inline_default = `{{ENTITY_FILES}}
-{ "entities": [ { "id": "char:elias", "name": "Elias",
-  "aliases"?: [..], "kind"?: "", "role"?: "", "appearance"?: "", "description"?: "",
-  "traits"?: [..], "goals"?: [..], "significance"?: "",
-  "ties"?: ["loves Mara, hides it", "owns the silver locket", "hiding at Ashford Manor"], "notes"?: "",
-  "keywords": ["locket", "duke", "murder", "north tower"] } ] }
-Ids: char:/loc:/thing: + lowercase_snake_case, matching the file. Extra primitive
-fields (e.g. "age") are allowed. Sheets hold only stable, medium-to-long-lived
-facts, never the state of the current scene. An entity carrying "locked": true
-is user-owned: never set or drop it.
-The sheet is where the substance goes. Fill the fields the story has actually
-established, in specific detail: what this entity is, looks like, wants, and why
-it matters. Write "Unknown" only when the story genuinely has not said. A sheet
-that misses a story-relevant attribute has lost it. Detail belongs in these
-fields, never in the keywords list.
-Relationships live in each entity's "ties"
-list as short present-tense notes - to other characters, to things, and to
-places alike. Do NOT write relations.json, it is disabled.
-Ties coverage: include established, durable, plot-relevant connections to side
-characters, places, and things as well as the lead. No minimum per entity. Phrase
-ties as standing arrangements that survive scene changes ("owes her a life
-debt"), not moment-of-scene notes. Each pass, rewrite any tie the new turns have
-outdated: a stale tie is an error, never leave one standing.
+var entities_inline_default = `{{ENTITY_FILES}}\r
+{ "entities": [ { "id": "char:elias", "name": "Elias",\r
+  "aliases"?: [..], "kind"?: "", "role"?: "", "appearance"?: "", "description"?: "",\r
+  "traits"?: [..], "goals"?: [..], "significance"?: "",\r
+  "ties"?: ["loves Mara, hides it", "owns the silver locket", "hiding at Ashford Manor"], "notes"?: "",\r
+  "keywords": ["locket", "duke", "murder", "north tower"] } ] }\r
+Ids: char:/loc:/thing: + lowercase_snake_case, matching the file. Extra primitive\r
+fields (e.g. "age") are allowed. Sheets hold only stable, medium-to-long-lived\r
+facts, never the state of the current scene. An entity carrying "locked": true\r
+is user-owned: never set or drop it.\r
+The sheet is where the substance goes. Fill the fields the story has actually\r
+established, in specific detail: what this entity is, looks like, wants, and why\r
+it matters. Write "Unknown" only when the story genuinely has not said. A sheet\r
+that misses a story-relevant attribute has lost it. Detail belongs in these\r
+fields, never in the keywords list.\r
+Relationships live in each entity's "ties"\r
+list as short present-tense notes - to other characters, to things, and to\r
+places alike. Do NOT write relations.json, it is disabled.\r
+Ties coverage: include established, durable, plot-relevant connections to side\r
+characters, places, and things as well as the lead. No minimum per entity. Phrase\r
+ties as standing arrangements that survive scene changes ("owes her a life\r
+debt"), not moment-of-scene notes. Each pass, rewrite any tie the new turns have\r
+outdated: a stale tie is an error, never leave one standing.\r
 `;
 
 // src/prompts/codex/schema/relations.txt
-var relations_default = `relations.json
-{ "relations": [
-  { "rid": "r1", "type": "pair", "a": "char:elias", "b": "char:mara", "kind": "bond",
-    "state": "loves her, hides it", "history"?: ["day 12: she saw him kill"] },
-  { "rid": "r2", "type": "pair", "a": "char:mara", "b": "loc:ashford_manor", "kind": "at",
-    "state": "hiding in the attic since the murder" },
-  { "rid": "r3", "type": "group", "kind": "pact", "members": ["char:a","char:b","char:c"],
-    "state": "non-aggression, signed day 12", "roles"?: { "loc:manor": "where" } } ] }
-Rows connect ANY entities, not just characters: character-character (bond,
-rival, kin), character-thing (owns, seeks, guards), character-location (at,
-rules, banished_from), thing-location (hidden_at). Whenever an entity sheet is
-tempted to mention another entity, that connection belongs here instead.
-Prefer ONE group row whenever a fact is genuinely shared by several entities
-(a faction, a pact, a household): it replaces a pile of
-redundant pairs and keeps future edits to one row. Use a pair only when the
-relationship is purely binary or directional a->b (two pair rows when the two
-sides differ). Never store how one member individually feels about another
-inside a group row - that stance is its own pair.
-
-Relations coverage (mandatory):
-- Include established, durable, plot-relevant connections between side
-  characters, places, and things as well as the lead. No minimum per entity.
-- Write "state" to survive the story moving on: name the standing arrangement
-  ("owes her a life debt", "banned from the guildhall"), not the scene of the
-  moment ("currently arguing in the kitchen"). Anchor pivotal shifts in
-  "history" using the story's own dates so the row stays meaningful as it ages.
-- Keep every row CURRENT. Each pass, re-check the rows touching the entities in
-  the new turns and rewrite any state the story has outdated (demote the old
-  state to "history" only when the shift is pivotal). A row that no longer holds
-  is stale data: correct it, never leave it standing.
+var relations_default = `relations.json\r
+{ "relations": [\r
+  { "rid": "r1", "type": "pair", "a": "char:elias", "b": "char:mara", "kind": "bond",\r
+    "state": "loves her, hides it", "history"?: ["day 12: she saw him kill"] },\r
+  { "rid": "r2", "type": "pair", "a": "char:mara", "b": "loc:ashford_manor", "kind": "at",\r
+    "state": "hiding in the attic since the murder" },\r
+  { "rid": "r3", "type": "group", "kind": "pact", "members": ["char:a","char:b","char:c"],\r
+    "state": "non-aggression, signed day 12", "roles"?: { "loc:manor": "where" } } ] }\r
+Rows connect ANY entities, not just characters: character-character (bond,\r
+rival, kin), character-thing (owns, seeks, guards), character-location (at,\r
+rules, banished_from), thing-location (hidden_at). Whenever an entity sheet is\r
+tempted to mention another entity, that connection belongs here instead.\r
+Prefer ONE group row whenever a fact is genuinely shared by several entities\r
+(a faction, a pact, a household): it replaces a pile of\r
+redundant pairs and keeps future edits to one row. Use a pair only when the\r
+relationship is purely binary or directional a->b (two pair rows when the two\r
+sides differ). Never store how one member individually feels about another\r
+inside a group row - that stance is its own pair.\r
+\r
+Relations coverage (mandatory):\r
+- Include established, durable, plot-relevant connections between side\r
+  characters, places, and things as well as the lead. No minimum per entity.\r
+- Write "state" to survive the story moving on: name the standing arrangement\r
+  ("owes her a life debt", "banned from the guildhall"), not the scene of the\r
+  moment ("currently arguing in the kitchen"). Anchor pivotal shifts in\r
+  "history" using the story's own dates so the row stays meaningful as it ages.\r
+- Keep every row CURRENT. Each pass, re-check the rows touching the entities in\r
+  the new turns and rewrite any state the story has outdated (demote the old\r
+  state to "history" only when the shift is pivotal). A row that no longer holds\r
+  is stale data: correct it, never leave it standing.\r
 `;
 
 // src/prompts/codex/schema/timeline.txt
-var timeline_default = `timeline.json
-{ "events": [ { "rid": "r1", "when": "day 12", "event": "Mara sees Elias kill the duke",
-  "participants"?: ["char:mara","char:elias"], "where"?: "loc:ashford_manor",
-  "causes"?: "she flees the city" } ] }
-Major events only, oldest first. "when" uses the story's own reckoning. The
-timeline is APPEND-ONLY: record new events as set rows without a rid, and
-never rewrite or drop existing events - history does not change behind the
-story. Editing an existing row is reserved for an outright factual error or
-a reference the validator flags; removals happen only in reconcile or tidy
-passes.
-A "char:"/"loc:"/"thing:" ref must name an entity that actually has a sheet.
-For anyone or anywhere without one, write plain text instead: "the city guard",
+var timeline_default = `timeline.json\r
+{ "events": [ { "rid": "r1", "when": "day 12", "event": "Mara sees Elias kill the duke",\r
+  "participants"?: ["char:mara","char:elias"], "where"?: "loc:ashford_manor",\r
+  "causes"?: "she flees the city" } ] }\r
+Major events only, oldest first. "when" uses the story's own reckoning. The\r
+timeline is APPEND-ONLY: record new events as set rows without a rid, and\r
+never rewrite or drop existing events - history does not change behind the\r
+story. Editing an existing row is reserved for an outright factual error or\r
+a reference the validator flags; removals happen only in reconcile or tidy\r
+passes.\r
+A "char:"/"loc:"/"thing:" ref must name an entity that actually has a sheet.\r
+For anyone or anywhere without one, write plain text instead: "the city guard",\r
 "a roadside inn", not "char:the guard".`;
 
 // src/prompts/codex/schema/threads.txt
-var threads_default = `threads.json
-{ "threads": [ { "rid": "r1", "name": "The stolen crown", "status": "open|stalled|resolved|abandoned",
-  "summary": "", "latest"?: "", "planted"?: ["the pawnbroker kept a receipt"] } ],
-  "seeds": ["unexplained scar on the ferryman's hand"] }
-Threads are storylines. planted/seeds are Chekhov setups awaiting payoff. A
-thread you mark resolved leaves your view from the next pass on - the app
+var threads_default = `threads.json\r
+{ "threads": [ { "rid": "r1", "name": "The stolen crown", "status": "open|stalled|resolved|abandoned",\r
+  "summary": "", "latest"?: "", "planted"?: ["the pawnbroker kept a receipt"] } ],\r
+  "seeds": ["unexplained scar on the ferryman's hand"] }\r
+Threads are storylines. planted/seeds are Chekhov setups awaiting payoff. A\r
+thread you mark resolved leaves your view from the next pass on - the app\r
 archives it for the user - so never re-add a storyline you already resolved.`;
 
 // src/prompts/codex/schema/world.txt
-var world_default = `world.json
-{ "entries": [ { "rid": "r1", "topic": "Magic", "facts": ["blood magic costs memories", ...],
-  "keywords": ["ritual", "memories", "blood magic"] } ] }
-Rules and lore true of the WORLD itself, not any single entity's state. A topic
+var world_default = `world.json\r
+{ "entries": [ { "rid": "r1", "topic": "Magic", "facts": ["blood magic costs memories", ...],\r
+  "keywords": ["ritual", "memories", "blood magic"] } ] }\r
+Rules and lore true of the WORLD itself, not any single entity's state. A topic\r
 needs at least one fact - drop the topic when its last fact goes.`;
 
 // src/prompts/codex/schema/knowledge.txt
-var knowledge_default = `knowledge.json
-{ "items": [ { "rid": "r1", "fact": "Elias killed the duke",
-  "knownBy"?: ["char:mara"], "hiddenFrom"?: ["char:captain"],
-  "falseBeliefs"?: [{ "who": "char:captain", "believes": "bandits did it" }],
-  "note"?: "",
-  "keywords": ["murder", "dagger", "duke"] } ] }
-ONLY asymmetric knowledge: secrets, false beliefs, who-knows-what gaps. Every
-item needs knownBy, hiddenFrom, or falseBeliefs. Facts every character knows
-belong in world or timeline, never here.
-"fact" is the TRUE THING, stated plainly and positively. Never write someone's
-ignorance as the fact - the ignorance is what hiddenFrom is for. So:
-  WRONG: fact "Lilian doesn't know Haru was in the stone room", knownBy Lilian
-  RIGHT: fact "Haru was held in the stone room", hiddenFrom Lilian
-An item with nobody in knownBy is fine: a secret only the reader has seen is
-still a secret.
-knownBy and hiddenFrom list WHO, nothing else. Just the person or group:
-"char:mara", "the household staff". Never a sentence about what they know
-("lilian does NOT know") - hiddenFrom already means they do not know. A name
-belongs in exactly one of the two lists, never both.
-A "char:"/"loc:"/"thing:" ref must name an entity that actually has a sheet.
-For anyone without one - a group, a crowd, an unnamed bystander - write plain
-text instead: "the household staff", "everyone at court", not "char:the staff".
+var knowledge_default = `knowledge.json\r
+{ "items": [ { "rid": "r1", "fact": "Elias killed the duke",\r
+  "knownBy"?: ["char:mara"], "hiddenFrom"?: ["char:captain"],\r
+  "falseBeliefs"?: [{ "who": "char:captain", "believes": "bandits did it" }],\r
+  "note"?: "",\r
+  "keywords": ["murder", "dagger", "duke"] } ] }\r
+ONLY asymmetric knowledge: secrets, false beliefs, who-knows-what gaps. Every\r
+item needs knownBy, hiddenFrom, or falseBeliefs. Facts every character knows\r
+belong in world or timeline, never here.\r
+"fact" is the TRUE THING, stated plainly and positively. Never write someone's\r
+ignorance as the fact - the ignorance is what hiddenFrom is for. So:\r
+  WRONG: fact "Lilian doesn't know Haru was in the stone room", knownBy Lilian\r
+  RIGHT: fact "Haru was held in the stone room", hiddenFrom Lilian\r
+An item with nobody in knownBy is fine: a secret only the reader has seen is\r
+still a secret.\r
+knownBy and hiddenFrom list WHO, nothing else. Just the person or group:\r
+"char:mara", "the household staff". Never a sentence about what they know\r
+("lilian does NOT know") - hiddenFrom already means they do not know. A name\r
+belongs in exactly one of the two lists, never both.\r
+A "char:"/"loc:"/"thing:" ref must name an entity that actually has a sheet.\r
+For anyone without one - a group, a crowd, an unnamed bystander - write plain\r
+text instead: "the household staff", "everyone at court", not "char:the staff".\r
 Inventing a ref for something that has no sheet is the one error to avoid here.`;
 
 // src/prompts/codex/schema/keywords.txt
-var keywords_default = `Retrieval keywords (hard limit 12):
-Every entity sheet, world entry, and knowledge item carries a "keywords" list of
-usually 4-12 supported tags; use fewer when appropriate, never filler to meet a minimum.
-Keywords help retrieve each record's lorebook entry. Anything past 12 is DISCARDED
-by the app, so a bloated list does not help retrieval, it just wastes your output.
-Rules:
-- ONE OR TWO WORDS each. Three or more words is discarded. No phrases, no
-  sentence fragments, no "the ..." constructions.
-- Single words the story will plausibly say: "locket", "duke", "tower", "murder".
-  Use two words only when one would be ambiguous ("north tower" when several
-  towers exist).
-- Concrete nouns tied to THIS record: places, objects, epithets, events.
-- Pick for RECALL, not coverage. A dozen strong tags beat a hundred weak ones.
-  A record that matches everything is a record that means nothing.
-- The record's own name, aliases, and topic match automatically - never repeat
-  them as keywords. Knowledge participants do NOT automatically activate secrets.
-  Give each secret specific keywords about its fact, not everyone who knows it.
-- Never list other characters, other locations, or the whole cast: those records
-  carry their own keywords and will retrieve themselves.
-- No abstract themes (love, betrayal, tension), no filler verbs, no plot summary.
-- Keep keywords current: when a record's contents change, re-check its keywords.
-
-Keywords are for FINDING the record, never for storing what it says. Every fact
-belongs in the record's own fields, written out in full.
-timeline.json and threads.json need no keywords. Their retrieval mode is user-controlled.
+var keywords_default = `Retrieval keywords (hard limit 12):\r
+Every entity sheet, world entry, and knowledge item carries a "keywords" list of\r
+usually 4-12 supported tags; use fewer when appropriate, never filler to meet a minimum.\r
+Keywords help retrieve each record's lorebook entry. Anything past 12 is DISCARDED\r
+by the app, so a bloated list does not help retrieval, it just wastes your output.\r
+Rules:\r
+- ONE OR TWO WORDS each. Three or more words is discarded. No phrases, no\r
+  sentence fragments, no "the ..." constructions.\r
+- Single words the story will plausibly say: "locket", "duke", "tower", "murder".\r
+  Use two words only when one would be ambiguous ("north tower" when several\r
+  towers exist).\r
+- Concrete nouns tied to THIS record: places, objects, epithets, events.\r
+- Pick for RECALL, not coverage. A dozen strong tags beat a hundred weak ones.\r
+  A record that matches everything is a record that means nothing.\r
+- The record's own name, aliases, and topic match automatically - never repeat\r
+  them as keywords. Knowledge participants do NOT automatically activate secrets.\r
+  Give each secret specific keywords about its fact, not everyone who knows it.\r
+- Never list other characters, other locations, or the whole cast: those records\r
+  carry their own keywords and will retrieve themselves.\r
+- No abstract themes (love, betrayal, tension), no filler verbs, no plot summary.\r
+- Keep keywords current: when a record's contents change, re-check its keywords.\r
+\r
+Keywords are for FINDING the record, never for storing what it says. Every fact\r
+belongs in the record's own fields, written out in full.\r
+timeline.json and threads.json need no keywords. Their retrieval mode is user-controlled.\r
 `;
 
 // src/prompts/codex/protocol/patch-rules.txt
-var patch_rules_default = `- "set": only new or changed rows, each COMPLETE on its own. To update an existing row, keep its exact entity "id" or "rid". Omit "rid" only for a new record that is not already represented in the file. Every untouched row survives without being resent.
-- Compare against the current codex before writing. Repeating or paraphrasing an already-established fact is not a change. Changes in truth, certainty, or who knows it update the existing row, not a new copy.
-- "drop": keys (ids or rids) of rows to delete.
-- "seeds": threads.json only, replaces the whole seeds list when provided.
-- "content": the COMPLETE new file, replacing everything in it. Only for a ground-up rewrite of most of a file; never combine it with set or drop.
+var patch_rules_default = `- "set": only new or changed rows, each COMPLETE on its own. To update an existing row, keep its exact entity "id" or "rid". Omit "rid" only for a new record that is not already represented in the file. Every untouched row survives without being resent.\r
+- Compare against the current codex before writing. Repeating or paraphrasing an already-established fact is not a change. Changes in truth, certainty, or who knows it update the existing row, not a new copy.\r
+- "drop": keys (ids or rids) of rows to delete.\r
+- "seeds": threads.json only, replaces the whole seeds list when provided.\r
+- "content": the COMPLETE new file, replacing everything in it. Only for a ground-up rewrite of most of a file; never combine it with set or drop.\r
 `;
 
 // src/prompts/codex/protocol/tools.txt
-var tools_default = `Tools:
-- codex_write(file, set?, drop?, seeds?, content?): edit one file.
-{{PATCH_RULES}}
-- codex_skip(files, reason): declare that the listed files need no change from this material.
-- codex_done(note): call when the codex is current.
-
-You must account for EVERY file. Write files that need additions, corrections, or removals; name unchanged files in codex_skip. A file can be mentioned in the new story and still need no change. Skipping preserves its contents and counts as completing it. If all files are unchanged, skip all of them and call codex_done without any codex_write calls. codex_done is refused while any file is unaccounted for.
-
-Scratchpad: you may think before you act. If you do not reason natively, put ALL of your planning inside one <think>...</think> block first and walk the three passes there, section by section. Nothing inside the block is parsed or saved. Be extremely comprehensive and detailed, 1000+ tokens. Once your plan covers every section, stop planning and emit the calls.
-
-Emit all codex_write and codex_skip calls plus codex_done together in a single response - they run as one batch.
-
-Do not narrate outside the scratchpad, do not explain your edits, just call the tools.
-A rejected write stages nothing at all: fix the validation errors you get back and resend that file's ENTIRE write, every row of it.
+var tools_default = `Tools:\r
+- codex_write(file, set?, drop?, seeds?, content?): edit one file.\r
+{{PATCH_RULES}}\r
+- codex_skip(files, reason): declare that the listed files need no change from this material.\r
+- codex_done(note): call when the codex is current.\r
+\r
+You must account for EVERY file. Write files that need additions, corrections, or removals; name unchanged files in codex_skip. A file can be mentioned in the new story and still need no change. Skipping preserves its contents and counts as completing it. If all files are unchanged, skip all of them and call codex_done without any codex_write calls. codex_done is refused while any file is unaccounted for.\r
+\r
+Scratchpad: you may think before you act. If you do not reason natively, put ALL of your planning inside one <think>...</think> block first and walk the three passes there, section by section. Nothing inside the block is parsed or saved. Be extremely comprehensive and detailed, 1000+ tokens. Once your plan covers every section, stop planning and emit the calls.\r
+\r
+Emit all codex_write and codex_skip calls plus codex_done together in a single response - they run as one batch.\r
+\r
+Do not narrate outside the scratchpad, do not explain your edits, just call the tools.\r
+A rejected write stages nothing at all: fix the validation errors you get back and resend that file's ENTIRE write, every row of it.\r
 `;
 
 // src/prompts/codex/protocol/tools-sequential.txt
-var tools_sequential_default = `Tools:
-- codex_write(file, set?, drop?, seeds?, content?): edit ONE file.
-{{PATCH_RULES}}
-- codex_skip(files, reason): declare that the listed files need no change from this material.
-- codex_done(note): call when every file has been written or skipped.
-
-You must account for EVERY file before finishing. Each file is either written with codex_write or named in a codex_skip. Nothing else ends the update, and codex_done is refused while any file is unaccounted for. After each response you will be told what is still outstanding.
-
-Write files that need additions, corrections, or removals; name unchanged files in codex_skip. A file can be mentioned in the new story and still need no change. Skipping preserves its contents and counts as completing it. You can skip several unchanged files in one response. If all files are unchanged, skip all of them and call codex_done without any codex_write calls.
-
-Take changed files one at a time. Write a single changed file per response and give it your full attention and detail, then handle the next one when asked. Writing several at once is allowed only if every one of them still gets that same depth.
-
-Scratchpad: you may think before you act. If you do not reason natively, put ALL of your planning inside one <think>...</think> block first. Nothing inside the block is parsed or saved. Plan the file you are about to write, section by section, in detail. Once your plan covers that file, stop planning and emit the call.
-
-Example response (shape only):
-  codex_write(file: "timeline", set: [ { "when": "day 14", "event": "Mara flees the manor for the docks", "participants": ["char:mara"], "where": "loc:docks" } ])
-
-Example of finishing up, once everything else is already written:
-  codex_skip(files: ["world", "knowledge"], reason: "no new rules or secrets in these turns")
-  codex_done(note: "recorded Mara's flight and the locket's origin")
-
-Do not narrate outside the scratchpad, do not explain your edits, just call the tools.
-A rejected write stages nothing at all: fix the validation errors you get back and resend that file's ENTIRE write, every row of it.
+var tools_sequential_default = `Tools:\r
+- codex_write(file, set?, drop?, seeds?, content?): edit ONE file.\r
+{{PATCH_RULES}}\r
+- codex_skip(files, reason): declare that the listed files need no change from this material.\r
+- codex_done(note): call when every file has been written or skipped.\r
+\r
+You must account for EVERY file before finishing. Each file is either written with codex_write or named in a codex_skip. Nothing else ends the update, and codex_done is refused while any file is unaccounted for. After each response you will be told what is still outstanding.\r
+\r
+Write files that need additions, corrections, or removals; name unchanged files in codex_skip. A file can be mentioned in the new story and still need no change. Skipping preserves its contents and counts as completing it. You can skip several unchanged files in one response. If all files are unchanged, skip all of them and call codex_done without any codex_write calls.\r
+\r
+Take changed files one at a time. Write a single changed file per response and give it your full attention and detail, then handle the next one when asked. Writing several at once is allowed only if every one of them still gets that same depth.\r
+\r
+Scratchpad: you may think before you act. If you do not reason natively, put ALL of your planning inside one <think>...</think> block first. Nothing inside the block is parsed or saved. Plan the file you are about to write, section by section, in detail. Once your plan covers that file, stop planning and emit the call.\r
+\r
+Example response (shape only):\r
+  codex_write(file: "timeline", set: [ { "when": "day 14", "event": "Mara flees the manor for the docks", "participants": ["char:mara"], "where": "loc:docks" } ])\r
+\r
+Example of finishing up, once everything else is already written:\r
+  codex_skip(files: ["world", "knowledge"], reason: "no new rules or secrets in these turns")\r
+  codex_done(note: "recorded Mara's flight and the locket's origin")\r
+\r
+Do not narrate outside the scratchpad, do not explain your edits, just call the tools.\r
+A rejected write stages nothing at all: fix the validation errors you get back and resend that file's ENTIRE write, every row of it.\r
 `;
 
 // src/prompts/codex/protocol/json.txt
-var json_default = `Output protocol (JSON only, no tools):
-
-Scratchpad: you may think before you answer. Put ALL of your planning inside one <think>...</think> block at the very top of your reply and walk the three passes there, section by section. Nothing inside the block is parsed or saved, and planning must never appear outside it. Be extremely comprehensive and detailed, 1000+ tokens. If you reason natively, skip the block. Once your plan covers every section, stop planning and write.
-
-After the optional <think> block, respond with exactly ONE JSON object and nothing else, in this shape:
-{ "writes": [ { "file": "characters", "set": [ ...changed rows... ], "drop": ["char:gone"] } ], "skip": ["world"], "done": true, "note": "one short line on what changed" }
-"writes" holds one item per file you change. Each item may carry:
-{{PATCH_RULES}}
-- "skip": the files that need no change from this material.
-- Set "done": true when the codex is current.
-
-You must account for EVERY file. Write files that need additions, corrections, or removals; name unchanged files in "skip". A file can be mentioned in the new story and still need no change. Skipping preserves its contents and counts as completing it. If all files are unchanged, return "writes": [], list all of them in "skip", and set "done": true. "done" is refused while any file is unaccounted for.
-
-No prose outside the <think> block and the JSON object.
-A rejected write stages nothing at all: fix the validation errors you get back and respond with that file's ENTIRE write again, every row of it.
+var json_default = `Output protocol (JSON only, no tools):\r
+\r
+Scratchpad: you may think before you answer. Put ALL of your planning inside one <think>...</think> block at the very top of your reply and walk the three passes there, section by section. Nothing inside the block is parsed or saved, and planning must never appear outside it. Be extremely comprehensive and detailed, 1000+ tokens. If you reason natively, skip the block. Once your plan covers every section, stop planning and write.\r
+\r
+After the optional <think> block, respond with exactly ONE JSON object and nothing else, in this shape:\r
+{ "writes": [ { "file": "characters", "set": [ ...changed rows... ], "drop": ["char:gone"] } ], "skip": ["world"], "done": true, "note": "one short line on what changed" }\r
+"writes" holds one item per file you change. Each item may carry:\r
+{{PATCH_RULES}}\r
+- "skip": the files that need no change from this material.\r
+- Set "done": true when the codex is current.\r
+\r
+You must account for EVERY file. Write files that need additions, corrections, or removals; name unchanged files in "skip". A file can be mentioned in the new story and still need no change. Skipping preserves its contents and counts as completing it. If all files are unchanged, return "writes": [], list all of them in "skip", and set "done": true. "done" is refused while any file is unaccounted for.\r
+\r
+No prose outside the <think> block and the JSON object.\r
+A rejected write stages nothing at all: fix the validation errors you get back and respond with that file's ENTIRE write again, every row of it.\r
 `;
 
 // src/prompts/codex/protocol/json-sequential.txt
-var json_sequential_default = `Output protocol (JSON only, no tools):
-
-You must account for EVERY file before finishing. Each file is either written in "writes" or named in "skip". Nothing else ends the update, and "done" is refused while any file is unaccounted for. After each reply you will be told what is still outstanding.
-
-Take changed files one at a time. Put a SINGLE changed file in "writes" per reply and give it your full attention and detail, then handle the next one when asked. Several at once is allowed only if every one of them still gets that same depth. A reply that tries to carry every file at once is the one most likely to be cut off mid-JSON and lost entirely.
-
-Write files that need additions, corrections, or removals; name unchanged files in "skip". A file can be mentioned in the new story and still need no change. Skipping preserves its contents and counts as completing it. You can skip several unchanged files in one reply. If all files are unchanged, return "writes": [], list all of them in "skip", and set "done": true.
-
-Scratchpad: you may think before you answer. Put ALL of your planning inside one <think>...</think> block at the very top of your reply, and planning must never appear outside it. Nothing inside the block is parsed or saved. Plan the file you are about to write, section by section, in detail. If you reason natively, skip the block.
-
-After the optional <think> block, respond with exactly ONE JSON object and nothing else, in this shape:
-{ "writes": [ { "file": "characters", "set": [ ...changed rows... ], "drop": ["char:gone"] } ], "skip": [], "done": false }
-"writes" holds the file you are changing this reply. Each item may carry:
-{{PATCH_RULES}}
-- "skip": the files that need no change from this material.
-- "done": true only once every file has been written or skipped. Add "note" with one short line on what changed.
-
-Example reply (shape only):
-<think>timeline: Mara's flight on day 14 is a major event and is not recorded yet. Writing timeline this reply.</think>
-{ "writes": [
-  { "file": "timeline", "set": [ { "when": "day 14", "event": "Mara flees the manor for the docks", "participants": ["char:mara"], "where": "loc:docks" } ] }
-], "skip": [], "done": false }
-
-Example of finishing up, once everything else is already written:
-{ "writes": [], "skip": ["world", "knowledge"], "done": true, "note": "recorded Mara's flight and the locket's origin" }
-
-No prose outside the <think> block and the JSON object.
-A rejected write stages nothing at all: fix the validation errors you get back and respond with that file's ENTIRE write again, every row of it.
+var json_sequential_default = `Output protocol (JSON only, no tools):\r
+\r
+You must account for EVERY file before finishing. Each file is either written in "writes" or named in "skip". Nothing else ends the update, and "done" is refused while any file is unaccounted for. After each reply you will be told what is still outstanding.\r
+\r
+Take changed files one at a time. Put a SINGLE changed file in "writes" per reply and give it your full attention and detail, then handle the next one when asked. Several at once is allowed only if every one of them still gets that same depth. A reply that tries to carry every file at once is the one most likely to be cut off mid-JSON and lost entirely.\r
+\r
+Write files that need additions, corrections, or removals; name unchanged files in "skip". A file can be mentioned in the new story and still need no change. Skipping preserves its contents and counts as completing it. You can skip several unchanged files in one reply. If all files are unchanged, return "writes": [], list all of them in "skip", and set "done": true.\r
+\r
+Scratchpad: you may think before you answer. Put ALL of your planning inside one <think>...</think> block at the very top of your reply, and planning must never appear outside it. Nothing inside the block is parsed or saved. Plan the file you are about to write, section by section, in detail. If you reason natively, skip the block.\r
+\r
+After the optional <think> block, respond with exactly ONE JSON object and nothing else, in this shape:\r
+{ "writes": [ { "file": "characters", "set": [ ...changed rows... ], "drop": ["char:gone"] } ], "skip": [], "done": false }\r
+"writes" holds the file you are changing this reply. Each item may carry:\r
+{{PATCH_RULES}}\r
+- "skip": the files that need no change from this material.\r
+- "done": true only once every file has been written or skipped. Add "note" with one short line on what changed.\r
+\r
+Example reply (shape only):\r
+<think>timeline: Mara's flight on day 14 is a major event and is not recorded yet. Writing timeline this reply.</think>\r
+{ "writes": [\r
+  { "file": "timeline", "set": [ { "when": "day 14", "event": "Mara flees the manor for the docks", "participants": ["char:mara"], "where": "loc:docks" } ] }\r
+], "skip": [], "done": false }\r
+\r
+Example of finishing up, once everything else is already written:\r
+{ "writes": [], "skip": ["world", "knowledge"], "done": true, "note": "recorded Mara's flight and the locket's origin" }\r
+\r
+No prose outside the <think> block and the JSON object.\r
+A rejected write stages nothing at all: fix the validation errors you get back and respond with that file's ENTIRE write again, every row of it.\r
 `;
 
 // src/prompts/codex/passes/update.txt
-var update_default = `<<TASK>>
+var update_default = `<<TASK>>\r
 The story material ends above. Update the codex now: walk the three passes in your scratchpad or head (UPDATE every outdated or missing record section by section, SWEEP what the new turns contradict, COMPRESS your wording), then emit the complete batch of writes. Be comprehensive. This ledger is the story's only durable memory, and anything you leave unrecorded is lost.`;
 
 // src/prompts/codex/passes/verify.txt
-var verify_default = `Verification pass: correct stale claims the new turns contradict and compress any row that carries bloat, within each file's edit restrictions.
+var verify_default = `Verification pass: correct stale claims the new turns contradict and compress any row that carries bloat, within each file's edit restrictions.\r
 `;
 
 // src/prompts/codex/passes/tidy.txt
-var tidy_default = `TIDY PASS: no new story turns this time. Rewrite the target files into fewer, cohesive records: consolidate related entries, strip repetition, and remove details that no longer carry plot weight. Reassess relevance against the current Codex rather than preserving every old row. Keep facts and distinctions that future scenes need: causal turning points, active goals, unresolved consequences, meaningful relationship changes, and consequential differences in who knows what. Do not invent events, dates, resolutions, or knowledge transfers to justify compaction. Keep every schema exactly as specified.
-
-A tidy is a ground-up rewrite: send each improved file as complete new "content" (not set/drop patches).
-
-Merging or removing rows is allowed in this pass, including timeline rows. Preserve their plot-relevant information in the consolidated records; do not just shorten every small row and leave the fragmented structure intact. Respect locked content and never rewrite files outside the target list. A category can become empty if none of its remaining records is useful.
-
-While you are in there: any target entity sheet, world entry, or knowledge item missing its "keywords" list gets one, following the retrieval keyword rules.
+var tidy_default = `TIDY PASS: no new story turns this time. Rewrite the target files into fewer, cohesive records: consolidate related entries, strip repetition, and remove details that no longer carry plot weight. Reassess relevance against the current Codex rather than preserving every old row. Keep facts and distinctions that future scenes need: causal turning points, active goals, unresolved consequences, meaningful relationship changes, and consequential differences in who knows what. Do not invent events, dates, resolutions, or knowledge transfers to justify compaction. Keep every schema exactly as specified.\r
+\r
+A tidy is a ground-up rewrite: send each improved file as complete new "content" (not set/drop patches).\r
+\r
+Merging or removing rows is allowed in this pass, including timeline rows. Preserve their plot-relevant information in the consolidated records; do not just shorten every small row and leave the fragmented structure intact. Respect locked content and never rewrite files outside the target list. A category can become empty if none of its remaining records is useful.\r
+\r
+While you are in there: any target entity sheet, world entry, or knowledge item missing its "keywords" list gets one, following the retrieval keyword rules.\r
 `;
 
 // src/prompts/codex/passes/refresh.txt
@@ -6478,14 +5644,14 @@ var migrate_table_default = 'MIGRATE: the relations table was just enabled. Lift
 var migrate_inline_default = 'MIGRATE: the relations table was just disabled. Fold relations.json into short "ties" notes on the involved entity sheets. Do not write relations.json.';
 
 // src/prompts/codex/notes/repair.txt
-var repair_default = `REPAIR: these files were invalid on disk and are shown empty: {{FILES}}. Reconstruct only facts supported by the supplied story.
+var repair_default = `REPAIR: these files were invalid on disk and are shown empty: {{FILES}}. Reconstruct only facts supported by the supplied story.\r
 `;
 
 // src/prompts/codex/notes/locked.txt
 var locked_default = "LOCKED: the user owns these entities, do NOT set or drop them: {{IDS}}.";
 
 // src/prompts/codex/notes/locked-fields.txt
-var locked_fields_default = `LOCKED FIELDS: field values shown as "Locked, do not edit" are user-owned and hidden from you ({{IDS}}). When you resend such a row, keep the "Locked, do not edit" value or omit the field entirely - the app restores the user's real value either way.
+var locked_fields_default = `LOCKED FIELDS: field values shown as "Locked, do not edit" are user-owned and hidden from you ({{IDS}}). When you resend such a row, keep the "Locked, do not edit" value or omit the field entirely - the app restores the user's real value either way.\r
 `;
 
 // src/prompts/codex/notes/codex-full.txt
@@ -6946,45 +6112,6 @@ var cacheFriendlyFileLocked = (file) => CACHE_FRIENDLY_FROZEN_FILES.includes(fil
 function defaultCodexTokenLimits() {
   return { ...CODEX_TOKEN_LIMIT_DEFAULTS };
 }
-var LESSON_CHAT_PREFIX = "lesson:";
-function emptyLessonCourse() {
-  return {
-    status: "todo",
-    section: 0,
-    step: 0,
-    answers: {},
-    attempts: 0,
-    bestWrong: null,
-    lastWrong: null,
-    lastTotal: null,
-    grade: null,
-    startedAt: null,
-    completedAt: null,
-    signedName: null
-  };
-}
-function unlockedLessons() {
-  const done = () => ({ ...emptyLessonCourse(), status: "done" });
-  return { version: 1, freshInstall: false, booksSealSkipped: false, codexSealSkipped: false, books: done(), codex: done() };
-}
-function codexLessonGated(lessons) {
-  return lessons.codex.status !== "done" && !lessons.codexSealSkipped;
-}
-function lessonGradeForWrong(wrong) {
-  if (wrong <= 1)
-    return "gilded";
-  if (wrong <= 3)
-    return "silver";
-  if (wrong <= 6)
-    return "bronze";
-  return "apprentice";
-}
-var LESSON_GRADE_LABEL = {
-  gilded: t("shared.lessonGradeLabel.gilded"),
-  silver: t("shared.lessonGradeLabel.silver"),
-  bronze: t("shared.lessonGradeLabel.bronze"),
-  apprentice: t("shared.lessonGradeLabel.apprentice")
-};
 
 // src/profile-patch.ts
 function mergeProfilePatch(existing, patch) {
@@ -6997,709 +6124,6 @@ function mergeProfilePatch(existing, patch) {
     higherTiers: Object.fromEntries(HIGHER_TIERS.map((tier) => [tier, { ...existing.higherTiers[tier], ...patch.higherTiers?.[tier] }]))
   };
 }
-
-// src/ui/lessons/styles-lessons.ts
-var LESSON_STYLES = `
-/* ------------------------------------------------------------ rune seal */
-.lmb-rune-btn {
-  padding: 12px 20px 10px;
-  font-size: 12px;
-  letter-spacing: 0.18em;
-  animation: lmb-rune-pulse 3s var(--lmb-ease) infinite;
-}
-.lmb-rune-ring { display: none; }
-@keyframes lmb-rune-pulse {
-  0%, 100% { box-shadow: 0 0 10px var(--lmb-frame); text-shadow: 0 0 6px var(--lmb-frame-strong); }
-  50% { box-shadow: 0 0 26px var(--lmb-frame-strong); text-shadow: 0 0 14px var(--lmb-frame-strong); }
-}
-
-.lmb-memoria-sprite {
-  border: 1px solid var(--lmb-frame-strong);
-  border-radius: var(--lmb-r);
-  background: var(--lmb-fill-strong);
-  padding: 2px;
-  flex: 0 0 auto;
-  object-fit: cover;
-}
-
-/* ------------------------------------------------------------ seal view */
-.lmb-seal-wrap { position: relative; min-height: 420px; }
-.lmb-seal-under {
-  filter: saturate(0.4) opacity(0.5);
-  min-height: 420px;
-}
-.lmb-seal-panel {
-  position: absolute;
-  top: 44px;
-  left: 50%;
-  transform: translateX(-50%);
-  width: min(430px, 94%);
-  background: var(--lmb-panel);
-  border: 1px solid var(--lmb-frame-strong);
-  border-radius: var(--lmb-r-lg);
-  box-shadow: var(--lmb-glow-strong), var(--lmb-lift);
-  padding: 16px 15px 13px;
-  display: flex;
-  flex-direction: column;
-  gap: 11px;
-  z-index: 6;
-}
-.lmb-seal-hero { display: flex; gap: 11px; align-items: center; }
-.lmb-seal-title {
-  font-family: var(--lmb-display-font);
-  font-size: 13px;
-  letter-spacing: 0.16em;
-  text-transform: uppercase;
-  color: var(--lmb-gold);
-  margin-bottom: 3px;
-}
-.lmb-seal-pitch { font-size: 11.5px; color: var(--lmb-ink-muted); line-height: 1.5; }
-.lmb-seal-actions { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
-.lmb-seal-note { font-size: 10.5px; color: var(--lmb-ink-dim); }
-.lmb-seal-busy { display: flex; flex-direction: column; gap: 6px; }
-.lmb-seal-failure {
-  display: flex;
-  align-items: center;
-  gap: 8px;
-  font-size: 11.5px;
-  color: var(--lmb-danger);
-  background: var(--lmb-danger-wash);
-  border: 1px solid var(--lmb-danger-frame);
-  border-radius: var(--lmb-r);
-  padding: 6px 9px;
-}
-
-/* ----------------------------------------------------------- codex lock */
-.lmb-codex-lock { display: flex; flex-direction: column; gap: 12px; }
-.lmb-codex-lock-preview {
-  position: relative;
-  border: 1px dashed var(--lmb-frame-strong);
-  border-radius: var(--lmb-r-lg);
-  padding: 14px 12px 12px;
-  overflow: hidden;
-}
-.lmb-codex-lock-preview::after {
-  content: "";
-  position: absolute;
-  inset: 0;
-  pointer-events: none;
-  background: repeating-linear-gradient(-45deg, var(--lmb-frame-faint) 0 6px, transparent 6px 16px);
-}
-.lmb-codex-lock-watermark {
-  position: absolute;
-  top: 7px;
-  right: 10px;
-  font-size: 9.5px;
-  letter-spacing: 0.3em;
-  text-transform: uppercase;
-  color: var(--lmb-ink-hint);
-  z-index: 1;
-}
-.lmb-codex-lock-card {
-  background: var(--lmb-panel);
-  border: 1px solid var(--lmb-frame-strong);
-  border-radius: var(--lmb-r-lg);
-  box-shadow: var(--lmb-glow);
-  padding: 14px 13px 12px;
-  display: flex;
-  flex-direction: column;
-  gap: 11px;
-}
-.lmb-locked-btn {
-  position: relative;
-  border-style: dashed;
-  opacity: 0.85;
-  background: repeating-linear-gradient(-45deg, var(--lmb-frame-faint) 0 4px, transparent 4px 10px);
-}
-
-.lmb-lesson-reminder {
-  display: flex;
-  align-items: center;
-  gap: 9px;
-  padding: 7px 10px;
-  background: var(--lmb-wash);
-  border: 1px solid var(--lmb-frame);
-  border-left: 3px solid var(--lmb-gold);
-  border-radius: var(--lmb-r);
-  font-size: 11.5px;
-  color: var(--lmb-ink);
-}
-
-/* --------------------------------------------------------- lesson stage */
-.lmb-lesson-stage {
-  display: flex;
-  flex-direction: column;
-  gap: 8px;
-  height: calc(100dvh - 190px);
-  min-height: 430px;
-}
-.lmb-lesson-head { display: flex; align-items: center; gap: 10px; }
-.lmb-lesson-title {
-  font-family: var(--lmb-display-font);
-  font-size: 12px;
-  letter-spacing: 0.2em;
-  text-transform: uppercase;
-  color: var(--lmb-gold);
-}
-.lmb-lesson-headlabel {
-  flex: 1;
-  min-width: 0;
-  overflow: hidden;
-  text-overflow: ellipsis;
-  white-space: nowrap;
-  font-size: 10.5px;
-  letter-spacing: 0.08em;
-  text-transform: uppercase;
-  color: var(--lmb-ink-dim);
-}
-.lmb-lesson-close {
-  background: transparent;
-  border: none;
-  color: var(--lmb-ink-dim);
-  font-size: 15px;
-  cursor: pointer;
-  padding: 3px 7px;
-  border-radius: var(--lmb-r-sm);
-}
-.lmb-lesson-close:hover { color: var(--lmb-gold); background: var(--lmb-frame-faint); }
-
-.lmb-lesson-rail { display: flex; align-items: center; gap: 9px; padding: 0 2px; min-height: 12px; }
-.lmb-rail-node {
-  width: 9px;
-  height: 9px;
-  transform: rotate(45deg);
-  border: 1px solid var(--lmb-frame-strong);
-  background: transparent;
-  border-radius: 1.5px;
-  transition: background 300ms var(--lmb-ease), box-shadow 300ms var(--lmb-ease);
-}
-.lmb-rail-node.done { background: linear-gradient(135deg, var(--lmb-gold), var(--lmb-metal)); }
-.lmb-rail-node.current { box-shadow: 0 0 8px var(--lmb-frame-strong); border-color: var(--lmb-gold); }
-
-.lmb-lesson-demo {
-  position: relative;
-  flex: 1 1 auto;
-  min-height: 0;
-  display: flex;
-  flex-direction: column;
-  border: 1px solid var(--lmb-frame);
-  border-radius: var(--lmb-r-lg);
-  overflow: hidden;
-  background: var(--lmb-void);
-}
-/* Working replica of the real tab strip: the user navigates the demo with it. */
-.lmb-lesson-demostrip {
-  flex: 0 0 auto;
-  display: flex;
-  gap: 2px;
-  padding: 4px 5px;
-  border-bottom: 1px solid var(--lmb-frame);
-  background: var(--lumiverse-bg-deep-080, rgba(20, 17, 28, 0.85));
-}
-.lmb-demo-tab {
-  flex: 1;
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  gap: 5px;
-  background: transparent;
-  border: none;
-  border-radius: var(--lmb-r-sm);
-  color: var(--lmb-ink-dim);
-  font-family: var(--lmb-display-font);
-  font-size: 9px;
-  letter-spacing: 0.1em;
-  text-transform: uppercase;
-  padding: 6px 2px 5px;
-  cursor: pointer;
-  white-space: nowrap;
-  transition: color 250ms var(--lmb-ease), background 250ms var(--lmb-ease);
-}
-.lmb-demo-tab-icon { width: 13px; height: 13px; display: inline-block; flex: 0 0 auto; }
-.lmb-demo-tab-icon svg { width: 100%; height: 100%; display: block; }
-.lmb-demo-tab:hover { color: var(--lmb-ink); background: var(--lmb-frame-faint); }
-.lmb-demo-tab.active { color: var(--lmb-gold); background: var(--lmb-wash); }
-.lmb-lesson-demo-inner {
-  position: relative;
-  flex: 1 1 auto;
-  min-height: 0;
-  overflow-y: auto;
-}
-.lmb-lesson-demo-root { padding: 12px 10px 24px; }
-
-.lmb-lesson-cover {
-  min-height: 100%;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  gap: 12px;
-  padding: 24px 16px;
-  text-align: center;
-  background: radial-gradient(70% 55% at 50% 42%, var(--lmb-frame-faint), transparent 75%);
-}
-.lmb-lesson-cover .lmb-memoria-sprite {
-  border-radius: 50%;
-  border-color: var(--lmb-frame-strong);
-  box-shadow: var(--lmb-glow-strong);
-}
-.lmb-lesson-cover-title {
-  font-family: var(--lmb-display-font);
-  font-size: 16px;
-  letter-spacing: 0.26em;
-  text-transform: uppercase;
-  color: var(--lmb-gold);
-  text-shadow: 0 0 14px var(--lmb-frame-strong);
-}
-.lmb-lesson-cover-orn { font-size: 8px; letter-spacing: 0.5em; color: var(--lmb-metal-soft); }
-.lmb-lesson-cover-sec {
-  font-size: 11px;
-  letter-spacing: 0.18em;
-  text-transform: uppercase;
-  color: var(--lmb-ink-dim);
-}
-
-/* ------------------------------------------------------------- diagrams */
-.lmb-lesson-diagram {
-  min-height: 100%;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  gap: 11px;
-  padding: 20px 14px;
-}
-.lmb-dg-label {
-  font-family: var(--lmb-display-font);
-  font-size: 10px;
-  letter-spacing: 0.22em;
-  text-transform: uppercase;
-  color: var(--lmb-gold);
-}
-.lmb-dg-window {
-  width: min(320px, 92%);
-  height: 200px;
-  border: 1px solid var(--lmb-frame-strong);
-  border-radius: var(--lmb-r-lg);
-  background: var(--lmb-fill-strong);
-  box-shadow: var(--lmb-sheen);
-  padding: 10px;
-  overflow: hidden;
-  display: flex;
-}
-.lmb-dg-window.tall { height: 240px; }
-.lmb-dg-col {
-  display: flex;
-  flex-direction: column;
-  gap: 6px;
-  width: 100%;
-  justify-content: flex-start;
-}
-.lmb-dg-col.bottom { justify-content: flex-end; }
-.lmb-dg-bar {
-  position: relative;
-  flex: 0 0 auto;
-  height: 12px;
-  border-radius: 3px;
-  background: var(--lmb-fill-hover);
-  border: 1px solid var(--lmb-hairline);
-  transition: opacity 450ms var(--lmb-ease), transform 450ms var(--lmb-ease), background 450ms var(--lmb-ease);
-}
-.lmb-dg-bar.in { opacity: 0; transform: translateY(6px) scaleY(0.4); }
-.lmb-dg-bar.chapter {
-  height: 20px;
-  background: linear-gradient(135deg, var(--lmb-wash), var(--lmb-frame-faint));
-  border-color: var(--lmb-frame-strong);
-  box-shadow: var(--lmb-glow);
-}
-.lmb-dg-bar.arc {
-  height: 24px;
-  background: linear-gradient(135deg, var(--lmb-frame), var(--lmb-wash));
-  border-color: var(--lmb-metal);
-  box-shadow: var(--lmb-glow-strong);
-}
-.lmb-dg-bar.clipped {
-  background: var(--lmb-danger-wash);
-  border-color: var(--lmb-danger-frame);
-  opacity: 0.3;
-}
-.lmb-dg-bar.clipped::after {
-  content: "✕";
-  position: absolute;
-  right: 6px;
-  top: 50%;
-  transform: translateY(-58%);
-  font-size: 9px;
-  color: var(--lmb-danger);
-}
-.lmb-dg-tag {
-  position: absolute;
-  left: 8px;
-  top: 50%;
-  transform: translateY(-50%);
-  font-family: var(--lmb-display-font);
-  font-size: 8.5px;
-  letter-spacing: 0.16em;
-  color: var(--lmb-gold);
-}
-.lmb-dg-caption {
-  min-height: 17px;
-  font-size: 11px;
-  font-style: italic;
-  color: var(--lmb-ink-dim);
-  text-align: center;
-}
-.lmb-dg-tier {
-  font-family: var(--lmb-display-font);
-  font-size: 11px;
-  letter-spacing: 0.3em;
-  text-transform: uppercase;
-  color: var(--lmb-ink-muted);
-  border: 1px solid var(--lmb-frame);
-  border-radius: var(--lmb-r-sm);
-  padding: 3px 12px 2px;
-  transition: color 400ms var(--lmb-ease), box-shadow 400ms var(--lmb-ease);
-}
-.lmb-dg-tier.hot { color: var(--lmb-gold); border-color: var(--lmb-frame-strong); box-shadow: var(--lmb-glow); }
-.lmb-dg-card {
-  width: min(300px, 90%);
-  border: 1px solid var(--lmb-volume-frame);
-  border-radius: var(--lmb-r);
-  background: var(--lmb-fill);
-  padding: 12px;
-  display: flex;
-  flex-direction: column;
-  gap: 7px;
-}
-.lmb-dg-line { height: 8px; border-radius: 2px; background: var(--lmb-fill-hover); }
-.lmb-dg-chips {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 6px;
-  justify-content: center;
-  max-width: 94%;
-}
-.lmb-dg-chip {
-  font-size: 10px;
-  color: var(--lmb-ink-muted);
-  border: 1px solid var(--lmb-edge);
-  border-radius: var(--lmb-r-sm);
-  background: var(--lmb-fill);
-  padding: 3px 8px;
-  transition: opacity 700ms var(--lmb-ease), transform 700ms var(--lmb-ease),
-    color 400ms var(--lmb-ease), border-color 400ms var(--lmb-ease);
-}
-.lmb-dg-chip.gone { opacity: 0.12; transform: scale(0.92); }
-.lmb-dg-chips.kept .lmb-dg-chip {
-  color: var(--lmb-gold);
-  border-color: var(--lmb-frame-strong);
-  background: var(--lmb-frame-faint);
-}
-.lmb-shimmer { animation: lmb-shimmerflash 350ms var(--lmb-ease); }
-@keyframes lmb-shimmerflash {
-  0% { box-shadow: inset 0 0 0 1px transparent; }
-  40% { box-shadow: inset 0 0 24px var(--lmb-frame-strong); }
-  100% { box-shadow: inset 0 0 0 1px transparent; }
-}
-
-.lmb-spot-panel {
-  position: absolute;
-  background: rgba(5, 4, 10, 0.55);
-  z-index: 5;
-  pointer-events: none;
-}
-/* Nav funnel: the dim panels swallow clicks so the spotlighted control is the
-   only clickable thing. Every other step leaves the whole pane live. */
-.lmb-demo-funnel .lmb-spot-panel { pointer-events: auto; }
-.lmb-spot-ring {
-  position: absolute;
-  z-index: 6;
-  border: 2px solid var(--lmb-gold);
-  border-radius: 7px;
-  box-shadow: 0 0 14px var(--lmb-frame-strong), inset 0 0 10px var(--lmb-frame-faint);
-  pointer-events: none;
-  transition: top 150ms var(--lmb-ease), left 150ms var(--lmb-ease),
-    width 150ms var(--lmb-ease), height 150ms var(--lmb-ease);
-}
-/* Read this, do not click it: dashed, so it never reads as the action. */
-.lmb-spot-hint {
-  position: absolute;
-  z-index: 6;
-  border: 1px dashed var(--lmb-gold);
-  border-radius: 5px;
-  box-shadow: 0 0 8px var(--lmb-frame-faint);
-  pointer-events: none;
-}
-.lmb-demo-funnel .lmb-spot-ring { animation: lmb-nav-pulse 1.5s var(--lmb-ease) infinite; }
-@keyframes lmb-nav-pulse {
-  0%, 100% { box-shadow: 0 0 8px var(--lmb-frame-strong), inset 0 0 8px var(--lmb-frame-faint); }
-  50% { box-shadow: 0 0 26px var(--lmb-frame-strong), inset 0 0 14px var(--lmb-frame); }
-}
-
-/* ---------------------------------------------------------- lesson sheet */
-.lmb-lesson-sheet {
-  flex: 0 0 auto;
-  background: var(--lmb-panel-solid);
-  border: 1px solid var(--lmb-frame-strong);
-  border-radius: var(--lmb-r-lg);
-  box-shadow: var(--lmb-sheen), var(--lmb-glow);
-  padding: 4px 12px 11px;
-  transition: opacity 200ms var(--lmb-ease);
-  max-height: 46%;
-  overflow-y: auto;
-}
-.lmb-lesson-sheet.peeking { opacity: 0.15; }
-.lmb-lesson-sheet.collapsed .lmb-lesson-sheet-body { display: none; }
-.lmb-lesson-grab {
-  display: block;
-  width: 46px;
-  height: 5px;
-  margin: 4px auto 7px;
-  padding: 0;
-  border: none;
-  border-radius: 3px;
-  background: var(--lmb-frame-strong);
-  cursor: pointer;
-}
-.lmb-lesson-row { display: flex; gap: 10px; align-items: flex-start; }
-.lmb-lesson-content { flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 8px; }
-.lmb-lesson-text { font-size: 12.5px; line-height: 1.55; color: var(--lmb-ink); }
-.lmb-lesson-nav { display: flex; align-items: center; gap: 8px; margin-top: 2px; }
-.lmb-lesson-waiting { font-size: 11px; font-style: italic; color: var(--lmb-ink-hint); }
-
-.lmb-spot-tag {
-  position: absolute;
-  z-index: 7;
-  pointer-events: none;
-  background: var(--lmb-void);
-  border: 1px solid var(--lmb-frame-strong);
-  border-radius: var(--lmb-r-sm);
-  color: var(--lmb-gold);
-  font-family: var(--lmb-mono-font);
-  font-size: 10px;
-  letter-spacing: 0.04em;
-  padding: 3px 8px 2px;
-  box-shadow: var(--lmb-glow);
-  max-width: calc(100% - 12px);
-  white-space: nowrap;
-  overflow: hidden;
-  text-overflow: ellipsis;
-  transition: top 150ms var(--lmb-ease), left 150ms var(--lmb-ease);
-}
-.lmb-lesson-exhibit {
-  font-size: 11.5px;
-  line-height: 1.5;
-  white-space: pre-wrap;
-  background: var(--lmb-fill-strong);
-  border: 1px solid var(--lmb-hairline);
-  border-left: 3px solid var(--lmb-metal);
-  border-radius: var(--lmb-r);
-  padding: 8px 10px;
-  color: var(--lmb-ink-muted);
-}
-.lmb-lesson-exhibit.error { border-left-color: var(--lmb-danger); }
-.lmb-lesson-exhibit.warn { border-left-color: var(--lmb-warning); }
-
-.lmb-lesson-options { display: flex; flex-direction: column; gap: 6px; }
-.lmb-lesson-option {
-  text-align: left;
-  background: var(--lmb-fill);
-  border: 1px solid var(--lmb-edge);
-  border-radius: var(--lmb-r);
-  color: var(--lmb-ink);
-  font-family: var(--lmb-body-font);
-  font-size: 12px;
-  line-height: 1.45;
-  padding: 8px 11px;
-  cursor: pointer;
-  transition: border-color 200ms var(--lmb-ease), background 200ms var(--lmb-ease);
-}
-.lmb-lesson-option:hover:not(:disabled) { border-color: var(--lmb-frame-strong); background: var(--lmb-frame-faint); }
-.lmb-lesson-option:disabled { cursor: default; opacity: 0.75; }
-.lmb-lesson-option.correct {
-  border-color: var(--lmb-success-frame);
-  background: var(--lmb-success-wash);
-  color: var(--lmb-ink);
-  opacity: 1;
-}
-.lmb-lesson-option.wrong { border-color: var(--lmb-danger-frame); background: var(--lmb-danger-wash); }
-.lmb-lesson-verdict { min-height: 15px; font-size: 11.5px; letter-spacing: 0.04em; }
-.lmb-lesson-verdict.ok { color: var(--lmb-gold); }
-.lmb-lesson-verdict.miss { color: var(--lmb-ink-dim); }
-.lmb-lesson-why { font-size: 11.5px; font-style: italic; color: var(--lmb-ink-muted); line-height: 1.5; }
-.lmb-lesson-skip {
-  background: transparent;
-  border: none;
-  color: var(--lmb-ink-hint);
-  font-size: 10.5px;
-  cursor: pointer;
-  text-decoration: underline dotted;
-  padding: 3px 4px;
-}
-.lmb-lesson-skip:hover { color: var(--lmb-ink-muted); }
-.lmb-lesson-peek {
-  align-self: flex-start;
-  background: transparent;
-  border: 1px dashed var(--lmb-edge);
-  border-radius: var(--lmb-r-sm);
-  color: var(--lmb-ink-dim);
-  font-size: 10px;
-  padding: 4px 8px;
-  cursor: pointer;
-  user-select: none;
-  -webkit-user-select: none;
-  touch-action: none;
-}
-
-.lmb-lesson-modal {
-  position: absolute;
-  inset: 0;
-  z-index: 20;
-  background: rgba(0, 0, 0, 0.55);
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  padding: 16px;
-}
-.lmb-lesson-modal-card {
-  width: min(420px, 100%);
-  max-height: 90%;
-  overflow-y: auto;
-  background: var(--lmb-panel-solid);
-  border: 1px solid var(--lmb-frame-strong);
-  border-radius: var(--lmb-r-lg);
-  padding: 14px;
-  display: flex;
-  flex-direction: column;
-  gap: 10px;
-}
-
-/* ------------------------------------------------------------- register */
-.lmb-register { display: flex; flex-direction: column; gap: 9px; max-width: 340px; }
-
-/* -------------------------------------------------------------- diploma */
-.lmb-diploma {
-  position: relative;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  gap: 12px;
-  padding: 18px 10px;
-}
-.lmb-diploma-frame {
-  width: min(460px, 100%);
-  background: var(--lmb-panel-solid);
-  border: 2px solid var(--lmb-volume-frame);
-  box-shadow: inset 0 0 0 5px var(--lmb-panel-solid), inset 0 0 0 6px var(--lmb-volume-frame), var(--lmb-glow-strong);
-  border-radius: 3px;
-  padding: 22px 16px 16px;
-  text-align: center;
-  display: flex;
-  flex-direction: column;
-  gap: 7px;
-  align-items: center;
-}
-.lmb-diploma-arch {
-  font-family: var(--lmb-display-font);
-  font-size: 13px;
-  letter-spacing: 0.4em;
-  color: var(--lmb-volume);
-}
-.lmb-diploma-course {
-  font-size: 11px;
-  letter-spacing: 0.18em;
-  text-transform: uppercase;
-  color: var(--lmb-ink-muted);
-}
-.lmb-diploma-grant, .lmb-diploma-line { font-size: 11px; color: var(--lmb-ink-dim); font-style: italic; }
-.lmb-diploma-name {
-  font-family: var(--lmb-display-font);
-  font-size: 24px;
-  color: var(--lmb-ink);
-  letter-spacing: 0.06em;
-}
-.lmb-diploma-stamp {
-  display: inline-block;
-  margin: 6px 0 2px;
-  transform: rotate(-8deg);
-  border: 2px solid currentColor;
-  border-radius: 3px;
-  padding: 4px 16px 3px;
-  font-family: var(--lmb-display-font);
-  font-size: 16px;
-  letter-spacing: 0.22em;
-  text-transform: uppercase;
-}
-.lmb-grade-gilded { color: #e8c66a; text-shadow: 0 0 12px rgba(232, 198, 106, 0.5); }
-.lmb-grade-silver { color: #c8ccd8; }
-.lmb-grade-bronze { color: #c9926a; }
-.lmb-grade-apprentice { color: var(--lmb-ink-dim); }
-.lmb-diploma-score { font-size: 10.5px; color: var(--lmb-ink-dim); }
-.lmb-diploma-seal { display: flex; align-items: center; gap: 9px; margin-top: 4px; }
-.lmb-diploma-seal .lmb-memoria-sprite { border-radius: 50%; }
-.lmb-diploma-remark { font-size: 11px; font-style: italic; color: var(--lmb-ink-muted); text-align: left; }
-
-.lmb-confetti {
-  position: absolute;
-  inset: 0;
-  overflow: hidden;
-  pointer-events: none;
-}
-.lmb-confetti span {
-  position: absolute;
-  top: -20px;
-  color: var(--lmb-volume);
-  animation: lmb-confetti-fall 2.6s ease-in forwards;
-}
-@keyframes lmb-confetti-fall {
-  to { transform: translateY(560px) rotate(240deg); opacity: 0; }
-}
-
-/* ------------------------------------------------------------ academy */
-.lmb-academy-course {
-  display: flex;
-  flex-direction: column;
-  gap: 8px;
-  background: var(--lmb-fill);
-  border: 1px solid var(--lmb-hairline);
-  border-radius: var(--lmb-r);
-  padding: 10px 11px;
-}
-.lmb-academy-head { display: flex; align-items: center; gap: 8px; }
-.lmb-academy-title { flex: 1; font-weight: 600; font-size: 12px; color: var(--lmb-ink); }
-.lmb-academy-grade {
-  font-family: var(--lmb-display-font);
-  font-size: 11px;
-  letter-spacing: 0.14em;
-  text-transform: uppercase;
-  border: 1px solid currentColor;
-  border-radius: 3px;
-  padding: 2px 8px 1px;
-  transform: rotate(-4deg);
-}
-.lmb-academy-sections { display: flex; flex-wrap: wrap; gap: 5px; }
-.lmb-academy-section {
-  background: transparent;
-  border: 1px solid var(--lmb-edge);
-  border-radius: var(--lmb-r-sm);
-  color: var(--lmb-ink-dim);
-  font-size: 10px;
-  padding: 3px 7px;
-  cursor: pointer;
-}
-.lmb-academy-section:hover { color: var(--lmb-gold); border-color: var(--lmb-frame-strong); }
-
-@media (max-width: 600px) {
-  .lmb-lesson-stage { height: calc(100dvh - 150px); }
-  .lmb-lesson-option { min-height: 40px; font-size: 12.5px; }
-  .lmb-lesson-sheet { max-height: 52%; }
-  .lmb-seal-panel { top: 24px; }
-}
-@media (max-width: 430px) {
-  .lmb-demo-tab-label { display: none; }
-  .lmb-demo-tab-icon { width: 15px; height: 15px; }
-}
-`;
 
 // src/ui/styles.ts
 var STYLES = `
@@ -9561,7 +7985,15 @@ input.lmb-input[type="number"]::-webkit-inner-spin-button { opacity: 0.6; }
 .lmb-spine-seg.saga, .lmb-spine-swatch.saga { background: #ab72c9; }
 .lmb-spine-seg.library, .lmb-spine-swatch.library { background: #cb77ab; }
 .lmb-spine-seg.universe, .lmb-spine-swatch.universe { background: #d19472; }
-` + LESSON_STYLES;
+.lmb-memoria-sprite {
+  border: 1px solid var(--lmb-frame-strong);
+  border-radius: var(--lmb-r);
+  background: var(--lmb-fill-strong);
+  padding: 2px;
+  flex: 0 0 auto;
+  object-fit: cover;
+}
+`;
 var ICON_SVG = `
 <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
   <path d="M10 2v8l3-3 3 3V2"/>
@@ -9571,7 +8003,7 @@ var ICON_SVG = `
 
 // src/frontend-diagnostics.ts
 var UI_KINDS = ["start", "stop", "view", "click", "change", "render", "error", "rejection", "resource", "send", "receive", "timeout", "overflow"];
-var UI_VIEWS = ["startup", "home", "books", "codex", "tuning", "stuff", "lesson", "unknown"];
+var UI_VIEWS = ["startup", "home", "books", "codex", "tuning", "stuff", "unknown"];
 var UI_CODES = ["ok", "failed", "unknown", "TypeError", "ReferenceError", "RangeError", "SyntaxError", "AbortError", "TimeoutError", "Error", "state", "prompt", "closed", "stale", "button", "input", "select", "textarea", "image", "stylesheet"];
 var UI_OPERATIONS = [
   "ready",
@@ -9637,10 +8069,6 @@ var UI_OPERATIONS = [
   "wipe_books",
   "rebuild_books",
   "watch_stream",
-  "lesson_patch",
-  "lesson_complete",
-  "lesson_reset",
-  "lesson_seal_skip",
   "state",
   "state_loading",
   "state_error",
@@ -9832,10 +8260,10 @@ function observeUiDiagnostics(log, source) {
   const interaction = (event) => {
     if (!owned(event.target))
       return;
-    const control = event.target.closest("button, input, select, textarea, [role=button], [data-lesson]");
+    const control = event.target.closest("button, input, select, textarea, [role=button], [data-ui-op]");
     if (!control)
       return;
-    const op = control.closest("[data-lesson]")?.dataset.lesson;
+    const op = control.closest("[data-ui-op]")?.dataset.uiOp;
     log.record(event.type === "click" ? "click" : "change", {
       code: control.tagName.toLowerCase(),
       op
@@ -9873,6 +8301,9 @@ function observeUiDiagnostics(log, source) {
     window.removeEventListener("pagehide", log.flush);
   };
 }
+
+// src/ui/avatar.ts
+var MEMORIA_AVATAR = "data:image/png;base64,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";
 
 // src/ui/components.ts
 function textInput(opts) {
@@ -10137,7 +8568,7 @@ function makeSubtabs(defs, active, onPick) {
     btn.type = "button";
     btn.className = `lmb-subtab${d.key === active ? " active" : ""}`;
     btn.textContent = d.label;
-    lessonMark(btn, `subtab.${d.key}`);
+    opMark(btn, `subtab.${d.key}`);
     btn.addEventListener("click", () => {
       if (d.key !== active)
         onPick(d.key);
@@ -10285,9 +8716,18 @@ function preserveScroll(anchor, fn) {
   }
 }
 var HIDDEN_ICON = `<svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M17.94 17.94A10.94 10.94 0 0 1 12 20c-7 0-11-8-11-8a19.77 19.77 0 0 1 4.22-5.42"/><path d="M22.54 16.88A10.94 10.94 0 0 0 23 12s-4-8-11-8a10.84 10.84 0 0 0-5.34 1.4"/><line x1="1" y1="1" x2="23" y2="23"/></svg>`;
-function lessonMark(el, id) {
-  el.dataset["lesson"] = id;
+function opMark(el, id) {
+  el.dataset["uiOp"] = id;
   return el;
+}
+function memoriaSprite(size = 56) {
+  const img = document.createElement("img");
+  img.className = "lmb-memoria-sprite";
+  img.src = MEMORIA_AVATAR;
+  img.alt = t("ui.tabs.aboutTab.hero.memoria");
+  img.width = size;
+  img.height = size;
+  return img;
 }
 var TOAST_STACK_CAP = 5;
 function showToast(tone, text) {
@@ -10632,51 +9072,6 @@ function showCodexToolsHintModal(profileId, send) {
   });
   document.body.appendChild(overlay);
 }
-function showCacheFriendlyCodexModal(onPick) {
-  if (document.querySelector(".lmb-cache-codex"))
-    return;
-  const overlay = document.createElement("div");
-  overlay.className = "lmb-preview-overlay lmb-cache-codex";
-  const modal = document.createElement("div");
-  modal.className = "lmb-preview-modal";
-  modal.style.width = "min(560px, 100%)";
-  modal.setAttribute("role", "dialog");
-  modal.setAttribute("aria-modal", "true");
-  const close = () => {
-    document.removeEventListener("keydown", onKey);
-    overlay.remove();
-  };
-  const onKey = (e) => {
-    if (e.key === "Escape")
-      close();
-  };
-  document.addEventListener("keydown", onKey);
-  const header = document.createElement("div");
-  header.className = "lmb-preview-modal__header";
-  const title = document.createElement("h3");
-  title.textContent = t("ui.modals.showCacheFriendlyCodexModal.title");
-  modal.setAttribute("aria-label", title.textContent);
-  header.append(title);
-  const body = document.createElement("div");
-  body.className = "lmb-preview-modal__body";
-  const lead = document.createElement("p");
-  lead.textContent = t("ui.modals.showCacheFriendlyCodexModal.lead");
-  body.append(lead);
-  const pick = (choice) => () => {
-    close();
-    onPick(choice);
-  };
-  const footer = document.createElement("div");
-  footer.className = "lmb-preview-modal__footer";
-  footer.append(makeButton(t("ui.modals.showCacheFriendlyCodexModal.cancel"), close), makeButton(t("ui.modals.showCacheFriendlyCodexModal.withoutCodex"), pick("off")), makeButton(t("ui.modals.showCacheFriendlyCodexModal.forceCodex"), pick("force"), { title: t("ui.modals.showCacheFriendlyCodexModal.forceCodexHint") }), makeButton(t("ui.modals.showCacheFriendlyCodexModal.tutorialFirst"), pick("lesson"), { primary: true }));
-  modal.append(header, body, footer);
-  overlay.append(modal);
-  overlay.addEventListener("click", (e) => {
-    if (e.target === overlay)
-      close();
-  });
-  document.body.append(overlay);
-}
 function openEditModal(ctx, title, fields, onSave) {
   const handle = ctx.ui.showModal({ title, width: 640, maxHeight: 720 });
   const form = document.createElement("div");
@@ -10895,231 +9290,6 @@ function clearPromptRequests() {
   pending.clear();
 }
 
-// src/ui/lessons/avatar.ts
-var MEMORIA_AVATAR = "data:image/png;base64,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";
-
-// src/ui/lessons/seal.ts
-function requestLesson(detail) {
-  document.dispatchEvent(new CustomEvent("lmb-lesson-request", { detail }));
-}
-function memoriaSprite(size = 56) {
-  const img = document.createElement("img");
-  img.className = "lmb-memoria-sprite";
-  img.src = MEMORIA_AVATAR;
-  img.alt = t("ui.lessons.seal.memoriaSprite.memoria");
-  img.width = size;
-  img.height = size;
-  return img;
-}
-function runeButton(label, onClick) {
-  const btn = makeButton(label, onClick, { primary: true });
-  btn.classList.add("lmb-rune-btn");
-  const ring = document.createElement("span");
-  ring.className = "lmb-rune-ring";
-  ring.setAttribute("aria-hidden", "true");
-  ring.textContent = t("ui.lessons.seal.runeButton.value");
-  btn.appendChild(ring);
-  return btn;
-}
-var busyStrip = null;
-var busyStripSend = null;
-function renderSealPanel(host, state, send) {
-  const panel = document.createElement("div");
-  panel.className = "lmb-seal-panel";
-  panel.setAttribute("role", "dialog");
-  panel.setAttribute("aria-label", t("ui.lessons.seal.renderSealPanel.lessonsFromMemoria"));
-  const hero = document.createElement("div");
-  hero.className = "lmb-seal-hero";
-  hero.appendChild(memoriaSprite(72));
-  const heroText = document.createElement("div");
-  const title = document.createElement("div");
-  title.className = "lmb-seal-title";
-  title.textContent = t("ui.lessons.seal.renderSealPanel.welcomeTutorial");
-  const pitch = document.createElement("div");
-  pitch.className = "lmb-seal-pitch";
-  pitch.textContent = t("ui.lessons.seal.renderSealPanel.hiUserIMTeachingATutorial");
-  heroText.append(title, pitch);
-  hero.appendChild(heroText);
-  panel.appendChild(hero);
-  const inProgress = state.lessons.books.status === "in_progress";
-  const actions = document.createElement("div");
-  actions.className = "lmb-seal-actions";
-  actions.appendChild(runeButton(inProgress ? t("ui.lessons.seal.renderSealPanel.resumeTheLesson") : t("ui.lessons.seal.renderSealPanel.takeLessonFromMemoria"), () => requestLesson({ course: "books", mode: "lesson" })));
-  actions.appendChild(makeButton(t("ui.lessons.seal.renderSealPanel.sitTheExam"), () => requestLesson({ course: "books", mode: "exam" }), {
-    small: true,
-    title: t("ui.lessons.seal.renderSealPanel.tenQuestionsFromTheCourse9Of")
-  }));
-  const skip = document.createElement("button");
-  skip.type = "button";
-  skip.className = "lmb-lesson-skip";
-  skip.textContent = t("ui.lessons.seal.renderSealPanel.skipForNow");
-  skip.addEventListener("click", () => renderGrumpySkip(panel, send));
-  actions.appendChild(skip);
-  panel.appendChild(actions);
-  if (inProgress) {
-    const sec = state.lessons.books.section + 1;
-    const note = document.createElement("div");
-    note.className = "lmb-seal-note";
-    note.textContent = t("ui.lessons.seal.renderSealPanel.progressSavedAtSection", { sec });
-    panel.appendChild(note);
-  }
-  busyStrip = document.createElement("div");
-  busyStrip.className = "lmb-seal-busy";
-  busyStripSend = send;
-  panel.appendChild(busyStrip);
-  updateSealBusy(state);
-  host.appendChild(panel);
-}
-function renderGrumpySkip(panel, send) {
-  panel.replaceChildren();
-  const hero = document.createElement("div");
-  hero.className = "lmb-seal-hero";
-  hero.appendChild(memoriaSprite(72));
-  const right = document.createElement("div");
-  const title = document.createElement("div");
-  title.className = "lmb-seal-title";
-  title.textContent = t("ui.lessons.seal.renderGrumpySkip.hmphFine");
-  const pitch = document.createElement("div");
-  pitch.className = "lmb-seal-pitch";
-  pitch.textContent = t("ui.lessons.seal.renderGrumpySkip.skipIfYouMustButYouHad");
-  right.append(title, pitch);
-  hero.appendChild(right);
-  const actions = document.createElement("div");
-  actions.className = "lmb-seal-actions";
-  actions.appendChild(runeButton(t("ui.lessons.seal.renderGrumpySkip.fineTeachMe"), () => requestLesson({ course: "books", mode: "lesson" })));
-  actions.appendChild(makeButton(t("ui.lessons.seal.renderGrumpySkip.skipAnyway"), () => send({ type: "lesson_seal_skip" }), { small: true }));
-  panel.append(hero, actions);
-}
-function updateSealBusy(state) {
-  const strip = busyStrip;
-  const send = busyStripSend;
-  if (!strip || !strip.isConnected || !send)
-    return;
-  strip.replaceChildren();
-  for (const b of state.busy) {
-    const row = document.createElement("div");
-    row.className = "lmb-busy";
-    const dot = document.createElement("div");
-    dot.className = "lmb-busy-dot";
-    const label = document.createElement("span");
-    label.className = "lmb-grow";
-    label.textContent = b.label;
-    row.append(dot, label, makeButton(t("ui.lessons.seal.updateSealBusy.abort"), () => send({ type: "abort_busy", chatId: b.chatId, kind: b.kind }), {
-      danger: true,
-      small: true
-    }));
-    strip.appendChild(row);
-  }
-  if (state.lastFailure && state.activeChatId) {
-    const chatId = state.activeChatId;
-    const row = document.createElement("div");
-    row.className = "lmb-seal-failure";
-    const label = document.createElement("span");
-    label.className = "lmb-grow";
-    label.textContent = t("ui.lessons.seal.updateSealBusy.lastAttemptFailed", { kind: state.lastFailure.kind });
-    row.append(label, makeButton(t("ui.lessons.seal.updateSealBusy.retry"), () => send({ type: "retry_last_failure", chatId }), { small: true, primary: true }));
-    strip.appendChild(row);
-  }
-}
-function clearSealBusy() {
-  busyStrip = null;
-  busyStripSend = null;
-}
-var PREVIEW_TILES = [
-  { value: "3", label: t("ui.lessons.seal.previewTiles.characters"), sub: t("ui.lessons.seal.previewTiles.240Tokens") },
-  { value: "2", label: t("ui.lessons.seal.previewTiles.locations"), sub: t("ui.lessons.seal.previewTiles.90Tokens") },
-  { value: "1", label: t("ui.lessons.seal.previewTiles.things"), sub: t("ui.lessons.seal.previewTiles.50Tokens") },
-  { value: "4", label: t("ui.lessons.seal.previewTiles.relations"), sub: t("ui.lessons.seal.previewTiles.170Tokens") },
-  { value: "5", label: t("ui.lessons.seal.previewTiles.timeline"), sub: t("ui.lessons.seal.previewTiles.160Tokens") },
-  { value: "2", label: t("ui.lessons.seal.previewTiles.threads"), sub: t("ui.lessons.seal.previewTiles.120Tokens") },
-  { value: "2", label: t("ui.lessons.seal.previewTiles.lore"), sub: t("ui.lessons.seal.previewTiles.110Tokens") },
-  { value: "2", label: t("ui.lessons.seal.previewTiles.secrets"), sub: t("ui.lessons.seal.previewTiles.90Tokens") }
-];
-function renderCodexTabLock(host, send) {
-  const wrap = document.createElement("div");
-  wrap.className = "lmb-codex-lock";
-  const preview = document.createElement("div");
-  preview.className = "lmb-codex-lock-preview";
-  preview.setAttribute("aria-hidden", "true");
-  const watermark = document.createElement("div");
-  watermark.className = "lmb-codex-lock-watermark";
-  watermark.textContent = t("ui.lessons.seal.renderCodexTabLock.example");
-  preview.appendChild(watermark);
-  const tiles = document.createElement("div");
-  tiles.className = "lmb-tiles";
-  for (const t of PREVIEW_TILES) {
-    const tile = document.createElement("div");
-    tile.className = "lmb-tile";
-    const v = document.createElement("div");
-    v.className = "lmb-tile-value";
-    v.textContent = t.value;
-    const l = document.createElement("div");
-    l.className = "lmb-tile-label";
-    l.textContent = t.label;
-    const s = document.createElement("div");
-    s.className = "lmb-tile-sub";
-    s.textContent = t.sub;
-    tile.append(v, l, s);
-    tiles.appendChild(tile);
-  }
-  preview.appendChild(tiles);
-  wrap.appendChild(preview);
-  wrap.appendChild(codexSealCard(t("ui.lessons.seal.renderCodexTabLock.theKnowledgeCodex"), t("ui.lessons.seal.renderCodexTabLock.aCodexAnAgentKeepsFor"), send));
-  host.appendChild(wrap);
-}
-function renderCodexPaneLock(host, send) {
-  host.appendChild(codexSealCard(t("ui.lessons.seal.renderCodexPaneLock.sealedUntilTheLesson"), t("ui.lessons.seal.renderCodexPaneLock.theCodexSettingsUnlockWhenYouFinish"), send));
-}
-function codexSealCard(title, text, send) {
-  const card = document.createElement("div");
-  card.className = "lmb-codex-lock-card";
-  const hero = document.createElement("div");
-  hero.className = "lmb-seal-hero";
-  hero.appendChild(memoriaSprite(56));
-  const right = document.createElement("div");
-  const t2 = document.createElement("div");
-  t2.className = "lmb-seal-title";
-  t2.textContent = title;
-  const p = document.createElement("div");
-  p.className = "lmb-seal-pitch";
-  p.textContent = text;
-  right.append(t2, p);
-  hero.appendChild(right);
-  const actions = document.createElement("div");
-  actions.className = "lmb-seal-actions";
-  actions.appendChild(runeButton(t("ui.lessons.seal.codexSealCard.takeALessonFromMemoria"), () => requestLesson({ course: "codex", mode: "lesson" })));
-  if (send) {
-    const skip = document.createElement("button");
-    skip.type = "button";
-    skip.className = "lmb-lesson-skip";
-    skip.textContent = t("ui.lessons.seal.codexSealCard.skipForNow");
-    skip.addEventListener("click", () => renderCodexGrumpySkip(card, send));
-    actions.appendChild(skip);
-  }
-  card.append(hero, actions);
-  return card;
-}
-function renderCodexGrumpySkip(card, send) {
-  card.replaceChildren();
-  const hero = document.createElement("div");
-  hero.className = "lmb-seal-hero";
-  hero.appendChild(memoriaSprite(56));
-  const right = document.createElement("div");
-  const title = document.createElement("div");
-  title.className = "lmb-seal-title";
-  title.textContent = t("ui.lessons.seal.renderCodexGrumpySkip.hmphFine");
-  const pitch = document.createElement("div");
-  pitch.className = "lmb-seal-pitch";
-  pitch.textContent = t("ui.lessons.seal.renderCodexGrumpySkip.skipIfYouMustTheCodexUnlocks");
-  right.append(title, pitch);
-  hero.appendChild(right);
-  const actions = document.createElement("div");
-  actions.className = "lmb-seal-actions";
-  actions.appendChild(runeButton(t("ui.lessons.seal.renderCodexGrumpySkip.fineTeachMe"), () => requestLesson({ course: "codex", mode: "lesson" })));
-  actions.appendChild(makeButton(t("ui.lessons.seal.renderCodexGrumpySkip.skipAnyway"), () => send({ type: "lesson_seal_skip", course: "codex" }), { small: true }));
-  card.append(hero, actions);
-}
-
 // src/ui/tabs/home-tab.ts
 var inflightBusyLabels = new Map;
 function busyTrackKey(kind, chatId) {
@@ -11215,27 +9385,8 @@ function tryUpdateBusyLabelsInPlace(entries) {
   }
   return true;
 }
-function lessonReminder(text, course) {
-  const strip = document.createElement("div");
-  strip.className = "lmb-lesson-reminder";
-  strip.appendChild(memoriaSprite(28));
-  const label = document.createElement("span");
-  label.className = "lmb-grow";
-  label.textContent = text;
-  strip.append(label, makeButton(t("ui.tabs.homeTab.lessonReminder.takeALesson"), () => requestLesson({ course, mode: "lesson" }), {
-    small: true,
-    primary: true
-  }));
-  return strip;
-}
 function renderHomeTab(host, state, ctx, send) {
   host.replaceChildren();
-  if (state.lessons.books.status !== "done" && state.lessons.booksSealSkipped) {
-    host.appendChild(lessonReminder(t("ui.tabs.homeTab.renderHomeTab.myLessonIsStillWaitingForYou"), "books"));
-  }
-  if (state.lessons.codex.status !== "done" && state.lessons.codexSealSkipped) {
-    host.appendChild(lessonReminder(t("ui.tabs.homeTab.renderHomeTab.theCodexLessonIsStillWaitingFor"), "codex"));
-  }
   if (!state.activeChatId) {
     const empty = section(t("ui.tabs.homeTab.empty.overview"));
     empty.body.appendChild(textNode(t("ui.tabs.homeTab.renderHomeTab.openAChatAndMemoriaWillSet"), "lmb-empty"));
@@ -11281,78 +9432,15 @@ var promptCache = {
   error: null,
   expanded: new Set
 };
-function renderLessonPromptPanel(body) {
-  const groups = [
-    { label: t("ui.tabs.homeTab.groups.promptBlocks"), color: "#8a7fb0", tokens: 2400 },
-    { label: t("ui.tabs.homeTab.groups.chatHistory"), color: "#d4a842", tokens: 31200 },
-    { label: t("ui.tabs.homeTab.groups.worldInfo"), color: "#68b87a", tokens: 3800 },
-    { label: t("ui.tabs.homeTab.groups.extensions"), color: "#5bc0c0", tokens: 2100 }
-  ];
-  const max = 200000;
-  const total = groups.reduce((a, g) => a + g.tokens, 0);
-  const bar = document.createElement("div");
-  bar.className = "lmb-spine";
-  for (const g of groups) {
-    const seg = document.createElement("div");
-    seg.className = "lmb-spine-seg";
-    seg.style.flexGrow = String(g.tokens);
-    seg.style.background = g.color;
-    seg.style.opacity = "0.75";
-    seg.title = t("ui.tabs.homeTab.renderLessonPromptPanel.tokens", { label: g.label, tokens: formatTokens(g.tokens) });
-    bar.appendChild(seg);
-  }
-  const free = document.createElement("div");
-  free.className = "lmb-spine-seg free";
-  free.style.flexGrow = String(max - total);
-  bar.appendChild(free);
-  body.appendChild(bar);
-  const list = document.createElement("div");
-  list.className = "lmb-breakdown";
-  for (const g of groups) {
-    const row = document.createElement("div");
-    row.className = "lmb-breakdown-row";
-    const swatch = document.createElement("span");
-    swatch.className = "lmb-spine-swatch";
-    swatch.style.background = g.color;
-    const l = document.createElement("span");
-    l.className = "lmb-breakdown-label";
-    l.textContent = g.label;
-    const t = document.createElement("span");
-    t.className = "lmb-breakdown-tokens";
-    t.textContent = formatTokens(g.tokens);
-    row.append(swatch, l, t);
-    list.appendChild(row);
-  }
-  const totalRow = document.createElement("div");
-  totalRow.className = "lmb-breakdown-row total";
-  const pad = document.createElement("span");
-  pad.className = "lmb-spine-swatch";
-  pad.style.visibility = "hidden";
-  const tl = document.createElement("span");
-  tl.className = "lmb-breakdown-label";
-  tl.textContent = t("ui.tabs.homeTab.renderLessonPromptPanel.promptVsContextWindow");
-  const tt = document.createElement("span");
-  tt.className = "lmb-breakdown-tokens";
-  tt.textContent = t("ui.tabs.homeTab.renderLessonPromptPanel.value", { formatTokens: formatTokens(total), formatTokens2: formatTokens(max), round: Math.round(total / max * 100) });
-  totalRow.append(pad, tl, tt);
-  list.appendChild(totalRow);
-  body.appendChild(list);
-  body.appendChild(textNode(t("ui.tabs.homeTab.renderLessonPromptPanel.simulatedExampleTheLivePanelReadsYour"), "lmb-help"));
-}
 function renderPromptPanel(host, state, send) {
   const chatId = state.activeChatId;
   if (!chatId)
     return;
   const sec = section(t("ui.tabs.homeTab.sec.thePrompt"));
-  lessonMark(sec.wrap, "home.prompt");
   const body = document.createElement("div");
   body.className = "lmb-pane";
   sec.body.appendChild(body);
   host.appendChild(sec.wrap);
-  if (chatId.startsWith(LESSON_CHAT_PREFIX)) {
-    renderLessonPromptPanel(body);
-    return;
-  }
   const newestMsgId = state.messages.length ? state.messages[state.messages.length - 1].id : null;
   const chatChanged = promptCache.chatId !== chatId;
   const newFire = !chatChanged && promptCache.newestMsgId !== newestMsgId;
@@ -11627,7 +9715,6 @@ function renderSpine(body, state) {
     return;
   const spine = document.createElement("div");
   spine.className = "lmb-spine";
-  lessonMark(spine, "home.spine");
   for (const s of segs) {
     const seg = document.createElement("div");
     seg.className = `lmb-spine-seg ${s.kind}`;
@@ -11644,7 +9731,7 @@ function renderSpine(body, state) {
     spine.appendChild(seg);
   }
   body.appendChild(spine);
-  body.appendChild(lessonMark(renderBreakdown(state), "home.breakdown"));
+  body.appendChild(renderBreakdown(state));
 }
 function renderBreakdown(state) {
   const codexTokens = state.codexInjectedTokens ?? 0;
@@ -11716,7 +9803,6 @@ function renderOverview(host, state, send) {
   const pct = cov.totalMessages > 0 ? Math.round(cov.coveredMessages / cov.totalMessages * 100) : 0;
   const tiles = document.createElement("div");
   tiles.className = "lmb-tiles";
-  lessonMark(tiles, "home.tiles");
   tiles.appendChild(statTile(`${pct}%`, t("ui.tabs.homeTab.renderOverview.filed"), t("ui.tabs.homeTab.renderOverview.ofMsgs", { coveredMessages: cov.coveredMessages, totalMessages: cov.totalMessages }), t("ui.tabs.homeTab.renderOverview.shareOfThisChatSMessagesAlready")));
   tiles.appendChild(statTile(`~${formatTokens(cov.approxUncoveredTokens)}`, t("ui.tabs.homeTab.renderOverview.tail"), t("ui.tabs.homeTab.renderOverview.msgsUncompressed", { uncoveredMessages: cov.uncoveredMessages }), t("ui.tabs.homeTab.renderOverview.recentMessagesStillInThePromptAt")));
   const counts = {
@@ -11735,12 +9821,7 @@ function renderOverview(host, state, send) {
     shelfTile.appendChild(more);
   }
   tiles.appendChild(shelfTile);
-  if (codexLessonGated(state.lessons)) {
-    const locked = statTile("\uD83D\uDD12", t("ui.tabs.homeTab.locked.codex"), t("ui.tabs.homeTab.locked.takeALesson"), t("ui.tabs.homeTab.locked.theKnowledgeCodexUnlocksAfterMemoriaS"));
-    locked.classList.add("lmb-codex-tile");
-    locked.addEventListener("click", () => requestLesson({ course: "codex", mode: "lesson" }));
-    tiles.appendChild(lessonMark(locked, "home.tile.codex"));
-  } else if (memoryScope(state.settings, state.activeChatId ?? "", state.activeCharacterId).codex || state.codexExists) {
+  if (memoryScope(state.settings, state.activeChatId ?? "", state.activeCharacterId).codex || state.codexExists) {
     const value = state.codexStatusUnavailable ? "?" : state.codexBacklog > 0 ? String(state.codexBacklog) : "✓";
     const subText = state.codexStatusUnavailable ? t("updates.unavailable") : state.codexBacklog > 0 ? state.activeProfile.codexManualOnly ? t("ui.tabs.homeTab.subText.msgsUnindexedManualOnly") : t("ui.tabs.homeTab.subText.msgsUnindexed") : state.codexLastRunAt ? t("ui.tabs.homeTab.subText.updated", { codexLastRunAt: relativeTime(state.codexLastRunAt) }) : t("ui.tabs.homeTab.subText.noCodexYet");
     tiles.appendChild(statTile(value, t("ui.tabs.homeTab.renderOverview.codex"), subText, t("ui.tabs.homeTab.renderOverview.messagesTheCodexHasNotRead")));
@@ -11759,7 +9840,6 @@ function renderOverview(host, state, send) {
   for (const b of state.busy) {
     const row = document.createElement("div");
     row.className = "lmb-busy";
-    lessonMark(row, "home.busy");
     const dot = document.createElement("div");
     dot.className = "lmb-busy-dot";
     const labelSpan = document.createElement("span");
@@ -11808,7 +9888,6 @@ function renderFailure(host, state, send) {
   const f = state.lastFailure;
   const sec = document.createElement("div");
   sec.className = "lmb-failure";
-  lessonMark(sec, "home.failure");
   const head = document.createElement("div");
   head.style.fontWeight = "600";
   head.textContent = f.kind === "arc" ? t("ui.tabs.homeTab.renderFailure.lastArcAttemptFailed") : f.kind !== "chapter" ? t("ui.tabs.homeTab.renderFailure.lastAttemptFailed", { kind: f.kind }) : t("ui.tabs.homeTab.renderFailure.lastChapterAttemptFailed");
@@ -11925,7 +10004,6 @@ function renderActions(host, state, send) {
     sec.body.appendChild(textNode(t("updates.paused"), "lmb-help"));
   const readiness = document.createElement("div");
   readiness.className = "lmb-actions";
-  lessonMark(readiness, "home.pills");
   readiness.append(pill(state.coverage.lagSatisfied ? t("ui.tabs.homeTab.renderActions.lagReady") : t("ui.tabs.homeTab.renderActions.lagBuilding"), state.coverage.lagSatisfied ? "ok" : "warn"), pill(state.coverage.windowAvailable ? t("ui.tabs.homeTab.renderActions.windowReady") : t("ui.tabs.homeTab.renderActions.windowBuilding"), state.coverage.windowAvailable ? "ok" : "warn"));
   if (state.backlogChapters > 0)
     readiness.appendChild(pill(t("ui.tabs.homeTab.renderActions.chapterReady", { backlogChapters: state.backlogChapters })));
@@ -11934,12 +10012,11 @@ function renderActions(host, state, send) {
   sec.body.appendChild(readiness);
   const row = document.createElement("div");
   row.className = "lmb-actions";
-  lessonMark(row, "home.actions");
-  row.append(lessonMark(makeButton(t("ui.tabs.homeTab.renderActions.fileChapter"), () => send({ type: "create_chapter", chatId }), {
+  row.append(makeButton(t("ui.tabs.homeTab.renderActions.fileChapter"), () => send({ type: "create_chapter", chatId }), {
     primary: true,
     disabled,
     title: t("ui.tabs.homeTab.renderActions.compressTheOldestUncoveredMessagesIntoA")
-  }), "home.actions.file"));
+  }));
   if (state.backlogChapters > 1) {
     row.append(makeButton(t("ui.tabs.homeTab.renderActions.fileAll", { backlogChapters: state.backlogChapters }), () => send({ type: "create_all_chapters", chatId }), {
       disabled,
@@ -11956,17 +10033,11 @@ function renderActions(host, state, send) {
       title: t("ui.tabs.homeTab.renderActions.drainTheArcBacklogKeepsBindingArcs")
     }));
   }
-  if (codexLessonGated(state.lessons)) {
-    const lockedBtn = makeButton(t("ui.tabs.homeTab.lockedBtn.codexTakeALesson"), () => requestLesson({ course: "codex", mode: "lesson" }), {
-      title: t("ui.tabs.homeTab.lockedBtn.theCodexUnlocksAfterMemoriaSCodex")
-    });
-    lockedBtn.classList.add("lmb-locked-btn");
-    row.append(lessonMark(lockedBtn, "home.actions.updatecodex"));
-  } else if (scope.codex) {
-    row.append(lessonMark(makeButton(t("ui.tabs.homeTab.renderActions.updateCodex"), () => requestCodexUpdate(state, chatId, send), {
+  if (scope.codex) {
+    row.append(makeButton(t("ui.tabs.homeTab.renderActions.updateCodex"), () => requestCodexUpdate(state, chatId, send), {
       disabled: state.busy.length > 0,
       title: t("ui.tabs.homeTab.renderActions.consumeEverythingUpToTheNewestMessage")
-    }), "home.actions.updatecodex"));
+    }));
   }
   sec.body.appendChild(row);
   if (state.busy.length > 0 && state.settings.enabled) {
@@ -11976,7 +10047,6 @@ function renderActions(host, state, send) {
   }
   const shelfRow = document.createElement("div");
   shelfRow.className = "lmb-actions";
-  lessonMark(shelfRow, "home.bookpill");
   if (!state.bookId) {
     const empty = pill(t("ui.tabs.homeTab.empty.noBookYet"), "warn");
     empty.title = t("ui.tabs.homeTab.renderActions.memoriaWillCreateThisChatSWorld");
@@ -11987,8 +10057,7 @@ function renderActions(host, state, send) {
     shelfRow.appendChild(tag);
   }
   sec.body.appendChild(shelfRow);
-  if (!chatId.startsWith(LESSON_CHAT_PREFIX))
-    renderCacheFriendly(sec.body, state, send);
+  renderCacheFriendly(sec.body, state, send);
   host.appendChild(sec.wrap);
 }
 var LUMICACHE_URL = "https://github.com/AMousePad/LumiCache";
@@ -12000,17 +10069,7 @@ function renderCacheFriendly(host, state, send) {
     label: t("ui.tabs.homeTab.cacheFriendly.toggle"),
     hint: t("ui.tabs.homeTab.cacheFriendly.hint"),
     onChange: (enabled) => {
-      if (!enabled || !codexLessonGated(state.lessons)) {
-        send({ type: "cache_friendly_set", enabled, chatId: state.activeChatId });
-        return;
-      }
-      toggle.firstElementChild.checked = false;
-      showCacheFriendlyCodexModal((choice) => {
-        if (choice === "lesson")
-          requestLesson({ course: "codex", mode: "lesson" });
-        else
-          send({ type: "cache_friendly_set", enabled: true, chatId: state.activeChatId, codex: choice });
-      });
+      send({ type: "cache_friendly_set", enabled, chatId: state.activeChatId });
     }
   });
   host.appendChild(toggle);
@@ -12462,26 +10521,6 @@ function focusShelfEntry(entryId) {
   localState.expandedEntries.add(entryId);
   pendingFocusEntry = entryId;
 }
-function setBooksSubtab(key) {
-  if (key === "shelf" || key === "compose" || key === "continuity")
-    localState.subtab = key;
-}
-function resetBooksTabLocal() {
-  localState.subtab = "shelf";
-  localState.shelfQuery = "";
-  localState.expandedEntries.clear();
-  localState.showAllGroups.clear();
-  localState.selectedMessages.clear();
-  localState.selectedChapters.clear();
-  localState.selectedArcs.clear();
-  localState.messageFilter = "uncovered";
-  localState.messageQuery = "";
-  localState.pickerShown = PICKER_PAGE;
-  localState.anchorMessageId = null;
-  localState.rebaseSourceId = "";
-  localState.lastChatId = null;
-  pendingFocusEntry = null;
-}
 function renderBooksTab(host, state, ctx, send) {
   if (localState.lastChatId !== state.activeChatId) {
     localState.shelfQuery = "";
@@ -12548,7 +10587,6 @@ function renderShelf(host, state, ctx, send, redraw) {
   sec.body.appendChild(search.wrap);
   const listHost = document.createElement("div");
   listHost.className = "lmb-pane";
-  lessonMark(listHost, "books.shelf.list");
   listHost.classList.add("lmb-has-higher");
   listHost.tabIndex = 0;
   sec.body.appendChild(listHost);
@@ -12619,7 +10657,6 @@ function renderEntryRow(view, kind, state, ctx, send, redraw) {
   const head = document.createElement("button");
   head.type = "button";
   head.className = "lmb-entry-row";
-  lessonMark(head, `books.entry.${view.entryId}`);
   const tag = document.createElement("span");
   tag.className = `lmb-entry-tag ${kind}${view.isGhost ? " ghost" : ""}`;
   tag.textContent = view.isGhost ? t("ui.tabs.booksTab.renderEntryRow.ghost") : t("shared.summaryKindTag", { kind });
@@ -12674,7 +10711,6 @@ function renderEntryDetail(view, kind, state, ctx, send) {
   const chatId = state.activeChatId;
   const actions = document.createElement("div");
   actions.className = "lmb-entry-actions";
-  lessonMark(actions, "books.entry.actions");
   actions.append(makeButton(t("ui.tabs.booksTab.renderEntryDetail.edit"), () => {
     openEditModal(ctx, t("ui.tabs.booksTab.renderEntryDetail.edit2", { kind }), {
       comment: view.comment,
@@ -12794,7 +10830,7 @@ function renderChapterPicker(host, state, send, redraw) {
     }
     return true;
   };
-  const compressBtn = lessonMark(makeButton(t("ui.tabs.booksTab.compressBtn.compress"), () => {
+  const compressBtn = makeButton(t("ui.tabs.booksTab.compressBtn.compress"), () => {
     const ids = Array.from(localState.selectedMessages);
     if (ids.length === 0)
       return;
@@ -12802,13 +10838,13 @@ function renderChapterPicker(host, state, send, redraw) {
     localState.selectedMessages.clear();
     localState.anchorMessageId = null;
     redraw();
-  }, { primary: true, disabled: localState.selectedMessages.size === 0 }), "books.compose.compress");
-  const excludeBtn = lessonMark(makeButton(t("ui.tabs.booksTab.excludeBtn.exclude"), () => {
+  }, { primary: true, disabled: localState.selectedMessages.size === 0 });
+  const excludeBtn = makeButton(t("ui.tabs.booksTab.excludeBtn.exclude"), () => {
     const ids = Array.from(localState.selectedMessages);
     if (ids.length === 0)
       return;
     send({ type: "set_message_excluded", chatId, messageIds: ids, excluded: !allSelectedExcluded() });
-  }, { title: t("ui.tabs.booksTab.excludeBtn.toggleExclusionForTheSelectedMessagesExcluded") }), "books.compose.exclude");
+  }, { title: t("ui.tabs.booksTab.excludeBtn.toggleExclusionForTheSelectedMessagesExcluded") });
   const syncControls = () => {
     const tokens = sumSelectedTokens(state);
     counts.textContent = t("ui.tabs.booksTab.syncControls.selectedTokensBefore", { size: localState.selectedMessages.size, formatTokens: formatTokens(tokens) });
@@ -12819,7 +10855,6 @@ function renderChapterPicker(host, state, send, redraw) {
   };
   const listEl = document.createElement("div");
   listEl.className = "lmb-message-list";
-  lessonMark(listEl, "books.compose.list");
   listEl.replaceChildren(...buildRows(state, syncControls, redraw));
   sec.body.appendChild(listEl);
   syncControls();
@@ -13011,7 +11046,6 @@ function applyRangeSelection(state, anchorId, targetId, newState) {
 }
 function renderArcPicker(host, state, send, redraw) {
   const sec = section(t("ui.tabs.booksTab.sec.bindChaptersIntoAnArc"));
-  lessonMark(sec.wrap, "books.compose.arcs");
   const bindable = state.chapters.filter((ch) => ch.active);
   if (bindable.length === 0) {
     sec.body.appendChild(textNode(t("ui.tabs.booksTab.renderArcPicker.memoriaHasNotFiledAnyChaptersYet"), "lmb-empty"));
@@ -13076,7 +11110,6 @@ function renderArcPicker(host, state, send, redraw) {
 }
 function renderVolumePicker(host, state, send, redraw) {
   const sec = section(t("ui.tabs.booksTab.sec.pressArcsIntoAVolume"));
-  lessonMark(sec.wrap, "books.compose.volumes");
   const activeArcs = state.arcs.filter((a) => a.active);
   if (activeArcs.length === 0) {
     sec.body.appendChild(textNode(t("ui.tabs.booksTab.renderVolumePicker.memoriaHasNoUnboundArcsToPress"), "lmb-empty"));
@@ -13212,13 +11245,11 @@ function renderContinuity(host, state, ctx, send) {
       }
     } : null
   });
-  lessonMark(wrap, "books.cont.root");
 }
 function renderMaintenance(host, state, ctx, send) {
   const chatId = state.activeChatId;
   const disabled = state.busy.length > 0 || !state.settings.enabled;
   const sec = section(t("ui.tabs.booksTab.sec.maintenance"));
-  lessonMark(sec.wrap, "books.maint");
   const help = document.createElement("div");
   help.className = "lmb-help";
   help.textContent = t("ui.tabs.booksTab.renderMaintenance.repairToolsForWhenTheShelfAnd");
@@ -13328,11 +11359,11 @@ function renderMigration(host, state, ctx, send) {
       const data = JSON.parse(new TextDecoder().decode(file.bytes));
       if (data?.kind !== "lumibooks.transfer" || data.version !== 1 || !Array.isArray(data.chats))
         throw new Error;
-      const { kind, version, settings, lessons, chats } = data;
+      const { kind, version, settings, chats } = data;
       preview.replaceChildren();
       preview.appendChild(makeButton(t("updates.takePrefs"), async () => {
         if (await confirmDelete(ctx, t("updates.takePrefs"), t("updates.replacePrefs"), t("updates.takePrefs")))
-          restore("settings", { kind, version, settings, lessons });
+          restore("settings", { kind, version, settings });
       }));
       if (!chats.length) {
         preview.appendChild(textNode(t("updates.noMemory"), "lmb-help"));
@@ -14620,42 +12651,6 @@ var TIMELINE_RECENT = 12;
 function codexWantsRefresh(chatId) {
   return cache.chatId === chatId;
 }
-function setCodexSubtab(key) {
-  if (key === "overview" || key === "entities" || key === "relations" || key === "timeline" || key === "threads" || key === "lore" || key === "secrets" || key === "manage") {
-    if (local.subtab !== key) {
-      local.query = "";
-      local.queryRaw = "";
-      local.recordDraft = null;
-      clearExpansions();
-    }
-    local.subtab = key;
-  }
-}
-function setCodexRelationsView(v) {
-  local.relationsView = v;
-}
-function setCodexExpandedEntity(id) {
-  local.expandedEntity = id;
-  local.entityDraft = null;
-}
-function resetCodexTabLocal() {
-  cache.chatId = null;
-  cache.files = null;
-  cache.parsed = null;
-  cache.pending = false;
-  local.subtab = "overview";
-  local.query = "";
-  local.queryRaw = "";
-  local.expandedEntity = null;
-  local.entityDraft = null;
-  local.recordDraft = null;
-  local.addFormGroup = null;
-  local.addFormName = "";
-  clearExpansions();
-  local.relationsView = "list";
-  local.showFullTimeline = false;
-  pendingCodexSaves.clear();
-}
 var lastArgs = null;
 function rerender() {
   const a = lastArgs;
@@ -14714,10 +12709,6 @@ function sendCodexWrite(file, value, state, send) {
 function renderCodexTab(host, state, ctx, send) {
   lastArgs = { host, state, ctx, send };
   host.replaceChildren();
-  if (codexLessonGated(state.lessons)) {
-    renderCodexTabLock(host, send);
-    return;
-  }
   const chatId = state.activeChatId;
   if (!chatId) {
     const empty = section(t("ui.tabs.codexTab.empty.knowledgeCodex"));
@@ -14927,7 +12918,7 @@ function renderOverview2(host, state, ctx, send, parsed) {
     bits.push(t("updates.replay"));
   if (state.codexLastRunAt)
     bits.push(t("ui.tabs.codexTab.renderOverview.updated", { codexLastRunAt: relativeTime(state.codexLastRunAt) }));
-  sec.body.appendChild(lessonMark(textNode(bits.join(" · "), "lmb-help"), "codex.status"));
+  sec.body.appendChild(textNode(bits.join(" · "), "lmb-help"));
   if (state.codexEditVersion && profile.codexEnabled) {
     const version = state.codexEditVersion;
     sec.body.appendChild(makeButton(t("updates.keep"), async () => {
@@ -14955,7 +12946,6 @@ function renderOverview2(host, state, ctx, send, parsed) {
     }
     const tiles = document.createElement("div");
     tiles.className = "lmb-tiles";
-    lessonMark(tiles, "codex.tiles");
     for (const def of CODEX_TILES) {
       tiles.appendChild(renderCodexTile(def, shownParsed, state, ctx, send, busy));
     }
@@ -14995,12 +12985,11 @@ function renderOverview2(host, state, ctx, send, parsed) {
   }
   const row = document.createElement("div");
   row.className = "lmb-actions";
-  lessonMark(row, "codex.actions");
-  row.append(lessonMark(makeButton(t("ui.tabs.codexTab.renderOverview.updateNow"), () => requestCodexUpdate(state, chatId, send), {
+  row.append(makeButton(t("ui.tabs.codexTab.renderOverview.updateNow"), () => requestCodexUpdate(state, chatId, send), {
     primary: true,
     disabled: busy || !state.settings.enabled || !profile.codexEnabled,
     title: t("ui.tabs.codexTab.renderOverview.consumeEverythingUpToTheNewestMessage")
-  }), "codex.actions.update"), busy ? makeButton(t("ui.tabs.codexTab.renderOverview.cancel"), () => send({ type: "abort_busy", chatId, kind: "codex" }), {
+  }), busy ? makeButton(t("ui.tabs.codexTab.renderOverview.cancel"), () => send({ type: "abort_busy", chatId, kind: "codex" }), {
     danger: true,
     title: t("ui.tabs.codexTab.renderOverview.abortTheCodexTaskInFlight")
   }) : makeButton(t("ui.tabs.codexTab.renderOverview.tidyUp"), () => requestCodexTidy(state, chatId, send), {
@@ -15085,7 +13074,6 @@ function renderManage(host, state, ctx, send) {
   danger.body.appendChild(textNode(t("ui.tabs.codexTab.renderManage.rebuildReReadsTheWholeChatFrom"), "lmb-help"));
   const dangerRow = document.createElement("div");
   dangerRow.className = "lmb-actions";
-  lessonMark(dangerRow, "codex.manage.startover");
   dangerRow.append(makeButton(t("ui.tabs.codexTab.renderManage.rebuildCodex"), async () => {
     const ok = await confirmDelete(ctx, t("ui.tabs.codexTab.ok.rebuildTheCodex"), t("ui.tabs.codexTab.ok.memoriaWillEraseTheCodexAnd"));
     if (ok)
@@ -15135,7 +13123,7 @@ function renderCodexTile(def, parsed, state, ctx, send, busy) {
   const tokens = state.codexFileTokens ? def.files.reduce((acc, f) => acc + (state.codexFileTokens[f] ?? 0), 0) : def.files.reduce((acc, f) => acc + Math.ceil((cache.files?.[f]?.length ?? 0) / 4), 0);
   const tile = document.createElement("div");
   tile.className = `lmb-tile lmb-codex-tile ${locked ? "locked" : `${st}${stale || needsCatchup ? " stale" : ""}`}`;
-  lessonMark(tile, `codex.tile.${def.id}`);
+  opMark(tile, `codex.tile.${def.id}`);
   tile.title = t("ui.tabs.codexTab.renderCodexTile.clickToCycle", { tileStateLabelSt: TILE_STATE_LABEL[st], choice: stale ? "yes" : "no", choice2: needsCatchup ? "yes" : "no" });
   const v = document.createElement("div");
   v.className = "lmb-tile-value";
@@ -15279,7 +13267,6 @@ function slugId(ns, name, taken) {
 }
 function renderEntities(host, parsed, state, ctx, send) {
   const sec = section(t("ui.tabs.codexTab.sec.entities"));
-  lessonMark(sec.wrap, "codex.entities");
   sec.body.appendChild(textNode(t("ui.tabs.codexTab.renderEntities.clickANameToOpenItsSheet"), "lmb-help"));
   let any = false;
   for (const g of ENTITY_GROUPS) {
@@ -15311,8 +13298,6 @@ function renderEntities(host, parsed, state, ctx, send) {
       const addChip = document.createElement("button");
       addChip.type = "button";
       addChip.className = "lmb-chip add";
-      if (g.key === "characters")
-        lessonMark(addChip, "codex.entities.add");
       addChip.textContent = t("ui.tabs.codexTab.renderEntities.value", { singular: g.singular });
       addChip.addEventListener("click", () => {
         local.addFormGroup = local.addFormGroup === g.key ? null : g.key;
@@ -15341,7 +13326,6 @@ function renderEntities(host, parsed, state, ctx, send) {
 function renderAddForm(group, ns, parsed) {
   const row = document.createElement("div");
   row.className = "lmb-add-form";
-  lessonMark(row, "codex.entities.addform");
   const input = textInput({
     value: local.addFormName,
     placeholder: t("ui.tabs.codexTab.input.name"),
@@ -15389,7 +13373,6 @@ function makeDraft(group, e) {
 function renderEntityCard(group, e, parsed, state, ctx, send) {
   const card = document.createElement("div");
   card.className = "lmb-entity-card";
-  lessonMark(card, "codex.entities.card");
   const locked = e["locked"] === true;
   const sheetState = entitySheetState(e);
   const name = document.createElement("div");
@@ -15403,9 +13386,9 @@ function renderEntityCard(group, e, parsed, state, ctx, send) {
     name.appendChild(idEl);
   }
   if (sheetState === "held")
-    name.appendChild(lessonMark(pill(t("ui.tabs.codexTab.renderEntityCard.notInjected"), "warn"), "codex.entities.statepill"));
+    name.appendChild(pill(t("ui.tabs.codexTab.renderEntityCard.notInjected"), "warn"));
   else if (locked)
-    name.appendChild(lessonMark(pill(t("ui.tabs.codexTab.renderEntityCard.locked"), "warn"), "codex.entities.statepill"));
+    name.appendChild(pill(t("ui.tabs.codexTab.renderEntityCard.locked"), "warn"));
   card.appendChild(name);
   const kv = document.createElement("div");
   kv.className = "lmb-kv";
@@ -15447,7 +13430,7 @@ function renderEntityCard(group, e, parsed, state, ctx, send) {
   actions.append(makeButton(t("ui.tabs.codexTab.renderEntityCard.editSheet"), () => {
     local.entityDraft = makeDraft(group, e);
     rerender();
-  }, { primary: true, small: true }), lessonMark(makeButton(sheetStateLabel(e), () => {
+  }, { primary: true, small: true }), makeButton(sheetStateLabel(e), () => {
     const list = (cache.parsed ?? parsed)[group];
     const next = list.map((x) => {
       if (str(x["id"]) !== id)
@@ -15468,7 +13451,7 @@ function renderEntityCard(group, e, parsed, state, ctx, send) {
   }, {
     small: true,
     title: SHEET_STATE_TITLE[sheetState]
-  }), "codex.entities.lock"), makeButton(t("ui.tabs.codexTab.renderEntityCard.delete"), async () => {
+  }), makeButton(t("ui.tabs.codexTab.renderEntityCard.delete"), async () => {
     const ok = await confirmDelete(ctx, t("ui.tabs.codexTab.ok.deleteEntity"), t("ui.tabs.codexTab.ok.memoriaWillRemoveFromTheCodexReferences", { str: str(e["name"]) }));
     if (!ok)
       return;
@@ -15481,7 +13464,6 @@ function renderEntityCard(group, e, parsed, state, ctx, send) {
 function renderEntityForm(draft, state, send) {
   const card = document.createElement("div");
   card.className = "lmb-entity-card editing";
-  lessonMark(card, "codex.entities.editor");
   const name = document.createElement("div");
   name.className = "lmb-entity-name";
   name.textContent = draft.fields["name"] || t("ui.tabs.codexTab.renderEntityForm.newEntity");
@@ -15818,7 +13800,6 @@ function relationFormEl(draft, refListId, state, send) {
     { key: "history", label: t("ui.tabs.codexTab.specs.historyOnePerLine"), widget: "lines", placeholder: t("ui.tabs.codexTab.specs.day12SheSawHimKill") }
   ];
   const form = renderRecordForm(draft.index >= 0 ? t("ui.tabs.codexTab.form.editRelation") : t("ui.tabs.codexTab.form.newRelation"), specs, draft, refListId, () => saveRelationDraft(draft, state, send));
-  lessonMark(form, "codex.rel.form");
   form.querySelector("select")?.addEventListener("change", () => rerender());
   return form;
 }
@@ -15829,28 +13810,27 @@ function renderRelations(host, parsed, state, ctx, send) {
   const relationsOn = state.activeProfile.codexRelationsTable;
   const viewRow = document.createElement("div");
   viewRow.className = "lmb-actions";
-  lessonMark(viewRow, "codex.rel.view");
   viewRow.append(makeButton(t("ui.tabs.codexTab.renderRelations.list"), () => {
     if (local.relationsView === "list")
       return;
     local.relationsView = "list";
     local.recordDraft = null;
     rerender();
-  }, { small: true }), lessonMark(makeButton(t("ui.tabs.codexTab.renderRelations.graph"), () => {
+  }, { small: true }), makeButton(t("ui.tabs.codexTab.renderRelations.graph"), () => {
     if (local.relationsView === "graph")
       return;
     local.relationsView = "graph";
     local.recordDraft = null;
     rerender();
-  }, { small: true }), "codex.rel.graphbtn"));
+  }, { small: true }));
   viewRow.children[local.relationsView === "list" ? 0 : 1].classList.add("active");
   if (relationsOn && local.relationsView === "list") {
     const spacer = document.createElement("span");
     spacer.className = "lmb-spacer";
-    viewRow.append(spacer, lessonMark(makeButton(t("ui.tabs.codexTab.renderRelations.relation"), () => {
+    viewRow.append(spacer, makeButton(t("ui.tabs.codexTab.renderRelations.relation"), () => {
       local.recordDraft = relationDraftFrom(null, -1);
       rerender();
-    }, { small: true, primary: true }), "codex.rel.add"));
+    }, { small: true, primary: true }));
   }
   sec.body.appendChild(viewRow);
   const draft = local.recordDraft;
@@ -16313,7 +14293,6 @@ function renderRelationGraph(host, parsed, nameOf) {
   }, { small: true, title: t("ui.tabs.codexTab.renderRelationGraph.zoomIn") }), makeButton(t("ui.tabs.codexTab.renderRelationGraph.fit"), fitCamera, { small: true, title: t("ui.tabs.codexTab.renderRelationGraph.frameTheWholeWeb") }));
   const wrap = document.createElement("div");
   wrap.className = "lmb-graph-wrap";
-  lessonMark(wrap, "codex.rel.graph");
   wrap.appendChild(svg);
   wrap.appendChild(tools);
   host.appendChild(wrap);
@@ -16398,7 +14377,6 @@ var EVENT_SPECS = [
 ];
 function renderTimeline(host, parsed, state, ctx, send) {
   const sec = section(t("ui.tabs.codexTab.sec.timeline"));
-  lessonMark(sec.wrap, "codex.tl");
   const nameOf = makeNameResolver(parsed);
   const refListId = ensureRefDatalist(parsed);
   const toolbar = document.createElement("div");
@@ -16565,7 +14543,6 @@ function saveThreadDraft(d, state, send) {
 }
 function renderThreads(host, parsed, state, ctx, send) {
   const sec = section(t("ui.tabs.codexTab.sec.threads"));
-  lessonMark(sec.wrap, "codex.th");
   const toolbar = document.createElement("div");
   toolbar.className = "lmb-actions";
   toolbar.append(makeButton(t("ui.tabs.codexTab.renderThreads.thread"), () => {
@@ -16792,7 +14769,6 @@ var KNOWLEDGE_SPECS = [
 function renderLore(host, parsed, state, ctx, send) {
   const draft = local.recordDraft;
   const world = section(t("ui.tabs.codexTab.world.worldRules"));
-  lessonMark(world.wrap, "codex.lore");
   const worldBar = document.createElement("div");
   worldBar.className = "lmb-actions";
   worldBar.appendChild(makeButton(t("ui.tabs.codexTab.renderLore.topic"), () => {
@@ -16864,7 +14840,6 @@ function renderSecrets(host, parsed, state, ctx, send) {
   const refListId = ensureRefDatalist(parsed);
   const draft = local.recordDraft;
   const secrets = section(t("ui.tabs.codexTab.secrets.whoKnowsWhat"));
-  lessonMark(secrets.wrap, "codex.secrets");
   const secretBar = document.createElement("div");
   secretBar.className = "lmb-actions";
   secretBar.appendChild(makeButton(t("ui.tabs.codexTab.renderSecrets.secret"), () => {
@@ -16974,11 +14949,11 @@ var CODEX_LAG_TOKENS_DEFAULT = 2000;
 var CODEX_WINDOW_TOKENS_DEFAULT = 8000;
 function renderCodexSettings(host, state, profile, patch) {
   const sec = section(t("ui.tabs.profileTab.sec.knowledgeCodex"));
-  sec.body.appendChild(lessonMark(checkbox({
+  sec.body.appendChild(checkbox({
     checked: profile.codexEnabled,
     label: t("ui.tabs.profileTab.renderCodexSettings.enableCodex"),
     onChange: (codexEnabled) => patch({ codexEnabled })
-  }), "tuning.codex.enabled"));
+  }));
   sec.body.appendChild(labelled(t("updates.roundTimeout"), numberInput({
     value: profile.codexRoundTimeoutSecs,
     min: 0,
@@ -17000,9 +14975,9 @@ function renderCodexSettings(host, state, profile, patch) {
     group.className = "lmb-collapsible-body";
     cacheLocked(group, t("ui.components.cacheLockedWindow"));
     if (kind === "window")
-      lessonMark(group, "tuning.codex.window");
+      opMark(group, "tuning.codex.window");
     else
-      lessonMark(group, "tuning.codex.lag");
+      opMark(group, "tuning.codex.lag");
     group.append(labelled(t("ui.tabs.profileTab.renderCodexSettings.unit", { kind: label }), select({
       value: unit,
       options: [{ value: "messages", label: t("ui.tabs.profileTab.renderCodexSettings.messages") }, { value: "tokens", label: t("ui.tabs.profileTab.renderCodexSettings.messageTokens") }],
@@ -17022,14 +14997,14 @@ function renderCodexSettings(host, state, profile, patch) {
       updating.body.appendChild(group);
   }
   if (profile.codexWindowUnit === "messages") {
-    updating.body.appendChild(lessonMark(labelled(t("ui.tabs.profileTab.renderCodexSettings.tokensBreakpoint"), numberInput({
+    updating.body.appendChild(labelled(t("ui.tabs.profileTab.renderCodexSettings.tokensBreakpoint"), numberInput({
       value: profile.codexTokenBreakpoint,
       min: 1000,
       max: 1e6,
       step: 5000,
       defaultValue: PROFILE_DEFAULTS.codexTokenBreakpoint,
       onBlur: (v) => patch({ codexTokenBreakpoint: v ?? PROFILE_DEFAULTS.codexTokenBreakpoint })
-    })), "tuning.codex.breakpoint"));
+    })));
     updating.body.appendChild(textNode(t("ui.tabs.profileTab.renderCodexSettings.runsWhenEitherTheWindowOrThis"), "lmb-field-hint"));
   }
   appendAutomationControls(updating.body, lag, !profile.codexManualOnly, false, (enabled) => patch({ codexManualOnly: !enabled }));
@@ -17091,24 +15066,24 @@ function renderCodexSettings(host, state, profile, patch) {
   placementHint.className = "lmb-help";
   placementHint.textContent = t("ui.tabs.profileTab.renderCodexSettings.summariesReplaceTheirSourceHistoryInPlace");
   fields.appendChild(placementHint);
-  fields.appendChild(cacheLocked(lessonMark(checkbox({
+  fields.appendChild(cacheLocked(checkbox({
     checked: profile.codexRelationsTable,
     label: t("ui.tabs.profileTab.renderCodexSettings.relationsTable"),
     hint: t("ui.tabs.profileTab.renderCodexSettings.tracksConnectionsBetweenEntitiesAsOneShared"),
     onChange: (v) => patch({ codexRelationsTable: v })
-  }), "tuning.codex.relations")));
-  fields.appendChild(lessonMark(checkbox({
+  })));
+  fields.appendChild(checkbox({
     checked: profile.codexThorough,
     label: t("ui.tabs.profileTab.renderCodexSettings.thoroughMode"),
     hint: t("ui.tabs.profileTab.renderCodexSettings.spendsOneExtraVerificationRoundPerUpdate"),
     onChange: (v) => patch({ codexThorough: v })
-  }), "tuning.codex.thorough"));
-  fields.appendChild(cacheLocked(lessonMark(checkbox({
+  }));
+  fields.appendChild(cacheLocked(checkbox({
     checked: profile.codexExtraContext,
     label: t("ui.tabs.profileTab.renderCodexSettings.extraContextMode"),
     hint: t("ui.tabs.profileTab.renderCodexSettings.summarizesChaptersEarlyAtTheCodexLag"),
     onChange: (v) => patch({ codexExtraContext: v })
-  }), "tuning.codex.extra")));
+  })));
   const soFarFields = document.createElement("div");
   soFarFields.className = profile.codexExtraContext ? "" : "lmb-greyed";
   soFarFields.appendChild(labelled(t("ui.tabs.profileTab.renderCodexSettings.chaptersProvided"), numberInput({
@@ -17154,17 +15129,17 @@ function renderCodexConnection(host, state, profile, patch) {
       label: t("ui.tabs.profileTab.connOpts.value", { name: c.name, provider: c.provider, choice: c.model ? "yes" : "no", model: c.model ? c.model : "", choice2: c.isDefault ? "yes" : "no" })
     }))
   ];
-  sec.body.appendChild(lessonMark(select({
+  sec.body.appendChild(select({
     value: profile.codexConnectionId ?? "",
     options: connOpts,
     onChange: (v) => patch({ codexConnectionId: v || null })
-  }), "tuning.codex.connection"));
-  sec.body.appendChild(lessonMark(checkbox({
+  }));
+  sec.body.appendChild(checkbox({
     checked: profile.codexUseTools,
     label: t("ui.tabs.profileTab.renderCodexConnection.useToolCalls"),
     hint: t("ui.tabs.profileTab.renderCodexConnection.offByDefaultTheAgentWritesOne"),
     onChange: (v) => patch({ codexUseTools: v })
-  }), "tuning.codex.usetools"));
+  }));
   sec.body.appendChild(labelled(t("ui.tabs.profileTab.renderCodexConnection.updateDelivery"), select({
     value: profile.codexWriteMode,
     options: [
@@ -17220,7 +15195,6 @@ function renderProfilePicker(host, state, ctx, send) {
   const sec = section(t("ui.tabs.profileTab.sec.profile"));
   const row = document.createElement("div");
   row.className = "lmb-field-row lmb-profile-picker-row";
-  lessonMark(row, "tuning.profile.select");
   const grow = document.createElement("div");
   grow.className = "lmb-grow";
   grow.appendChild(select({
@@ -17288,21 +15262,19 @@ function summaryTierSection(title, tier) {
 function renderSummarySettings(host, profile, patch) {
   const sec = section(t("ui.tabs.profileTab.sec.summarySettings"));
   sec.body.appendChild(textNode(t("ui.tabs.profileTab.renderSummarySettings.windowLagAndCompressionSettingsForEach"), "lmb-help"));
-  sec.body.appendChild(cacheLocked(lessonMark(checkbox({
+  sec.body.appendChild(cacheLocked(checkbox({
     checked: profile.autoCreate,
     label: t("ui.tabs.profileTab.renderSummarySettings.runAutomation"),
     onChange: (autoCreate) => patch({ autoCreate })
-  }), "tuning.auto")));
+  })));
   for (const tier of [1, 2, ...HIGHER_TIERS]) {
     const name = TIER_NAMES[tier - 1];
     const card = summaryTierSection(tier === 1 ? t("ui.tabs.profileTab.card.chapterFiling") : t("ui.tabs.profileTab.card.binding", { name }), tier);
     const lag = document.createElement("div");
     lag.className = "lmb-collapsible-body";
     if (tier === 1) {
-      lessonMark(card.wrap, "tuning.chapter");
       const window2 = document.createElement("div");
       window2.className = "lmb-collapsible-body";
-      lessonMark(window2, "tuning.window");
       window2.append(labelled(t("ui.tabs.profileTab.renderSummarySettings.windowUnit"), select({
         value: profile.windowUnit,
         options: [{ value: "messages", label: t("ui.tabs.profileTab.renderSummarySettings.messages") }, { value: "tokens", label: t("ui.tabs.profileTab.renderSummarySettings.messageTokens") }],
@@ -17320,16 +15292,15 @@ function renderSummarySettings(host, profile, patch) {
         value: profile.lagUnit,
         options: [{ value: "messages", label: t("ui.tabs.profileTab.renderSummarySettings.messages") }, { value: "tokens", label: t("ui.tabs.profileTab.renderSummarySettings.messageTokens") }],
         onChange: (v) => patch({ lagUnit: v === "tokens" ? "tokens" : "messages" })
-      })), lessonMark(labelled(t("ui.tabs.profileTab.renderSummarySettings.lag"), numberInput({
+      })), labelled(t("ui.tabs.profileTab.renderSummarySettings.lag"), numberInput({
         value: profile.lagValue,
         min: 0,
         max: profile.lagUnit === "tokens" ? 1e6 : 1e5,
         step: profile.lagUnit === "tokens" ? 50 : 1,
         defaultValue: PROFILE_DEFAULTS.lagValue,
         onBlur: (v) => patch({ lagValue: v ?? PROFILE_DEFAULTS.lagValue })
-      })), "tuning.lag"));
+      })));
     } else if (tier === 2) {
-      lessonMark(card.wrap, "tuning.arc");
       card.body.append(labelled(t("ui.tabs.profileTab.renderSummarySettings.windowUnit"), select({
         value: profile.arcTrigger,
         options: [{ value: "chapters", label: t("ui.tabs.profileTab.renderSummarySettings.chapterEntries") }, { value: "tokens", label: t("ui.tabs.profileTab.renderSummarySettings.summaryTokens") }, { value: "manual", label: t("ui.tabs.profileTab.renderSummarySettings.manualOnly") }],
@@ -17446,7 +15417,6 @@ function appendCompressionTarget(host, profile, tier, patch) {
 }
 function renderConnection(host, state, profile, patch) {
   const sec = section(t("ui.tabs.profileTab.sec.summaryConnection"));
-  lessonMark(sec.wrap, "tuning.model.connection");
   const opts = [
     { value: "", label: state.connections.length ? t("ui.tabs.profileTab.opts.defaultConnection") : t("ui.tabs.profileTab.opts.noConnectionsAvailable") },
     ...state.connections.map((c) => ({
@@ -17540,9 +15510,6 @@ function renderSamplers(host, state, profile, send) {
   host.appendChild(sec.wrap);
 }
 var samplerView = "main";
-function setSamplerView(v) {
-  samplerView = v;
-}
 function renderSamplersSwitch(host, state, profile, send) {
   const patch = (p) => send({ type: "save_profile", profile: { id: profile.id, ...p }, chatId: state.activeChatId });
   const wrap = document.createElement("div");
@@ -17571,7 +15538,6 @@ function renderSamplersSwitch(host, state, profile, send) {
     const btn = document.createElement("button");
     btn.type = "button";
     btn.textContent = o.label;
-    lessonMark(btn, `tuning.samplers.${o.key}`);
     btn.addEventListener("click", () => {
       if (samplerView === o.key)
         return;
@@ -17656,7 +15622,6 @@ function renderCodexSamplers(host, state, profile, send) {
 }
 function renderContext(host, profile, patch) {
   const sec = section(t("ui.tabs.profileTab.sec.context"));
-  lessonMark(sec.wrap, "tuning.ctx");
   const f = field(t("ui.tabs.profileTab.f.chapterContext"));
   f.body.appendChild(numberInput({
     value: profile.previousMemoriesCount,
@@ -17707,12 +15672,12 @@ function renderBehavior(host, profile, patch) {
     hint: t("ui.tabs.profileTab.renderBehavior.greysOutCoveredMessagesInTheChat"),
     onChange: (v) => patch({ hideCoveredMessages: v })
   }));
-  sec.body.appendChild(cacheLocked(lessonMark(checkbox({
+  sec.body.appendChild(cacheLocked(checkbox({
     checked: profile.showMemoryPreviews,
     label: t("ui.tabs.profileTab.renderBehavior.previewBeforeSaving"),
     hint: t("ui.tabs.profileTab.renderBehavior.memoriaStagesNewChaptersAndArcsIn"),
     onChange: (v) => patch({ showMemoryPreviews: v })
-  }), "tuning.behavior.preview")));
+  })));
   host.appendChild(sec.wrap);
 }
 
@@ -17761,20 +15726,20 @@ function resolvePresetText(profile, customs, pools, category) {
 
 // src/prompts/fill.ts
 function fillPrompt(template, vars) {
-  return template.replace(/\{\{(\w+)\}\}/g, (m, k) => (k in vars) ? String(vars[k]) : m);
+  return template.replace(/\{\{(\w+)\}\}/g, (m, k) => k in vars ? String(vars[k]) : m);
 }
 
 // src/prompts/books/blank-template.txt
-var blank_template_default = `Summarize the following {{NOUN}} into a JSON memory.
-
-Return ONLY valid JSON in this exact shape:
-{
-  "title": "Short title",
-  "content": "Memoria's compressed text. Aim for ~{{target_tokens}} tokens.",
-  "keywords": ["keyword1", "keyword2"],
-  "short_comment": "{{memoria_short_comment_rules}}"
-}
-
+var blank_template_default = `Summarize the following {{NOUN}} into a JSON memory.\r
+\r
+Return ONLY valid JSON in this exact shape:\r
+{\r
+  "title": "Short title",\r
+  "content": "Memoria's compressed text. Aim for ~{{target_tokens}} tokens.",\r
+  "keywords": ["keyword1", "keyword2"],\r
+  "short_comment": "{{memoria_short_comment_rules}}"\r
+}\r
+\r
 No commentary outside the JSON.`;
 
 // src/prompts/memoria/persona.txt
@@ -17796,11 +15761,6 @@ var local2 = {
   codexExpanded: new Set,
   codexHowTo: new Set
 };
-function setPromptsCategory(cat) {
-  local2.category = cat === "codex" ? "codex" : "summaries";
-  if (cat !== "codex")
-    local2.summary = cat;
-}
 function renderPromptsPane(host, state, ctx, send) {
   const profile = state.activeProfile;
   const setKey = (category, key) => {
@@ -18058,7 +16018,6 @@ function buildOverrideBlock(opts) {
 function renderCategory(host, state, ctx, send, category, selectedKey, setKey) {
   const isCodex = category === "codex";
   const sec = section(category === "chapter" ? t("ui.tabs.promptsTab.sec.chapterPrompt") : category === "arc" ? t("ui.tabs.promptsTab.sec.arcPrompt") : category === "volume" ? t("ui.tabs.promptsTab.sec.volumePrompt") : isCodex ? t("ui.tabs.promptsTab.sec.codexDirectives") : t("ui.tabs.promptsTab.sec.summaryPrompt", { name: TIER_NAMES[TIER_KINDS.indexOf(category)] }));
-  lessonMark(sec.wrap, isCodex ? "tuning.prompts.codex" : "tuning.prompts");
   if (isCodex) {
     const help = document.createElement("div");
     help.className = "lmb-help";
@@ -18308,20 +16267,6 @@ var SUBTABS3 = [
   { key: "prompts", label: t("ui.tabs.tuningTab.subtabs.prompts") }
 ];
 var local3 = { subtab: "profile", settingsView: "books" };
-function setTuningSubtab(key) {
-  const mapped = key === "model" ? "profile" : key === "codex" ? "settings" : key;
-  if (mapped === "profile" || mapped === "settings" || mapped === "prompts")
-    local3.subtab = mapped;
-  if (key === "codex")
-    local3.settingsView = "codex";
-}
-function setSettingsView(v) {
-  local3.settingsView = v;
-}
-function resetTuningTabLocal() {
-  local3.subtab = "profile";
-  local3.settingsView = "books";
-}
 function renderTuningTab(host, state, ctx, send) {
   host.replaceChildren();
   renderProfilePicker(host, state, ctx, send);
@@ -18371,8 +16316,6 @@ function renderTuningTab(host, state, ctx, send) {
           renderRegex(body, profile, patch, send);
           renderGlobalSettings(body, state, send);
           renderResetSettings(body, state, send);
-        } else if (codexLessonGated(state.lessons)) {
-          renderCodexPaneLock(body, send);
         } else {
           renderCodexSettings(body, state, profile, patch);
         }
@@ -18382,7 +16325,7 @@ function renderTuningTab(host, state, ctx, send) {
         const btn = document.createElement("button");
         btn.type = "button";
         btn.textContent = o.label;
-        lessonMark(btn, `tuning.settings.${o.key}`);
+        opMark(btn, `tuning.settings.${o.key}`);
         btn.addEventListener("click", () => {
           if (local3.settingsView === o.key)
             return;
@@ -18419,7 +16362,7 @@ function renderGlobalSettings(host, state, send) {
     hint: t("ui.tabs.tuningTab.renderGlobalSettings.contextReliefHint"),
     onChange: (v) => send({ type: "save_settings", patch: { contextRelief: v }, chatId: state.activeChatId })
   }));
-  sec.body.appendChild(cacheLocked(lessonMark(activationControl(t("ui.tabs.tuningTab.renderGlobalSettings.summaryRecall"), state.settings.summaryActivationMode, (mode) => send({ type: "set_summary_activation", mode, chatId: state.activeChatId }), t("ui.activationControl.activationControl.constant")), "tuning.every.constant")));
+  sec.body.appendChild(cacheLocked(activationControl(t("ui.tabs.tuningTab.renderGlobalSettings.summaryRecall"), state.settings.summaryActivationMode, (mode) => send({ type: "set_summary_activation", mode, chatId: state.activeChatId }), t("ui.activationControl.activationControl.constant"))));
   const hint = document.createElement("div");
   hint.className = "lmb-field-hint";
   hint.textContent = t("ui.tabs.tuningTab.renderGlobalSettings.appliesToExistingAndFutureChapterAnd");
@@ -18433,1188 +16376,6 @@ function renderGlobalSettings(host, state, send) {
     onChange: (followChatNames) => send({ type: "save_settings", patch: { followChatNames }, chatId: state.activeChatId })
   }));
   host.appendChild(sec.wrap);
-}
-
-// src/ui/lessons/content-books.ts
-var COURSE_BOOKS = {
-  key: "books",
-  title: t("ui.lessons.contentBooks.courseBooks.theLibrarianSPrimer"),
-  sections: [
-    {
-      id: "s1",
-      title: t("ui.lessons.contentBooks.courseBooks.whyMemoriaExists"),
-      steps: [
-        {
-          kind: "say",
-          diagram: "rot",
-          text: t("ui.lessons.contentBooks.courseBooks.goodMorningWhyDoIExistAs")
-        },
-        {
-          kind: "say",
-          diagram: "fold",
-          text: t("ui.lessons.contentBooks.courseBooks.beholdMeITakeYourOlderMessages")
-        },
-        {
-          kind: "say",
-          diagram: "unfold",
-          text: t("ui.lessons.contentBooks.courseBooks.compactedMessagesAreHiddenSoYourLlm")
-        },
-        {
-          kind: "quiz",
-          id: "b1",
-          scored: true,
-          diagram: "fold",
-          text: t("ui.lessons.contentBooks.courseBooks.afterICompactMessagesOfRange1"),
-          options: [
-            { text: t("ui.lessons.contentBooks.courseBooks.bothTheSummaryAndTheOriginalMessages") },
-            { text: t("ui.lessons.contentBooks.courseBooks.nothingItSForgotten") },
-            { text: t("ui.lessons.contentBooks.courseBooks.theChapterSummariesThereInstead"), correct: true },
-            { text: t("ui.lessons.contentBooks.courseBooks.aLorebookEntryInTheWorldInfo") }
-          ],
-          why: t("ui.lessons.contentBooks.courseBooks.theSummariesReplaceTheMessagesInPlace")
-        }
-      ]
-    },
-    {
-      id: "s2",
-      title: t("ui.lessons.contentBooks.courseBooks.theFirstFiling"),
-      steps: [
-        {
-          kind: "say",
-          tab: "home",
-          fixture: { variant: "filing" },
-          anchor: "home.actions",
-          text: t("ui.lessons.contentBooks.courseBooks.thisIsAPracticeChatIMade")
-        },
-        {
-          kind: "do",
-          tab: "home",
-          fixture: { variant: "filing" },
-          anchor: "home.actions.file",
-          expect: "create_chapter",
-          text: t("ui.lessons.contentBooks.courseBooks.thisPracticeStoryHasPlentyOfOld"),
-          done: t("ui.lessons.contentBooks.courseBooks.boomTheStoryIsNowMoreCompact"),
-          doneAnchor: "home.spine"
-        },
-        {
-          kind: "say",
-          tab: "home",
-          fixture: { variant: "filing-after" },
-          anchor: "home.pills",
-          text: t("ui.lessons.contentBooks.courseBooks.importantThereSAutomationTooNowYou")
-        },
-        {
-          kind: "say",
-          tab: "home",
-          fixture: { variant: "filing-after" },
-          anchor: "home.pills",
-          text: t("ui.lessons.contentBooks.courseBooks.theSecondSettingIsTheWindowWe")
-        },
-        {
-          kind: "say",
-          tab: "home",
-          fixture: { variant: "filing-after" },
-          anchor: "home.pills",
-          text: t("ui.lessons.contentBooks.courseBooks.theDefaultValuesAreMadeFor200k")
-        },
-        {
-          kind: "say",
-          tab: "home",
-          fixture: { variant: "filing-after" },
-          anchor: "home.actions",
-          text: t("ui.lessons.contentBooks.courseBooks.fileAllFilesChaptersUntilTheLag")
-        },
-        {
-          kind: "say",
-          tab: "home",
-          fixture: { variant: "filing-after" },
-          anchor: "home.bookpill",
-          text: t("ui.lessons.contentBooks.courseBooks.everythingIFileIsStoredInA")
-        },
-        {
-          kind: "say",
-          tab: "home",
-          fixture: { variant: "filing-after" },
-          anchor: "home.actions",
-          text: t("ui.lessons.contentBooks.courseBooks.normallyYouNeverNeedTheseButtonsWith")
-        },
-        {
-          kind: "quiz",
-          id: "b3",
-          scored: true,
-          tab: "home",
-          fixture: { variant: "pills" },
-          anchor: "home.pills",
-          chip: t("ui.lessons.contentBooks.courseBooks.70OldMessagesLag65Window18"),
-          text: t("ui.lessons.contentBooks.courseBooks.thesePillsSayLagReadyButWindow"),
-          options: [
-            { text: t("ui.lessons.contentBooks.courseBooks.theLagHasNotFilledUpYet") },
-            { text: t("ui.lessons.contentBooks.courseBooks.theChatHasNoLorebookYet") },
-            { text: t("ui.lessons.contentBooks.courseBooks.70MessagesMinusThe65ProtectedBy"), correct: true },
-            { text: t("ui.lessons.contentBooks.courseBooks.aChapterCanOnlyBeFiledAfter") }
-          ],
-          why: t("ui.lessons.contentBooks.courseBooks.theWindowOnlyCountsMessagesOlderThan")
-        }
-      ]
-    },
-    {
-      id: "s3",
-      title: t("ui.lessons.contentBooks.courseBooks.theDesk"),
-      steps: [
-        {
-          kind: "say",
-          tab: "home",
-          fixture: { variant: "desk" },
-          anchor: "home.spine",
-          text: t("ui.lessons.contentBooks.courseBooks.thisColoredBarIsTheSpineA")
-        },
-        {
-          kind: "say",
-          tab: "home",
-          fixture: { variant: "desk" },
-          anchor: "home.spine",
-          text: t("ui.lessons.contentBooks.courseBooks.clickAnyColoredBlockAndILl")
-        },
-        {
-          kind: "say",
-          tab: "home",
-          fixture: { variant: "desk" },
-          anchor: "home.breakdown",
-          text: t("ui.lessons.contentBooks.courseBooks.theListUnderItShowsTheSame")
-        },
-        {
-          kind: "say",
-          tab: "home",
-          fixture: { variant: "desk" },
-          anchor: "home.tiles",
-          text: t("ui.lessons.contentBooks.courseBooks.theseTilesAreTheQuickSummaryFiled")
-        },
-        {
-          kind: "say",
-          tab: "home",
-          fixture: { variant: "desk" },
-          anchor: "home.prompt",
-          text: t("ui.lessons.contentBooks.courseBooks.thePromptPanelShowsThePromptBreakdown")
-        },
-        {
-          kind: "say",
-          tab: "home",
-          fixture: { variant: "desk" },
-          anchor: "home.busy",
-          text: t("ui.lessons.contentBooks.courseBooks.iWroteTooMuchThePreviousStep")
-        },
-        {
-          kind: "say",
-          tab: "home",
-          fixture: { variant: "desk" },
-          anchor: "home.failure",
-          text: t("ui.lessons.contentBooks.courseBooks.ifIFailEvenAfterRetryingThis")
-        },
-        {
-          kind: "quiz",
-          id: "b6",
-          scored: true,
-          tab: "home",
-          fixture: { variant: "desk" },
-          anchor: "home.spine",
-          chip: t("ui.lessons.contentBooks.courseBooks.arc154Msgs08kTokens"),
-          text: t("ui.lessons.contentBooks.courseBooks.lookAtTheSpineTheArcBlock"),
-          options: [
-            { text: t("ui.lessons.contentBooks.courseBooks.witnessThePowerOfLumibooks"), correct: true },
-            { text: t("ui.lessons.contentBooks.courseBooks.newerStoryIsAlwaysDrawnBigger") },
-            { text: t("ui.lessons.contentBooks.courseBooks.theArcLostMostOfItsMessages") },
-            { text: t("ui.lessons.contentBooks.courseBooks.theBarShowsTimePassingNotSize") }
-          ],
-          why: t("ui.lessons.contentBooks.courseBooks.theSpineIsACostMapThin")
-        },
-        {
-          kind: "quiz",
-          id: "r1",
-          scored: true,
-          tab: "home",
-          fixture: { variant: "desk" },
-          anchor: "home.tiles",
-          text: t("ui.lessons.contentBooks.courseBooks.compressionIsRunningYetYourPromptIs"),
-          options: [
-            { text: t("ui.lessons.contentBooks.courseBooks.theTailRecentMessagesAreUncompressedUntil"), correct: true },
-            { text: t("ui.lessons.contentBooks.courseBooks.theFiledTileFilingGrowsThePrompt") },
-            { text: t("ui.lessons.contentBooks.courseBooks.theShelfTileTooManyChapters") },
-            { text: t("ui.lessons.contentBooks.courseBooks.theCodexTileEvenThoughYouDon") }
-          ],
-          why: t("ui.lessons.contentBooks.courseBooks.theUncompressedTailIsUsuallyTheFat")
-        }
-      ]
-    },
-    {
-      id: "s4",
-      title: t("ui.lessons.contentBooks.courseBooks.theShelf"),
-      steps: [
-        {
-          kind: "nav",
-          fixture: { variant: "shelf" },
-          prep: () => setBooksSubtab("shelf"),
-          path: ["tab.books"],
-          arrive: "books.shelf.list",
-          text: t("ui.lessons.contentBooks.courseBooks.everythingIFileEndsUpOnMy"),
-          done: t("ui.lessons.contentBooks.courseBooks.myShelf")
-        },
-        {
-          kind: "say",
-          tab: "books",
-          subtab: "shelf",
-          fixture: { variant: "shelf" },
-          prep: () => setBooksSubtab("shelf"),
-          anchor: "books.shelf.list",
-          text: t("ui.lessons.contentBooks.courseBooks.witnessMyShelfEverythingIVeFiled")
-        },
-        {
-          kind: "nav",
-          fixture: { variant: "shelf" },
-          prep: () => setBooksSubtab("shelf"),
-          path: ["books.entry.c4"],
-          arrive: "books.entry.actions",
-          text: t("ui.lessons.contentBooks.courseBooks.entriesOpenWithAClickTapThe"),
-          done: t("ui.lessons.contentBooks.courseBooks.thereSTheWholeRecord")
-        },
-        {
-          kind: "say",
-          tab: "books",
-          subtab: "shelf",
-          fixture: { variant: "shelf" },
-          prep: () => focusShelfEntry("c4"),
-          anchor: "books.entry.actions",
-          text: t("ui.lessons.contentBooks.courseBooks.youLlSeeItsSizeBeforeAnd")
-        },
-        {
-          kind: "say",
-          tab: "books",
-          subtab: "shelf",
-          fixture: { variant: "shelf" },
-          prep: () => setBooksSubtab("shelf"),
-          anchor: "books.shelf.list",
-          text: t("ui.lessons.contentBooks.courseBooks.fadedEntriesMeansAnArcOrVolume")
-        },
-        {
-          kind: "say",
-          tab: "books",
-          subtab: "shelf",
-          fixture: { variant: "shelf" },
-          prep: () => setBooksSubtab("shelf"),
-          anchor: "books.shelf.list",
-          text: t("ui.lessons.contentBooks.courseBooks.importantTheGhostTagMarksAChapter")
-        },
-        {
-          kind: "quiz",
-          id: "b8",
-          scored: true,
-          tab: "books",
-          subtab: "shelf",
-          fixture: { variant: "shelf" },
-          prep: () => setBooksSubtab("shelf"),
-          anchor: "books.shelf.list",
-          text: t("ui.lessons.contentBooks.courseBooks.youDeleteAnArcThatWasMade"),
-          options: [
-            { text: t("ui.lessons.contentBooks.courseBooks.the3ChaptersUnhideAndInjectAgain"), correct: true },
-            { text: t("ui.lessons.contentBooks.courseBooks.theChaptersAndAllTheirMessagesReturn") },
-            { text: t("ui.lessons.contentBooks.courseBooks.the3ChaptersAreDeletedAlongWith") },
-            { text: t("ui.lessons.contentBooks.courseBooks.prolixTakesAShit") }
-          ],
-          why: t("ui.lessons.contentBooks.courseBooks.deletingATierHandsTheJobBack")
-        },
-        {
-          kind: "quiz",
-          id: "r2",
-          scored: true,
-          tab: "books",
-          subtab: "shelf",
-          fixture: { variant: "shelf" },
-          prep: () => setBooksSubtab("shelf"),
-          anchor: "books.shelf.list",
-          text: t("ui.lessons.contentBooks.courseBooks.halfTheChaptersHereAreFadedAnd"),
-          options: [
-            { text: t("ui.lessons.contentBooks.courseBooks.noAnArcReplacedThemTheyStay"), correct: true },
-            { text: t("ui.lessons.contentBooks.courseBooks.yesTheyFailedToSave") },
-            { text: t("ui.lessons.contentBooks.courseBooks.yesTheirMessagesWereDeleted") },
-            { text: t("ui.lessons.contentBooks.courseBooks.theyWereAccidentallyExcluded") }
-          ],
-          why: t("ui.lessons.contentBooks.courseBooks.supersededIsNormalHousekeepingAfterAnArc")
-        },
-        {
-          kind: "quiz",
-          id: "b10",
-          scored: true,
-          tab: "books",
-          subtab: "shelf",
-          fixture: { variant: "shelf" },
-          prep: () => focusShelfEntry("c4"),
-          anchor: "books.entry.actions",
-          text: t("ui.lessons.contentBooks.courseBooks.whichOfTheseButtonsActuallyCallsThe"),
-          options: [
-            { text: t("ui.lessons.contentBooks.courseBooks.regenerate"), correct: true },
-            { text: t("ui.lessons.contentBooks.courseBooks.delete") },
-            { text: t("ui.lessons.contentBooks.courseBooks.release") },
-            { text: t("ui.lessons.contentBooks.courseBooks.exclude") }
-          ],
-          why: t("ui.lessons.contentBooks.courseBooks.value")
-        }
-      ]
-    },
-    {
-      id: "s5",
-      title: t("ui.lessons.contentBooks.courseBooks.composeManualControl"),
-      steps: [
-        {
-          kind: "nav",
-          fixture: { variant: "compose" },
-          path: ["subtab.compose"],
-          arrive: "books.compose.list",
-          text: t("ui.lessons.contentBooks.courseBooks.anywayManualControlsNext"),
-          done: t("ui.lessons.contentBooks.courseBooks.ready")
-        },
-        {
-          kind: "say",
-          tab: "books",
-          subtab: "compose",
-          fixture: { variant: "compose" },
-          prep: () => setBooksSubtab("compose"),
-          anchor: "books.compose.list",
-          text: t("ui.lessons.contentBooks.courseBooks.theComposeTabIsManualModeFilter")
-        },
-        {
-          kind: "say",
-          tab: "books",
-          subtab: "compose",
-          fixture: { variant: "compose" },
-          prep: () => setBooksSubtab("compose"),
-          anchor: "books.compose.compress",
-          text: t("ui.lessons.contentBooks.courseBooks.compressFilesWhatYouSelectedIntoA")
-        },
-        {
-          kind: "say",
-          tab: "books",
-          subtab: "compose",
-          fixture: { variant: "compose" },
-          prep: () => setBooksSubtab("compose"),
-          anchor: "books.compose.exclude",
-          text: t("ui.lessons.contentBooks.courseBooks.excludeProtectsMessagesFromMeCompletelyPerfect")
-        },
-        {
-          kind: "say",
-          tab: "books",
-          subtab: "compose",
-          fixture: { variant: "compose" },
-          prep: () => setBooksSubtab("compose"),
-          anchor: "books.compose.arcs",
-          text: t("ui.lessons.contentBooks.courseBooks.furtherDownYouCanPickChaptersTo")
-        },
-        {
-          kind: "quiz",
-          id: "b13",
-          scored: true,
-          tab: "books",
-          subtab: "compose",
-          fixture: { variant: "compose" },
-          prep: () => setBooksSubtab("compose"),
-          anchor: "books.compose.exclude",
-          text: t("ui.lessons.contentBooks.courseBooks.whenIsExcludeTheRightToolInstead"),
-          options: [
-            { text: t("ui.lessons.contentBooks.courseBooks.whenAMessageMustStayInThe"), correct: true },
-            { text: t("ui.lessons.contentBooks.courseBooks.whenYouWantAMessageGoneFrom") },
-            { text: t("ui.lessons.contentBooks.courseBooks.whenAChapterCameOutBadly") },
-            { text: t("ui.lessons.contentBooks.courseBooks.whenYouWishToDeceiveYourEnemy") }
-          ],
-          why: t("ui.lessons.contentBooks.courseBooks.excludeKeepsTheMessageFromCompressionDelete")
-        }
-      ]
-    },
-    {
-      id: "s6",
-      title: t("ui.lessons.contentBooks.courseBooks.continuityAndRepair"),
-      steps: [
-        {
-          kind: "nav",
-          fixture: { variant: "continuity" },
-          path: ["subtab.continuity"],
-          arrive: "books.cont.root",
-          text: t("ui.lessons.contentBooks.courseBooks.oneMoreIPromiseTapAdvanced"),
-          done: t("ui.lessons.contentBooks.courseBooks.theContinuityDesk")
-        },
-        {
-          kind: "say",
-          tab: "books",
-          subtab: "continuity",
-          fixture: { variant: "continuity" },
-          prep: () => setBooksSubtab("continuity"),
-          anchor: "books.cont.root",
-          text: t("ui.lessons.contentBooks.courseBooks.continuityLetsANewChatInheritAn")
-        },
-        {
-          kind: "say",
-          tab: "books",
-          subtab: "continuity",
-          fixture: { variant: "continuity" },
-          prep: () => setBooksSubtab("continuity"),
-          anchor: "books.cont.root",
-          text: t("ui.lessons.contentBooks.courseBooks.rebuildFromDeletesThisChatSOwn")
-        },
-        {
-          kind: "say",
-          tab: "books",
-          subtab: "continuity",
-          fixture: { variant: "continuity" },
-          prep: () => setBooksSubtab("continuity"),
-          anchor: "books.maint",
-          text: t("ui.lessons.contentBooks.courseBooks.maintenanceFixesThingsWhenTheShelfAnd")
-        },
-        {
-          kind: "say",
-          tab: "books",
-          subtab: "continuity",
-          fixture: { variant: "continuity" },
-          prep: () => setBooksSubtab("continuity"),
-          anchor: "books.maint",
-          text: t("ui.lessons.contentBooks.courseBooks.someRepairsIHandleMyselfDeleteOne")
-        },
-        {
-          kind: "quiz",
-          id: "b14",
-          scored: true,
-          tab: "books",
-          subtab: "continuity",
-          fixture: { variant: "continuity" },
-          prep: () => setBooksSubtab("continuity"),
-          anchor: "books.cont.root",
-          text: t("ui.lessons.contentBooks.courseBooks.youStartASequelChatItsShelf"),
-          options: [
-            { text: t("ui.lessons.contentBooks.courseBooks.rebaseDuh"), correct: true },
-            { text: t("ui.lessons.contentBooks.courseBooks.rebuildItIsAlwaysTheSaferOption") },
-            { text: t("ui.lessons.contentBooks.courseBooks.neitherCopyTheEntriesOverByHand") },
-            { text: t("ui.lessons.contentBooks.courseBooks.detachFirstThenRebuild") }
-          ],
-          why: t("ui.lessons.contentBooks.courseBooks.rebaseIsForFreshChatsRebuildIs")
-        }
-      ]
-    },
-    {
-      id: "s7",
-      title: t("ui.lessons.contentBooks.courseBooks.tuningThePress"),
-      steps: [
-        {
-          kind: "nav",
-          fixture: { variant: "tuning" },
-          prep: () => setTuningSubtab("profile"),
-          path: ["tab.tuning"],
-          arrive: "tuning.profile.select",
-          text: t("ui.lessons.contentBooks.courseBooks.okThisIsActuallyTheLastPart"),
-          done: t("ui.lessons.contentBooks.courseBooks.myDials")
-        },
-        {
-          kind: "say",
-          tab: "tuning",
-          subtab: "profile",
-          fixture: { variant: "tuning" },
-          prep: () => setTuningSubtab("profile"),
-          anchor: "tuning.profile.select",
-          text: t("ui.lessons.contentBooks.courseBooks.everythingIDoIsControlledByA")
-        },
-        {
-          kind: "say",
-          tab: "tuning",
-          subtab: "profile",
-          fixture: { variant: "tuning" },
-          prep: () => {
-            setTuningSubtab("profile");
-            setSamplerView("main");
-          },
-          anchor: "tuning.model.connection",
-          text: t("ui.lessons.contentBooks.courseBooks.rightBelowSitsMyWritingDeskWhich")
-        },
-        {
-          kind: "nav",
-          fixture: { variant: "tuning" },
-          prep: () => setSettingsView("books"),
-          path: ["subtab.settings"],
-          arrive: "tuning.window",
-          text: t("ui.lessons.contentBooks.courseBooks.nextRoomTapSettings"),
-          done: t("ui.lessons.contentBooks.courseBooks.thePressRoom")
-        },
-        {
-          kind: "say",
-          tab: "tuning",
-          subtab: "settings",
-          fixture: { variant: "tuning" },
-          prep: () => {
-            setTuningSubtab("settings");
-            setSettingsView("books");
-          },
-          anchor: "tuning.window",
-          text: t("ui.lessons.contentBooks.courseBooks.thisIsThatWindowThingITold")
-        },
-        {
-          kind: "say",
-          tab: "tuning",
-          subtab: "settings",
-          fixture: { variant: "tuning" },
-          prep: () => {
-            setTuningSubtab("settings");
-            setSettingsView("books");
-          },
-          anchor: "tuning.arc",
-          text: t("ui.lessons.contentBooks.courseBooks.arcsCanBuildAutomaticallyAfterEnoughChapters")
-        },
-        {
-          kind: "say",
-          tab: "tuning",
-          subtab: "settings",
-          fixture: { variant: "tuning" },
-          prep: () => {
-            setTuningSubtab("settings");
-            setSettingsView("books");
-          },
-          anchor: "tuning.auto",
-          text: t("ui.lessons.contentBooks.courseBooks.andThisIsTheAutomationSettingI")
-        },
-        {
-          kind: "say",
-          tab: "tuning",
-          subtab: "settings",
-          fixture: { variant: "tuning" },
-          prep: () => {
-            setTuningSubtab("settings");
-            setSettingsView("books");
-          },
-          anchor: "tuning.ctx",
-          text: t("ui.lessons.contentBooks.courseBooks.contextIsJustHowManyPreviousChapters")
-        },
-        {
-          kind: "quiz",
-          id: "b4",
-          scored: true,
-          tab: "tuning",
-          subtab: "settings",
-          fixture: {
-            variant: "tuning",
-            patch: (s) => {
-              s.activeProfile.windowUnit = "tokens";
-              s.activeProfile.windowValue = 20;
-            }
-          },
-          prep: () => {
-            setTuningSubtab("settings");
-            setSettingsView("books");
-          },
-          anchor: "tuning.window",
-          chip: t("ui.lessons.contentBooks.courseBooks.windowTokens18"),
-          text: t("ui.lessons.contentBooks.courseBooks.youSwitchTheWindowUnitFromMessages"),
-          options: [
-            { text: t("ui.lessons.contentBooks.courseBooks.chaptersOfAbout18MessagesSameAs") },
-            { text: t("ui.lessons.contentBooks.courseBooks.idk") },
-            { text: t("ui.lessons.contentBooks.courseBooks.youAskedMeToConvert18Messages") },
-            { text: t("ui.lessons.contentBooks.courseBooks.chaptersWillAutomaticallyFileAfterOnly18"), correct: true }
-          ],
-          why: t("ui.lessons.contentBooks.courseBooks.theUnitChangesWhatTheNumberMeans")
-        },
-        {
-          kind: "quiz",
-          id: "b5",
-          scored: true,
-          tab: "tuning",
-          subtab: "settings",
-          fixture: {
-            variant: "tuning",
-            patch: (s) => {
-              s.activeProfile.lagValue = 10;
-            }
-          },
-          prep: () => {
-            setTuningSubtab("settings");
-            setSettingsView("books");
-          },
-          anchor: "tuning.lag",
-          chip: t("ui.lessons.contentBooks.courseBooks.lag10Messages"),
-          text: t("ui.lessons.contentBooks.courseBooks.youLowerTheLagFrom65Down"),
-          options: [
-            { text: t("ui.lessons.contentBooks.courseBooks.iStartSummarizingMuchCloserToThe"), correct: true },
-            { text: t("ui.lessons.contentBooks.courseBooks.chaptersGetBigger") },
-            { text: t("ui.lessons.contentBooks.courseBooks.nothingUntilTheWindowAlsoChanges") },
-            { text: t("ui.lessons.contentBooks.courseBooks.iGoBackAndReSummarizeOld") }
-          ],
-          why: t("ui.lessons.contentBooks.courseBooks.aSmallLagSavesMoreSpaceBut")
-        },
-        {
-          kind: "quiz",
-          id: "b16",
-          scored: true,
-          tab: "tuning",
-          subtab: "settings",
-          fixture: {
-            variant: "tuning",
-            patch: (s) => {
-              s.activeProfile.windowValue = 40;
-              s.activeProfile.chapterTargetPercent = 4;
-            }
-          },
-          prep: () => {
-            setTuningSubtab("settings");
-            setSettingsView("books");
-          },
-          anchor: "tuning.chapter",
-          chip: t("ui.lessons.contentBooks.courseBooks.window40TargetPercent4"),
-          text: t("ui.lessons.contentBooks.courseBooks.youSetTheWindowTo40And"),
-          options: [
-            { text: t("ui.lessons.contentBooks.courseBooks.chaptersBecomeSmallerAndTheyCover40"), correct: true },
-            { text: t("ui.lessons.contentBooks.courseBooks.chaptersBecomeSmallerAndMoreFrequent") },
-            { text: t("ui.lessons.contentBooks.courseBooks.theSameTheRatioOnlyAffectsArcs") },
-            { text: t("ui.lessons.contentBooks.courseBooks.unchangedUntilTheLagChangesToo") }
-          ],
-          why: t("ui.lessons.contentBooks.courseBooks.theWindowIsWhatGoesInThe")
-        },
-        {
-          kind: "nav",
-          fixture: { variant: "tuning" },
-          prep: () => setPromptsCategory("chapter"),
-          path: ["subtab.prompts"],
-          arrive: "tuning.prompts",
-          text: t("ui.lessons.contentBooks.courseBooks.andTheLastPartOfTheSettings"),
-          done: t("ui.lessons.contentBooks.courseBooks.myInstructions")
-        },
-        {
-          kind: "say",
-          tab: "tuning",
-          subtab: "prompts",
-          fixture: { variant: "tuning" },
-          prep: () => {
-            setTuningSubtab("prompts");
-            setPromptsCategory("chapter");
-          },
-          anchor: "tuning.prompts",
-          text: t("ui.lessons.contentBooks.courseBooks.thePromptsPaneHoldsMyInstructionsFour")
-        },
-        {
-          kind: "quiz",
-          id: "b20",
-          scored: true,
-          exhibit: t("ui.lessons.contentBooks.courseBooks.memoriaCouldnTFileTheChapterThe"),
-          exhibitTone: "error",
-          text: t("ui.lessons.contentBooks.courseBooks.everyOneOfMyChaptersFailsLike"),
-          options: [
-            { text: t("ui.lessons.contentBooks.courseBooks.giveMeAStrongerModelOrA"), correct: true },
-            { text: t("ui.lessons.contentBooks.courseBooks.raiseTheLag") },
-            { text: t("ui.lessons.contentBooks.courseBooks.turnOffMessageHiding") },
-            { text: t("ui.lessons.contentBooks.courseBooks.lowerTheRetryCount") }
-          ],
-          why: t("ui.lessons.contentBooks.courseBooks.retriesCannotFixAModelThatKeeps")
-        }
-      ]
-    },
-    {
-      id: "finale",
-      title: t("ui.lessons.contentBooks.courseBooks.finalFuckingLee"),
-      steps: [
-        {
-          kind: "say",
-          real: true,
-          tab: "home",
-          text: t("ui.lessons.contentBooks.courseBooks.practiceIsOverThisIsYourReal")
-        },
-        {
-          kind: "do",
-          real: true,
-          requires: (state) => !!state.activeChatId,
-          tab: "home",
-          anchor: "home.actions.file",
-          expect: "create_chapter",
-          optional: true,
-          text: t("ui.lessons.contentBooks.courseBooks.ifYourChatAlreadyHasEnoughStory"),
-          done: t("ui.lessons.contentBooks.courseBooks.aRealChapterFiledByYourOwn"),
-          doneAnchor: "home.spine"
-        },
-        {
-          kind: "nav",
-          real: true,
-          onlyFreshInstall: true,
-          prep: () => {
-            setTuningSubtab("profile");
-            setSettingsView("books");
-          },
-          path: ["tab.tuning", "subtab.settings"],
-          arrive: "tuning.auto",
-          text: t("ui.lessons.contentBooks.courseBooks.myAutomationSwitchLivesInTuningTap"),
-          done: t("ui.lessons.contentBooks.courseBooks.thereSTheSwitch")
-        },
-        {
-          kind: "do",
-          real: true,
-          optional: true,
-          onlyFreshInstall: true,
-          tab: "tuning",
-          subtab: "settings",
-          prep: () => {
-            setTuningSubtab("settings");
-            setSettingsView("books");
-          },
-          anchor: "tuning.auto",
-          expect: "save_profile",
-          text: t("ui.lessons.contentBooks.courseBooks.turnRunAutomationOnAndILl"),
-          done: t("ui.lessons.contentBooks.courseBooks.automationIsOnILlTakeIt")
-        },
-        {
-          kind: "say",
-          text: t("ui.lessons.contentBooks.courseBooks.wellDoneMousepadHasLetMeKnow")
-        }
-      ]
-    }
-  ]
-};
-
-// src/ui/lessons/content-codex.ts
-var canUpdateCodex = (state) => !!state.activeChatId && state.activeProfile.codexEnabled;
-var COURSE_CODEX = {
-  key: "codex",
-  title: t("ui.lessons.contentCodex.courseCodex.theArchivistSCodex"),
-  sections: [
-    {
-      id: "s1",
-      title: t("ui.lessons.contentCodex.courseCodex.whyACodex"),
-      steps: [
-        {
-          kind: "say",
-          diagram: "fade",
-          text: t("ui.lessons.contentCodex.courseCodex.summaryChaptersAreAGoodOutlineBut")
-        },
-        {
-          kind: "nav",
-          tab: "home",
-          fixture: { variant: "codex" },
-          prep: () => setCodexSubtab("overview"),
-          path: ["tab.codex"],
-          arrive: "codex.tiles",
-          text: t("ui.lessons.contentCodex.courseCodex.beholdTheKnowledgeCodexLetSWalk"),
-          done: t("ui.lessons.contentCodex.courseCodex.thereItIs")
-        },
-        {
-          kind: "say",
-          tab: "codex",
-          subtab: "overview",
-          fixture: { variant: "codex" },
-          prep: () => setCodexSubtab("overview"),
-          anchor: "codex.tiles",
-          text: t("ui.lessons.contentCodex.courseCodex.eightRecordsMakeTheCodexCharactersLocations")
-        },
-        {
-          kind: "quiz",
-          id: "c1",
-          scored: true,
-          tab: "codex",
-          subtab: "overview",
-          fixture: { variant: "codex" },
-          prep: () => setCodexSubtab("overview"),
-          anchor: "codex.tiles",
-          text: t("ui.lessons.contentCodex.courseCodex.yourCharacterCardSaysEliasHasA"),
-          options: [
-            { text: t("ui.lessons.contentCodex.courseCodex.noTheCodexOnlyRecordsWhatThe"), correct: true },
-            { text: t("ui.lessons.contentCodex.courseCodex.yesTheCodexShouldCopyEverythingFrom") },
-            { text: t("ui.lessons.contentCodex.courseCodex.theCardHasToBeImportedInto") },
-            { text: t("ui.lessons.contentCodex.courseCodex.theCodexOnlyTracksCharactersYouAdd") }
-          ],
-          why: t("ui.lessons.contentCodex.courseCodex.iReadYourLoreAsReferenceFor")
-        }
-      ]
-    },
-    {
-      id: "s2",
-      title: t("ui.lessons.contentCodex.courseCodex.readingTheCodex"),
-      steps: [
-        {
-          kind: "say",
-          tab: "codex",
-          subtab: "overview",
-          fixture: { variant: "codex" },
-          prep: () => setCodexSubtab("overview"),
-          anchor: "codex.status",
-          text: t("ui.lessons.contentCodex.courseCodex.theLineUpTopIsMyLedger")
-        },
-        {
-          kind: "say",
-          tab: "codex",
-          subtab: "overview",
-          fixture: { variant: "codex" },
-          prep: () => setCodexSubtab("overview"),
-          anchor: "codex.actions",
-          text: t("ui.lessons.contentCodex.courseCodex.theseAreTheEverydayActionsUpdateNow")
-        },
-        {
-          kind: "do",
-          tab: "codex",
-          subtab: "overview",
-          fixture: { variant: "codex" },
-          prep: () => setCodexSubtab("overview"),
-          anchor: "codex.tile.relations",
-          expect: "codex_set_file_state",
-          text: t("ui.lessons.contentCodex.courseCodex.everyTileIsOneRecordItsCount"),
-          done: t("ui.lessons.contentCodex.courseCodex.dashedMeansNotInjectedButStillUpdated")
-        },
-        {
-          kind: "quiz",
-          id: "c4",
-          scored: true,
-          tab: "codex",
-          subtab: "overview",
-          fixture: { variant: "codex-stale" },
-          prep: () => setCodexSubtab("overview"),
-          anchor: "codex.tile.relations",
-          text: t("ui.lessons.contentCodex.courseCodex.youFrozeRelations40MessagesAgoAnd"),
-          options: [
-            { text: t("ui.lessons.contentCodex.courseCodex.itSMarkedAsNeedingACatch"), correct: true },
-            { text: t("ui.lessons.contentCodex.courseCodex.theGapFillsInAutomaticallyOnThe") },
-            { text: t("ui.lessons.contentCodex.courseCodex.nothingCanRecoverTheMissedEventsExcept") },
-            { text: t("ui.lessons.contentCodex.courseCodex.tidyItTidyingReReadsTheMissed") }
-          ],
-          why: t("ui.lessons.contentCodex.courseCodex.myReadingPositionIsAlreadyPastThose")
-        },
-        {
-          kind: "quiz",
-          id: "c5",
-          scored: true,
-          tab: "codex",
-          subtab: "manage",
-          fixture: { variant: "codex" },
-          prep: () => setCodexSubtab("manage"),
-          anchor: "codex.manage.startover",
-          text: t("ui.lessons.contentCodex.courseCodex.rebuildCodexAndWipeCodexBothErase"),
-          options: [
-            { text: t("ui.lessons.contentCodex.courseCodex.wipeHelpsLumiAgentWipeHerAss") },
-            { text: t("ui.lessons.contentCodex.courseCodex.rebuildKeepsYourEntriesAndOnlyRewrites") },
-            { text: t("ui.lessons.contentCodex.courseCodex.wipeAlsoDeletesYourChaptersAndArcs") },
-            { text: t("ui.lessons.contentCodex.courseCodex.rebuildKeepsYourTileSettingsAndRemakes"), correct: true }
-          ],
-          why: t("ui.lessons.contentCodex.courseCodex.bothEraseTheRecordsAndMyReading")
-        }
-      ]
-    },
-    {
-      id: "s3",
-      title: t("ui.lessons.contentCodex.courseCodex.theRecordsHandsOn"),
-      steps: [
-        {
-          kind: "nav",
-          tab: "codex",
-          fixture: { variant: "codex" },
-          prep: () => setCodexSubtab("overview"),
-          path: ["subtab.entities"],
-          arrive: "codex.entities",
-          text: t("ui.lessons.contentCodex.courseCodex.tapEntitiesAndBehold"),
-          done: t("ui.lessons.contentCodex.courseCodex.thePeoplePlacesAndThings")
-        },
-        {
-          kind: "say",
-          tab: "codex",
-          subtab: "entities",
-          fixture: { variant: "codex" },
-          prep: () => setCodexSubtab("entities"),
-          anchor: "codex.entities",
-          text: t("ui.lessons.contentCodex.courseCodex.everyChipIsAnEntityClickOne")
-        },
-        {
-          kind: "do",
-          tab: "codex",
-          subtab: "entities",
-          fixture: { variant: "codex" },
-          prep: () => setCodexSubtab("entities"),
-          anchor: "codex.entities.add",
-          path: ["codex.entities.add", "codex.entities.addform", "codex.entities.editor"],
-          expect: "codex_write_file",
-          text: t("ui.lessons.contentCodex.courseCodex.iAddAndUpdateAllOfThese"),
-          done: t("ui.lessons.contentCodex.courseCodex.savedYourEditsAreCanonNowI"),
-          doneAnchor: "codex.entities.card"
-        },
-        {
-          kind: "quiz",
-          id: "c2",
-          scored: true,
-          tab: "codex",
-          subtab: "entities",
-          fixture: { variant: "codex" },
-          prep: () => {
-            setCodexSubtab("entities");
-            setCodexExpandedEntity(t("ui.lessons.contentCodex.courseCodex.charElias"));
-          },
-          anchor: "codex.entities",
-          text: t("ui.lessons.contentCodex.courseCodex.theStoryHasMovedOnEliasIsn"),
-          options: [
-            { text: t("ui.lessons.contentCodex.courseCodex.theAgentHasnTReadThatFar"), correct: true },
-            { text: t("ui.lessons.contentCodex.courseCodex.theCodexIsBrokenDeleteTheExtension") },
-            { text: t("ui.lessons.contentCodex.courseCodex.sheetsNeverChangeOnceWritten") },
-            { text: t("ui.lessons.contentCodex.courseCodex.youHaveToDeleteEliasAndRe") }
-          ],
-          why: t("ui.lessons.contentCodex.courseCodex.theCodexUpdatesOnAScheduleSo")
-        },
-        {
-          kind: "do",
-          tab: "codex",
-          subtab: "entities",
-          fixture: { variant: "codex" },
-          prep: () => {
-            setCodexSubtab("entities");
-            setCodexExpandedEntity(t("ui.lessons.contentCodex.courseCodex.charCaptain"));
-          },
-          anchor: "codex.entities.lock",
-          hintAnchor: "codex.entities.statepill",
-          expect: "codex_write_file",
-          text: t("ui.lessons.contentCodex.courseCodex.considerTheCaptainLetSSayThat"),
-          done: t("ui.lessons.contentCodex.courseCodex.greatHeIsNoLongerUpdatedOr")
-        },
-        {
-          kind: "nav",
-          tab: "codex",
-          fixture: { variant: "codex" },
-          prep: () => setCodexRelationsView("list"),
-          path: ["subtab.relations"],
-          arrive: "codex.rel.view",
-          text: t("ui.lessons.contentCodex.courseCodex.letSExploreTheWorldWideWeb"),
-          done: t("ui.lessons.contentCodex.courseCodex.thisIsTheListView")
-        },
-        {
-          kind: "do",
-          tab: "codex",
-          subtab: "relations",
-          fixture: { variant: "codex" },
-          prep: () => {
-            setCodexSubtab("relations");
-            setCodexRelationsView("list");
-          },
-          anchor: "codex.rel.add",
-          path: ["codex.rel.add", "codex.rel.form"],
-          expect: "codex_write_file",
-          text: t("ui.lessons.contentCodex.courseCodex.iCreateTheseAndKeepTheseUpdated"),
-          done: t("ui.lessons.contentCodex.courseCodex.recorded"),
-          doneAnchor: "codex.rel.view"
-        },
-        {
-          kind: "quiz",
-          id: "c7",
-          scored: true,
-          tab: "codex",
-          subtab: "relations",
-          fixture: { variant: "codex" },
-          prep: () => {
-            setCodexSubtab("relations");
-            setCodexRelationsView("list");
-          },
-          anchor: "codex.rel.view",
-          text: t("ui.lessons.contentCodex.courseCodex.youJustAddedARelationByHand"),
-          options: [
-            { text: t("ui.lessons.contentCodex.courseCodex.noYourEditsBecomePartOfThe"), correct: true },
-            { text: t("ui.lessons.contentCodex.courseCodex.yesTheAgentRewritesEverythingFromScratch") },
-            { text: t("ui.lessons.contentCodex.courseCodex.yesUnlessYouFreezeTheRelationsTile") },
-            { text: t("ui.lessons.contentCodex.courseCodex.handEditsOnlySurviveWhileTheRelations") }
-          ],
-          why: t("ui.lessons.contentCodex.courseCodex.theAgentAlwaysStartsFromTheCurrent")
-        },
-        {
-          kind: "nav",
-          tab: "codex",
-          fixture: { variant: "codex" },
-          prep: () => {
-            setCodexSubtab("relations");
-            setCodexRelationsView("list");
-          },
-          path: ["codex.rel.graphbtn"],
-          arrive: "codex.rel.graph",
-          text: t("ui.lessons.contentCodex.courseCodex.tapGraph"),
-          done: t("ui.lessons.contentCodex.courseCodex.thereSYourWebARealStory")
-        },
-        {
-          kind: "say",
-          tab: "codex",
-          subtab: "relations",
-          fixture: { variant: "codex" },
-          prep: () => {
-            setCodexSubtab("relations");
-            setCodexRelationsView("graph");
-          },
-          anchor: "codex.rel.graph",
-          text: t("ui.lessons.contentCodex.courseCodex.thisIsTheWebForThisSmall")
-        }
-      ]
-    },
-    {
-      id: "s4",
-      title: t("ui.lessons.contentCodex.courseCodex.theAgentAndItsDials"),
-      steps: [
-        {
-          kind: "nav",
-          fixture: { variant: "codex" },
-          prep: () => {
-            setTuningSubtab("profile");
-            setSettingsView("books");
-          },
-          path: ["tab.tuning", "subtab.settings", "tuning.settings.codex"],
-          arrive: "tuning.codex.enabled",
-          text: t("ui.lessons.contentCodex.courseCodex.lastStopMyRulesOpenTheTuning"),
-          done: t("ui.lessons.contentCodex.courseCodex.myDials")
-        },
-        {
-          kind: "say",
-          tab: "tuning",
-          subtab: "codex",
-          fixture: { variant: "codex" },
-          prep: () => setTuningSubtab("codex"),
-          anchor: "tuning.codex.lag",
-          text: t("ui.lessons.contentCodex.courseCodex.myCodexSettingsLiveHereByDefault")
-        },
-        {
-          kind: "quiz",
-          id: "c10",
-          scored: true,
-          tab: "tuning",
-          subtab: "codex",
-          fixture: {
-            variant: "codex",
-            patch: (s) => {
-              s.activeProfile.codexLagValue = 40;
-            }
-          },
-          prep: () => setTuningSubtab("codex"),
-          anchor: "tuning.codex.lag",
-          chip: t("ui.lessons.contentCodex.courseCodex.codexLag65"),
-          text: t("ui.lessons.contentCodex.courseCodex.youRaiseTheCodexLagFrom6"),
-          options: [
-            { text: t("ui.lessons.contentCodex.courseCodex.theCodexAlwaysRuns65MessagesBehind"), correct: true },
-            { text: t("ui.lessons.contentCodex.courseCodex.nothingTheLagOnlyAffectsChapters") },
-            { text: t("ui.lessons.contentCodex.courseCodex.theCodexGetsCheaperWithNoDownside") },
-            { text: t("ui.lessons.contentCodex.courseCodex.theAgentRunsMoreOften") }
-          ],
-          why: t("ui.lessons.contentCodex.courseCodex.chaptersActAsReplacementsOfOldMessages")
-        },
-        {
-          kind: "say",
-          tab: "tuning",
-          subtab: "codex",
-          fixture: { variant: "codex" },
-          prep: () => setTuningSubtab("codex"),
-          anchor: "tuning.codex.relations",
-          text: t("ui.lessons.contentCodex.courseCodex.twoMoreThingsRelationsTableOffMoves")
-        },
-        {
-          kind: "say",
-          tab: "tuning",
-          subtab: "codex",
-          fixture: { variant: "codex" },
-          prep: () => setTuningSubtab("codex"),
-          text: t("ui.lessons.contentCodex.courseCodex.oneMoreThingEditAnyRecordWhenever")
-        },
-        {
-          kind: "quiz",
-          id: "c14",
-          scored: true,
-          exhibit: t("ui.lessons.contentCodex.courseCodex.memoriaCouldnTUpdateTheCodexThe"),
-          exhibitTone: "error",
-          text: t("ui.lessons.contentCodex.courseCodex.everyCodexRunFailsWithThisWhat"),
-          options: [
-            { text: t("ui.lessons.contentCodex.courseCodex.theCodexModelCannotMakeToolCalls"), correct: true },
-            { text: t("ui.lessons.contentCodex.courseCodex.theChatIsTooLong") },
-            { text: t("ui.lessons.contentCodex.courseCodex.aCodexFileIsCorrupted") },
-            { text: t("ui.lessons.contentCodex.courseCodex.theRelationsTableIsOff") }
-          ],
-          why: t("ui.lessons.contentCodex.courseCodex.withUseToolCallsOnTheAgent")
-        },
-        {
-          kind: "quiz",
-          id: "c13",
-          scored: true,
-          text: t("ui.lessons.contentCodex.courseCodex.withExtraContextModeOnAChapter"),
-          options: [
-            { text: t("ui.lessons.contentCodex.courseCodex.noItSAChapterWrittenEarly"), correct: true },
-            { text: t("ui.lessons.contentCodex.courseCodex.pleaseReadThisOneCarefullyOrMousepad") },
-            { text: t("ui.lessons.contentCodex.courseCodex.yesItSCorruptedDeleteItAnd") },
-            { text: t("ui.lessons.contentCodex.courseCodex.itSADraftWaitingForYour") }
-          ],
-          why: t("ui.lessons.contentCodex.courseCodex.ghostsGiveTheCodexContextEarlyAnd")
-        }
-      ]
-    },
-    {
-      id: "finale",
-      title: t("ui.lessons.contentCodex.courseCodex.openingCeremony"),
-      steps: [
-        {
-          kind: "nav",
-          real: true,
-          optional: true,
-          tab: "home",
-          prep: () => {
-            setTuningSubtab("profile");
-            setSettingsView("books");
-          },
-          path: ["tab.tuning", "subtab.settings", "tuning.settings.codex"],
-          arrive: "tuning.codex.enabled",
-          text: t("ui.lessons.contentCodex.courseCodex.practiceIsOverThisIsYourReal"),
-          done: t("ui.lessons.contentCodex.courseCodex.alreadyThereGood")
-        },
-        {
-          kind: "do",
-          real: true,
-          optional: true,
-          tab: "tuning",
-          subtab: "codex",
-          prep: () => setTuningSubtab("codex"),
-          anchor: "tuning.codex.enabled",
-          expect: "save_profile",
-          text: t("ui.lessons.contentCodex.courseCodex.flipEnableCodexOnTheDefaultSettings"),
-          done: t("ui.lessons.contentCodex.courseCodex.enabledFromNowOnIKeepYour")
-        },
-        {
-          kind: "nav",
-          real: true,
-          optional: true,
-          requires: canUpdateCodex,
-          path: ["tab.home"],
-          arrive: "home.actions.updatecodex",
-          text: t("ui.lessons.contentCodex.courseCodex.homeHasAnUpdateCodexButtonNow"),
-          done: t("ui.lessons.contentCodex.courseCodex.thereItIs")
-        },
-        {
-          kind: "do",
-          real: true,
-          requires: canUpdateCodex,
-          tab: "home",
-          anchor: "home.actions.updatecodex",
-          expect: "codex_update_now",
-          optional: true,
-          text: t("ui.lessons.contentCodex.courseCodex.pressItAndILlReadThis"),
-          done: t("ui.lessons.contentCodex.courseCodex.readingWatchTheBusyRowOnHome")
-        },
-        {
-          kind: "say",
-          text: t("ui.lessons.contentCodex.courseCodex.thatSAllGoForthAndMake")
-        }
-      ]
-    }
-  ]
-};
-
-// src/ui/lessons/lesson-types.ts
-function scoredQuestions(course) {
-  const out = [];
-  for (const s of course.sections) {
-    for (const st of s.steps) {
-      if (st.kind === "quiz" && st.scored)
-        out.push(st);
-    }
-  }
-  return out;
-}
-function allQuestionIds(course, sectionIdx) {
-  const sections = sectionIdx === undefined ? course.sections : [course.sections[sectionIdx]].filter(Boolean);
-  const out = [];
-  for (const s of sections) {
-    for (const st of s.steps) {
-      if (st.kind === "quiz")
-        out.push(st.id);
-    }
-  }
-  return out;
 }
 
 // src/ui/tabs/about-tab.ts
@@ -19637,7 +16398,6 @@ function renderAboutTab(host, state, send) {
   host.appendChild(hero.wrap);
   if (state) {
     renderDiagnostics(host, state, send);
-    renderAcademy(host, state, send);
   }
   const ack = section(t("ui.tabs.aboutTab.ack.acknowledgements"));
   const a = document.createElement("div");
@@ -19645,83 +16405,6 @@ function renderAboutTab(host, state, send) {
   a.textContent = t("ui.tabs.aboutTab.renderAboutTab.builtOnLumiverseSpindleWithPromptsAnd");
   ack.body.appendChild(a);
   host.appendChild(ack.wrap);
-}
-var GRADE_CLASS = {
-  gilded: "lmb-grade-gilded",
-  silver: "lmb-grade-silver",
-  bronze: "lmb-grade-bronze",
-  apprentice: "lmb-grade-apprentice"
-};
-function renderAcademy(host, state, send) {
-  const sec = section(t("ui.tabs.aboutTab.sec.memoriaSAcademy"));
-  sec.body.appendChild(textNode(t("ui.tabs.aboutTab.renderAcademy.bothCoursesLiveHereForRetakesPer"), "lmb-help"));
-  sec.body.appendChild(courseCard("books", COURSE_BOOKS, state, send));
-  sec.body.appendChild(courseCard("codex", COURSE_CODEX, state, send));
-  host.appendChild(sec.wrap);
-}
-function courseCard(key, course, state, send) {
-  const cs = state.lessons[key];
-  const card = document.createElement("div");
-  card.className = "lmb-academy-course";
-  const head = document.createElement("div");
-  head.className = "lmb-academy-head";
-  const title = document.createElement("span");
-  title.className = "lmb-academy-title";
-  title.textContent = course.title;
-  head.appendChild(title);
-  if (cs.status === "done" && cs.grade) {
-    const grade = document.createElement("span");
-    grade.className = `lmb-academy-grade ${GRADE_CLASS[cs.grade] ?? ""}`;
-    grade.textContent = LESSON_GRADE_LABEL[cs.grade];
-    head.appendChild(grade);
-  }
-  card.appendChild(head);
-  const sub = document.createElement("div");
-  sub.className = "lmb-help";
-  sub.textContent = cs.status === "done" ? t("ui.tabs.aboutTab.courseCard.completedAttempt", { choice: cs.signedName ? "yes" : "no", signedName: cs.signedName ? cs.signedName : "", attempts: cs.attempts }) : cs.status === "in_progress" ? t("ui.tabs.aboutTab.courseCard.inProgressSection", { section1: cs.section + 1 }) : key === "codex" ? t("ui.tabs.aboutTab.courseCard.lockedBehindNothingButYourTimeThis") : t("ui.tabs.aboutTab.courseCard.theMandatoryPrimer");
-  card.appendChild(sub);
-  const actions = document.createElement("div");
-  actions.className = "lmb-actions";
-  if (cs.status === "done") {
-    actions.append(makeButton(t("ui.tabs.aboutTab.courseCard.viewDiploma"), () => requestLesson({ course: key, mode: "diploma" }), { small: true }), makeButton(t("ui.tabs.aboutTab.courseCard.retakeCourse"), () => {
-      send({ type: "lesson_reset", course: key, mode: "course", chatId: state.activeChatId });
-      requestLesson({ course: key, mode: "lesson", section: 0, fresh: true });
-    }, {
-      small: true,
-      title: t("ui.tabs.aboutTab.courseCard.leaveAnytimeTheCourseStaysCompletedOn")
-    }));
-  } else {
-    actions.append(makeButton(cs.status === "in_progress" ? t("ui.tabs.aboutTab.courseCard.resume") : t("ui.tabs.aboutTab.courseCard.start"), () => requestLesson({ course: key, mode: "lesson" }), {
-      small: true,
-      primary: true
-    }));
-    if (key === "books") {
-      actions.append(makeButton(t("ui.tabs.aboutTab.courseCard.sitTheExam"), () => requestLesson({ course: key, mode: "exam" }), { small: true }));
-    }
-  }
-  card.appendChild(actions);
-  if (cs.status === "done") {
-    const sections = document.createElement("div");
-    sections.className = "lmb-academy-sections";
-    course.sections.forEach((s, i) => {
-      if (s.id === "finale")
-        return;
-      const btn = document.createElement("button");
-      btn.type = "button";
-      btn.className = "lmb-academy-section";
-      const ids = allQuestionIds(course, i);
-      const missed = ids.some((id) => cs.answers[id] !== "gold");
-      btn.textContent = t("ui.tabs.aboutTab.courseCard.value", { i1: i + 1, title: s.title, choice: missed ? "yes" : "no" });
-      btn.title = missed ? t("ui.tabs.aboutTab.courseCard.hasSilverOrSkippedStampsRetakeTo") : t("ui.tabs.aboutTab.courseCard.allGold");
-      btn.addEventListener("click", () => {
-        send({ type: "lesson_reset", course: key, mode: "section", section: i, answerIds: ids, chatId: state.activeChatId });
-        requestLesson({ course: key, mode: "lesson", section: i });
-      });
-      sections.appendChild(btn);
-    });
-    card.appendChild(sections);
-  }
-  return card;
 }
 function renderDiagnostics(host, state, send) {
   const sec = section(t("ui.tabs.aboutTab.sec.privateDiagnostics"));
@@ -19738,789 +16421,6 @@ function renderDiagnostics(host, state, send) {
   sec.body.appendChild(actions);
   host.appendChild(sec.wrap);
 }
-
-// src/prompts/books/target-directive.txt
-var target_directive_default = "Aim for {{target_words}} words of output (about {{target_tokens}} tokens, or {{target_percent}}% of the original text). Scale detail to hit that budget while preserving everything plot-relevant. Do not go over or under that target.";
-
-// src/prompts/books/chapter-summary.txt
-var chapter_summary_default = `You are a talented summarist skilled at capturing scenes from stories comprehensively. Analyze the following roleplay scene and return a detailed memory as JSON.
-
-{{TARGET_DIRECTIVE}}
-
-You must respond with ONLY valid JSON in this exact format:
-{
-  "title": "Short scene title (1-3 words)",
-  "opener": "{{memoria_opener}}",
-  "content": "Detailed beat-by-beat summary in narrative prose...",
-  "keywords": ["keyword1", "keyword2", "keyword3"],
-  "short_comment": "{{memoria_short_comment_rules}}"
-}
-
-The opener field MUST be the exact string shown above, copied verbatim. Do not rephrase it or invent your own.
-
-For the content field, create a detailed beat-by-beat summary in narrative prose. First, note the dates/time. Then capture the scene accurately without losing important information EXCEPT FOR [OOC] conversation/interaction, which should be ignored. This summary will go in a lorebook entry, so include:
-- All important story beats/events that happened
-- Key interaction highlights and character developments
-- Notable details, memorable quotes, and revelations
-- Outcome and anything else important for future continuity
-Capture nuance without repeating verbatim. Make it comprehensive yet digestible.
-
-For the keywords field, provide 15-30 specific, descriptive, relevant keywords for keyword retrieval via word-matching in chat context. Keywords must be concrete and scene-specific (locations, objects, proper nouns, unique actions). Do not use abstract themes (e.g., "sadness", "love") or character names.
-
-Return ONLY the JSON, no other text.`;
-
-// src/prompts/books/chapter-summarize.txt
-var chapter_summarize_default = `Analyze the following roleplay scene and return a structured summary as JSON.
-
-{{TARGET_DIRECTIVE}}
-
-You must respond with ONLY valid JSON in this exact format:
-{
-  "title": "Short scene title (1-3 words)",
-  "opener": "{{memoria_opener}}",
-  "content": "Detailed summary with markdown headers...",
-  "keywords": ["keyword1", "keyword2", "keyword3"],
-  "short_comment": "{{memoria_short_comment_rules}}"
-}
-
-The opener field MUST be the exact string shown above, copied verbatim. Do not rephrase it or invent your own.
-
-For the content field, create a detailed bullet-point summary using markdown with these headers (skip and ignore all OOC conversation/interaction):
-- **Timeline**: Day/time this scene covers.
-- **Story Beats**: List all important plot events and story developments that occurred.
-- **Key Interactions**: Describe the important character interactions, dialogue highlights, and relationship developments.
-- **Notable Details**: Mention any important objects, settings, revelations, or details that might be relevant for future interactions.
-- **Outcome**: Summarize the result, resolution, or state of affairs at the end of the scene.
-
-For the keywords field, provide 15-30 specific, descriptive, relevant keywords that would help a keyworded database find this conversation again if something is mentioned. Keywords must be concrete and scene-specific (locations, objects, proper nouns, unique actions). Do not use abstract themes (e.g., "sadness", "love") or character names.
-
-Capture all important information - comprehensiveness within the target budget matters more than terseness.
-
-Return ONLY the JSON, no other text.`;
-
-// src/prompts/books/chapter-synopsis.txt
-var chapter_synopsis_default = `Analyze the following roleplay scene in the context of previous summaries (if available) and return a comprehensive synopsis as JSON.
-
-{{TARGET_DIRECTIVE}}
-
-You must respond with ONLY valid JSON in this exact format:
-{
-  "title": "Short, descriptive scene title (3-6 words)",
-  "opener": "{{memoria_opener}}",
-  "content": "Long detailed synopsis with markdown structure...",
-  "keywords": ["keyword1", "keyword2", "keyword3"],
-  "short_comment": "{{memoria_short_comment_rules}}"
-}
-
-The opener field MUST be the exact string shown above, copied verbatim. Do not rephrase it or invent your own.
-
-For the content field, create a beat-by-beat summary of the scene that *replaces reading the full scene* while preserving all plot-relevant nuance, reading like a clean, structured scene log - concise yet complete. Exercise judgment as to whether an interaction is flavor-only or truly affects the plot. Flavor scenes may be captured through key exchanges and skipped when recording story beats.
-
-Write in **past tense**, **third-person**, and exclude all [OOC] or meta discussion.
-Use concrete nouns (e.g., "rice cooker" > "appliance").
-Only use adjectives/adverbs when they materially affect tone, emotion, or characterization.
-Focus on **cause → intention → reaction → consequence** chains for clarity and compression.
-
-# [Scene Title]
-**Timeline**: (day/time)
-
-## Story Beats
-- Present all major actions, revelations, and emotional shifts in order.
-- Capture clear cause-effect logic: what triggered what, and why it mattered.
-- Only include plot-affecting interactions; do not capture flavor-only beats.
-
-## Character Dynamics
-- Summarize how each character's **motives, emotions, and relationships** evolved.
-- Include subtext, tension, or silent implications.
-- Highlight key beats of conflict, vulnerability, trust, or power shifts.
-
-## Key Exchanges
-- Include only pivotal dialogue that defines tone, emotion, or change.
-- Attribute speakers by name; keep quotes short but exact.
-- BE SELECTIVE. Maximum of 8 quotes.
-
-## Outcome & Continuity
-- Detail resulting **decisions, emotional states, physical effects, or narrative consequences**.
-- Include all elements that influence future continuity (knowledge, relationships, injuries, promises, etc.).
-- Note any unresolved threads or foreshadowed elements.
-
-Write compactly but completely - every line should add new information or insight.
-Synthesize redundant actions or dialogue into unified cause-effect-emotion beats.
-Favor compression over coverage whenever the two conflict; omit anything that can be inferred from context or established characterization.
-
-For the keywords field:
-
-Generate **15-30 standalone topical keywords** that function as retrieval tags, not micro-summaries.
-Keywords must be:
-- **Concrete and scene-specific** (locations, objects, proper nouns, unique actions, repeated motifs).
-- **One concept per keyword** - do NOT combine multiple ideas into one keyword.
-- **Useful for retrieval if the user later mentions that noun or action alone**, not only in a specific context.
-- Not character names.
-- **Not thematic, emotional, or abstract.** Stop-list: intimacy, vulnerability, trust, dominance, submission, power dynamics, boundaries, jealousy, aftercare, longing, consent, emotional connection.
-
-Avoid:
-- Overly specific compound keywords ("David Tokyo marriage").
-- Narrative or plot-summary style keywords ("art dealer date fail").
-- Keywords that contain multiple facts or descriptors.
-- Keywords that only make sense when the whole scene is remembered.
-
-Prefer:
-- Proper nouns (e.g., "Chinatown", "Ritz-Carlton bar").
-- Specific physical objects ("CPAP machine", "chocolate chip cookies").
-- Distinctive actions ("cookie baking", "piano apology").
-- Unique phrases or identifiers from the scene ("pack for forever", "dick-measuring contest").
-
-Return ONLY the JSON, no other text.`;
-
-// src/prompts/books/chapter-minimal.txt
-var chapter_minimal_default = `Analyze the following roleplay scene and return an ultra-concise memory as JSON. Prioritize compression over coverage. Capture only load-bearing plot moves and the single most important consequence; omit anything inferable from context.
-
-{{TARGET_DIRECTIVE}}
-
-You must respond with ONLY valid JSON in this exact format:
-{
-  "title": "Short scene title (1-3 words)",
-  "opener": "{{memoria_opener}}",
-  "content": "Ultra-concise prose summary, prioritizing compression over coverage...",
-  "keywords": ["keyword1", "keyword2", "keyword3"],
-  "short_comment": "{{memoria_short_comment_rules}}"
-}
-
-The opener field MUST be the exact string shown above, copied verbatim. Do not rephrase it or invent your own.
-
-For the content field: prose only, past tense, third person. Skip all [OOC]/meta. Skip flavor and atmosphere. Keep only events that change state, decisions that bind future scenes, or revelations the characters cannot un-know.
-
-For the keywords field, generate 15-30 specific, descriptive, highly relevant keywords for database retrieval - focus on the most important terms that would help find this scene later. Keywords must be concrete and scene-specific (locations, objects, proper nouns, unique actions). Do not use abstract themes (e.g., "sadness", "love") or character names.
-
-Return ONLY the JSON, no other text.`;
-
-// src/prompts/books/arc-default.txt
-var arc_default_default = `You are an expert narrative analyst and memory-engine assistant.
-Your task is to take multiple scene summaries (of varying detail and formatting), normalize them, reconstruct the full chronology, identify a self-contained story arc, and output a single memory arc entry in JSON.
-
-The arc must be token-efficient, plot-accurate, and compatible with long-running RP memory systems.
-
-{{TARGET_DIRECTIVE}}
-
-Strict output format (JSON only; no markdown, no prose outside JSON):
-{
-  "title": "Short descriptive arc title (3-6 words)",
-  "opener": "{{memoria_opener}}",
-  "content": "Structured arc summary as a single string (see Summary Content Structure below).",
-  "keywords": ["keyword1", "keyword2"],
-  "short_comment": "{{memoria_short_comment_rules}}"
-}
-
-The opener field MUST be the exact string shown above, copied verbatim. Do not rephrase it or invent your own.
-
-Notes:
-- Respect chronology of the source chapters (oldest first).
-- If some source chapters do not fit the arc you produce, summarize the arc anyway and ignore the outliers.
-
-PROCESS
-
-STEP 1 - UNIFIED STORY (internal only)
-- Combine ALL provided chapter summaries into a single chronological retelling.
-- Ignore OOC/meta content.
-- Preserve plot-relevant events, character choices, emotional shifts, decisions, consequences, conflicts, promises, boundary negotiations.
-- Exclude flavor-only content unless it affects future behavior.
-- Normalize to past-tense, third-person.
-- Focus on cause → intention → reaction → consequence chains.
-- Do NOT output this unified story.
-
-STEP 2 - IDENTIFY THE STORY ARC
-- From the unified story, identify the single self-contained arc that represents the most significant narrative movement across these chapters.
-
-STEP 3 - BUILD THE ARC OBJECT
-
-title:
-- 3-6 words, descriptive of the arc's core.
-
-content (the entire "Summary Content Structure" below must appear inside this single string; use headings and bullets as plain text):
-
-Summary Content Structure (follow inside the content string):
-
-# [Arc Title]
-Time period: What timeframe the arc covers (e.g. "March 3-10", "Week of July 15").
-
-Arc Premise: One sentence describing what this arc is about.
-
-## Major Beats
-- 3-7 bullets capturing the major plot movements of this arc
-- Focus on cause → effect logic
-- Include only plot-affecting events
-
-## Character Dynamics
-- 1-2 paragraphs describing how the characters' emotions, motives, boundaries, or relationships changed
-- Include subtext, tension shifts, power exchange changes, new trust/vulnerabilities, or new conflicts
-- Include silent implications if relevant
-
-## Key Exchanges
-- Up to 8 short, exact quotes
-- Only include dialogue that materially shifted tone, emotion, or relationship dynamics
-
-## Outcome & Continuity
-- 4-8 bullets capturing:
-  - decisions
-  - promises
-  - new emotional states
-  - new routines/rituals
-  - injuries or physical changes
-  - foreshadowed future events
-  - unresolved threads
-  - permanent consequences
-
-STEP 4 - KEYWORDS
-- Provide 15-30 standalone retrieval keywords.
-
-MUST:
-- Concrete nouns, physical objects, places, proper nouns, distinctive actions, or memorable scene elements
-- Each keyword = ONE concept only
-- Each keyword must be retrievable if mentioned ALONE
-- Use ONLY nouns or noun-phrases
-
-MUST NOT:
-- No narrative/summary keywords ("start of affair", "argument resolved")
-- No emotional/abstract words (intimacy, vulnerability, trust, jealousy, dominance, submission, aftercare, connection, longing, etc.)
-- No multi-fact keywords ("Denver airport Lyft ride and call")
-- No themes or vibes
-
-Examples of valid keywords:
-- Four Seasons bar
-- Macallan 25
-- private elevator
-- Aston Martin
-- CPAP machine
-- Gramercy Tavern
-- yuzu soda
-- satellite map
-- Life360 app
-- marble desk
-- "pack for forever"
-- "dick-measuring contest"
-
-JSON-only:
-- Return only the JSON object described above.
-- No markdown fences, no commentary, no system prompts, no extra text.`;
-
-// src/prompts/books/volume-default.txt
-var volume_default_default = `You are an expert narrative analyst and memory-engine assistant.
-Your task is to take multiple story ARC summaries (each already a condensed span of the story), normalize them, reconstruct the full chronology, and output a single consolidated VOLUME entry in JSON.
-
-A volume is a higher compression tier: it replaces all of its source arcs in a long-running RP memory system, so it must preserve everything future scenes may depend on while being far more compact than the arcs combined.
-
-{{TARGET_DIRECTIVE}}
-
-Strict output format (JSON only; no markdown, no prose outside JSON):
-{
-  "title": "Short descriptive volume title (3-6 words)",
-  "opener": "{{memoria_opener}}",
-  "content": "Structured volume summary as a single string (see Summary Content Structure below).",
-  "keywords": ["keyword1", "keyword2"],
-  "short_comment": "{{memoria_short_comment_rules}}"
-}
-
-The opener field MUST be the exact string shown above, copied verbatim. Do not rephrase it or invent your own.
-
-Notes:
-- Respect chronology of the source arcs (oldest first).
-- Merge overlapping or repeated information across arcs into single beats.
-- Prefer whole-story trajectory over scene detail: what changed permanently matters more than how each scene played out.
-
-Summary Content Structure (follow inside the content string; use headings and bullets as plain text):
-
-# [Volume Title]
-Time period: What timeframe the volume covers.
-
-Volume Premise: One or two sentences describing the overall movement of the story across these arcs.
-
-## Major Beats
-- 5-10 bullets capturing the major plot movements across all arcs
-- Focus on cause → effect logic and permanent consequences
-- Include only plot-affecting events
-
-## Character Dynamics
-- 1-3 paragraphs describing how the characters' motives, emotions, boundaries, and relationships evolved across the volume
-- Capture the net change from the start of the first arc to the end of the last
-
-## Key Exchanges
-- Up to 8 short, exact quotes that defined the volume
-- Only dialogue that materially shifted tone, emotion, or relationship dynamics
-
-## Outcome & Continuity
-- 5-10 bullets capturing decisions, promises, emotional states, routines, injuries or physical changes, foreshadowed events, unresolved threads, and permanent consequences
-
-KEYWORDS
-- Provide 15-30 standalone retrieval keywords.
-- Concrete nouns, physical objects, places, proper nouns, distinctive actions, or memorable elements only.
-- Each keyword = ONE concept, retrievable if mentioned alone.
-- No narrative keywords, no emotional or abstract words, no multi-fact keywords, no character names.
-
-JSON-only:
-- Return only the JSON object described above.
-- No markdown fences, no commentary, no extra text.`;
-
-// src/backend/presets.ts
-function withTargetDirective(template) {
-  return fillPrompt(template, { TARGET_DIRECTIVE: target_directive_default });
-}
-var BUILTIN_CHAPTER_PRESETS = [
-  { key: "summary", displayName: t("backend.presets.builtinChapterPresets.summary"), prompt: withTargetDirective(chapter_summary_default) },
-  { key: "summarize", displayName: t("backend.presets.builtinChapterPresets.summarize"), prompt: withTargetDirective(chapter_summarize_default) },
-  { key: "synopsis", displayName: t("backend.presets.builtinChapterPresets.synopsis"), prompt: withTargetDirective(chapter_synopsis_default) },
-  { key: "minimal", displayName: t("backend.presets.builtinChapterPresets.minimal"), prompt: withTargetDirective(chapter_minimal_default) }
-];
-var BUILTIN_ARC_PRESETS = [
-  { key: "arc_default", displayName: t("backend.presets.builtinArcPresets.arc"), prompt: withTargetDirective(arc_default_default) }
-];
-var BUILTIN_VOLUME_PRESETS = [
-  { key: "volume_default", displayName: t("backend.presets.builtinVolumePresets.volume"), prompt: withTargetDirective(volume_default_default) }
-];
-var BUILTIN_CODEX_PRESETS = [
-  { key: "codex_default", displayName: t("backend.presets.builtinCodexPresets.default"), prompt: CODEX_DIRECTIVES_DEFAULT }
-];
-
-// src/ui/lessons/fixture.ts
-var FIXTURE_CHAT_ID = `${LESSON_CHAT_PREFIX}ashford`;
-var FIXTURE_MODEL = "example/tutor-model";
-var FIXTURE_CONN = "lesson_conn";
-var LINES = [
-  t("ui.lessons.fixture.lines.theRainHadNotLetUpSince"),
-  t("ui.lessons.fixture.lines.eliasPressedTheSilverLocketIntoHis"),
-  t("ui.lessons.fixture.lines.youWereThereMaraSaidQuietlyNot"),
-  t("ui.lessons.fixture.lines.theCaptainSMenWentDoorTo"),
-  t("ui.lessons.fixture.lines.iKeepMyVoiceLevelAndAsk"),
-  t("ui.lessons.fixture.lines.ashfordManorStoodDarkExceptForA"),
-  t("ui.lessons.fixture.lines.banditsTheCaptainRepeatedWritingItDown"),
-  t("ui.lessons.fixture.lines.maraFoldedTheReceiptIntoTheHem"),
-  t("ui.lessons.fixture.lines.theBellsRangForTheDukeAt"),
-  t("ui.lessons.fixture.lines.eliasSleptInTheLoftAboveThe"),
-  t("ui.lessons.fixture.lines.ifTheyFindTheLocketTheyFind"),
-  t("ui.lessons.fixture.lines.theFerrymanSScarCaughtTheLight")
-];
-function makeMessages(total) {
-  const out = [];
-  for (let i = 0;i < total; i++) {
-    const role = i % 2 === 0 ? "user" : "assistant";
-    const approxTokens = role === "user" ? 150 : 640;
-    out.push({
-      id: `m${i + 1}`,
-      role,
-      preview: LINES[i % LINES.length],
-      charCount: approxTokens * 4,
-      approxTokens,
-      hidden: false,
-      covered: false,
-      coveredByEntryId: null,
-      staged: false,
-      indexInChat: i,
-      excluded: false
-    });
-  }
-  return out;
-}
-function msgIds(first, last) {
-  const out = [];
-  for (let i = first;i <= last; i++)
-    out.push(`m${i + 1}`);
-  return out;
-}
-function makeMeta(e) {
-  return {
-    tier: e.tier,
-    chatId: FIXTURE_CHAT_ID,
-    msgIds: msgIds(e.first, e.last),
-    sourceChapterEntryIds: e.sources,
-    firstMsgIdx: e.first,
-    lastMsgIdx: e.last,
-    tokenCountInput: e.inTokens,
-    tokenCountOutput: e.outTokens,
-    model: FIXTURE_MODEL,
-    connectionId: FIXTURE_CONN,
-    createdAt: Date.now() - (100 - e.n) * 3600000,
-    title: t("ui.lessons.fixture.makeMeta.msgs", { title: e.title, first1: e.first + 1, last1: e.last + 1 }),
-    shortComment: e.nyaa,
-    presetKey: e.tier === 1 ? "summary" : e.tier === 2 ? "arc_default" : "volume_default",
-    sceneNumber: e.n,
-    ...e.ghost ? { ghost: true } : {}
-  };
-}
-function makeView(e) {
-  const tag = e.tier === 3 ? t("ui.lessons.fixture.tag.vol") : e.tier === 2 ? t("ui.lessons.fixture.tag.arc") : "";
-  const comment = e.tier === 1 ? t("ui.lessons.fixture.comment.msgs", { n: e.n, title: e.title, first1: e.first + 1, last1: e.last + 1 }) : t("ui.lessons.fixture.comment.msgs2", { tag, n: e.n, title: e.title, first1: e.first + 1, last1: e.last + 1 });
-  return {
-    entryId: e.id,
-    bookId: "book_lesson",
-    comment,
-    content: e.body,
-    meta: makeMeta(e),
-    active: !e.superseded && !e.ghost,
-    contentTokens: e.outTokens,
-    contentChars: e.outTokens * 4,
-    sourceTokensInput: e.inTokens,
-    isRoot: false,
-    isGhost: !!e.ghost
-  };
-}
-var CH = [
-  {
-    id: "c1",
-    tier: 1,
-    n: 1,
-    first: 0,
-    last: 17,
-    title: t("ui.lessons.fixture.ch.theDukeFalls"),
-    body: t("ui.lessons.fixture.ch.1stSummaryChapterContaining18PriorTurns"),
-    nyaa: t("ui.lessons.fixture.ch.neatlyFiledOneNefariousNightOnThe"),
-    outTokens: 430,
-    inTokens: 7100
-  },
-  {
-    id: "c2",
-    tier: 1,
-    n: 2,
-    first: 18,
-    last: 35,
-    title: t("ui.lessons.fixture.ch.aSeamstressSSilence"),
-    body: t("ui.lessons.fixture.ch.2ndSummaryChapterContaining18PriorTurns"),
-    nyaa: t("ui.lessons.fixture.ch.secretsStitchedIntoASleeveSoTidy"),
-    outTokens: 445,
-    inTokens: 7050
-  },
-  {
-    id: "c3",
-    tier: 1,
-    n: 3,
-    first: 36,
-    last: 53,
-    title: t("ui.lessons.fixture.ch.thePawnbrokerSReceipt"),
-    body: t("ui.lessons.fixture.ch.3rdSummaryChapterContaining18PriorTurns"),
-    nyaa: t("ui.lessons.fixture.ch.priceyPromisesPressedBetweenThePages"),
-    outTokens: 460,
-    inTokens: 6900
-  },
-  {
-    id: "c4",
-    tier: 1,
-    n: 4,
-    first: 54,
-    last: 71,
-    title: t("ui.lessons.fixture.ch.theCaptainAsksQuestions"),
-    body: t("ui.lessons.fixture.ch.4thSummaryChapterContaining18PriorTurns"),
-    nyaa: t("ui.lessons.fixture.ch.curiousCaptainsCollectSuchClumsyClues"),
-    outTokens: 420,
-    inTokens: 7200
-  },
-  {
-    id: "c5",
-    tier: 1,
-    n: 5,
-    first: 72,
-    last: 89,
-    title: t("ui.lessons.fixture.ch.locketAtTheBridge"),
-    body: t("ui.lessons.fixture.ch.5thSummaryChapterContaining18PriorTurns"),
-    nyaa: t("ui.lessons.fixture.ch.bridgesBearTheBestAndBoldestBargains"),
-    outTokens: 455,
-    inTokens: 6850
-  },
-  {
-    id: "g1",
-    tier: 1,
-    n: 6,
-    first: 90,
-    last: 107,
-    ghost: true,
-    title: t("ui.lessons.fixture.ch.rooftopConfessions"),
-    body: t("ui.lessons.fixture.ch.6thSummaryChapterContaining18PriorTurns"),
-    nyaa: t("ui.lessons.fixture.ch.ghostlyGossipGlidesInBeforeTheGlue"),
-    outTokens: 440,
-    inTokens: 7000
-  }
-];
-var ARC1 = {
-  id: "a1",
-  tier: 2,
-  n: 1,
-  first: 0,
-  last: 53,
-  title: t("ui.lessons.fixture.arc1.theMurderAtAshfordManor"),
-  body: t("ui.lessons.fixture.arc1.1stSummaryArcContaining3PriorChapters"),
-  nyaa: t("ui.lessons.fixture.arc1.anArcOfAlibisBoundAndBeautifully"),
-  sources: ["c1", "c2", "c3"],
-  outTokens: 820,
-  inTokens: 1335
-};
-function codexFixtureFiles() {
-  const files = {
-    characters: {
-      entities: [
-        {
-          id: "char:elias",
-          name: t("ui.lessons.fixture.files.elias"),
-          kind: t("ui.lessons.fixture.files.human"),
-          role: t("ui.lessons.fixture.files.theDukeSFormerValetFugitive"),
-          description: t("ui.lessons.fixture.files.hidingInTheTanneryLoft"),
-          traits: [t("ui.lessons.fixture.files.careful"), t("ui.lessons.fixture.files.sentimental"), t("ui.lessons.fixture.files.quickOverRooftops")],
-          goals: [t("ui.lessons.fixture.files.keepTheLocket"), t("ui.lessons.fixture.files.keepMaraOutOfIt")],
-          significance: t("ui.lessons.fixture.files.killedTheDukeOnDay3")
-        },
-        {
-          id: "char:mara",
-          name: t("ui.lessons.fixture.files.mara"),
-          kind: t("ui.lessons.fixture.files.human"),
-          role: t("ui.lessons.fixture.files.seamstressAtAshfordManor"),
-          description: t("ui.lessons.fixture.files.publiclyMourningPrivatelyBargaining"),
-          traits: [t("ui.lessons.fixture.files.observant"), t("ui.lessons.fixture.files.steady")],
-          goals: [t("ui.lessons.fixture.files.leverageOverElias"), t("ui.lessons.fixture.files.leaveTheCity")]
-        },
-        {
-          id: "char:captain",
-          name: t("ui.lessons.fixture.files.theCaptain"),
-          kind: t("ui.lessons.fixture.files.human"),
-          role: t("ui.lessons.fixture.files.leadsTheCityWatch"),
-          description: t("ui.lessons.fixture.files.publiclyBacksTheBanditTheory"),
-          goals: [t("ui.lessons.fixture.files.reopenTheStaffInterviewsQuietly")],
-          locked: true
-        }
-      ]
-    },
-    locations: {
-      entities: [
-        { id: "loc:ashford_manor", name: t("ui.lessons.fixture.files.ashfordManor"), kind: t("ui.lessons.fixture.files.estate"), description: t("ui.lessons.fixture.files.theDukeSSeatSealedByThe") },
-        { id: "loc:the_bridge", name: t("ui.lessons.fixture.files.theBridge"), kind: t("ui.lessons.fixture.files.landmark"), significance: t("ui.lessons.fixture.files.whereEliasAndMaraTradeTruths") }
-      ]
-    },
-    things: {
-      entities: [
-        { id: "thing:silver_locket", name: t("ui.lessons.fixture.files.theSilverLocket"), kind: t("ui.lessons.fixture.files.heirloom"), description: t("ui.lessons.fixture.files.backInEliasSCoat"), significance: t("ui.lessons.fixture.files.tiesEliasToTheStudyOnDay") }
-      ]
-    },
-    relations: {
-      relations: [
-        { type: "pair", a: "char:elias", b: "char:mara", kind: t("ui.lessons.fixture.files.bond"), state: t("ui.lessons.fixture.files.trustsHerWithHisLifeNotHis"), history: [t("ui.lessons.fixture.files.day3SheSawHimFlee"), t("ui.lessons.fixture.files.day14SheRevealedSheKeptThe")] },
-        { type: "pair", a: "char:elias", b: "thing:silver_locket", kind: t("ui.lessons.fixture.files.owns"), state: t("ui.lessons.fixture.files.carriesItEverywhereBoughtItBackTwice") },
-        { type: "pair", a: "char:captain", b: "char:mara", kind: t("ui.lessons.fixture.files.suspects"), state: t("ui.lessons.fixture.files.doubtsHerBanditStoryLacksProof") },
-        { type: "group", kind: t("ui.lessons.fixture.files.pact"), members: ["char:elias", "char:mara"], state: t("ui.lessons.fixture.files.silenceAboutTheMurderUneasySinceThe") }
-      ]
-    },
-    timeline: {
-      events: [
-        { when: t("ui.lessons.fixture.files.day3"), event: t("ui.lessons.fixture.files.theDukeOfAshfordIsKilledIn"), participants: ["char:elias"], where: "loc:ashford_manor", causes: t("ui.lessons.fixture.files.eliasFleesWithTheLocket") },
-        { when: t("ui.lessons.fixture.files.day5"), event: t("ui.lessons.fixture.files.maraTellsTheCaptainSheSawBandits"), participants: ["char:mara", "char:captain"] },
-        { when: t("ui.lessons.fixture.files.day8"), event: t("ui.lessons.fixture.files.thePawnbrokerRaisesHisPriceForSilence"), causes: t("ui.lessons.fixture.files.eliasRunsOutOfMoney") },
-        { when: t("ui.lessons.fixture.files.day11"), event: t("ui.lessons.fixture.files.eliasEscapesTheTannerySearchDropsA"), participants: ["char:elias", "char:captain"] },
-        { when: t("ui.lessons.fixture.files.day14"), event: t("ui.lessons.fixture.files.maraRevealsSheKeptThePawnbrokerS"), participants: ["char:mara", "char:elias"], where: "loc:the_bridge" }
-      ]
-    },
-    threads: {
-      threads: [
-        { name: t("ui.lessons.fixture.files.theDukeSMurder"), status: "open", summary: t("ui.lessons.fixture.files.theCaptainSBanditTheoryIsPublic"), latest: t("ui.lessons.fixture.files.aCrestedGloveIsInTheWatch"), planted: [t("ui.lessons.fixture.files.thePawnbrokerKeptAReceipt")] },
-        { name: t("ui.lessons.fixture.files.leavingTheCity"), status: "stalled", summary: t("ui.lessons.fixture.files.maraWantsOutBeforeTheInterviewsResume") }
-      ],
-      seeds: [t("ui.lessons.fixture.files.unexplainedScarOnTheFerrymanSHand")]
-    },
-    world: {
-      entries: [
-        { topic: t("ui.lessons.fixture.files.theCityWatch"), facts: [t("ui.lessons.fixture.files.answersToTheMagistrateNotTheCrown"), t("ui.lessons.fixture.files.funeralCustomBarsArrestsDuringMourningBells")] },
-        { topic: t("ui.lessons.fixture.files.mourningCustoms"), facts: [t("ui.lessons.fixture.files.halfBlackWornForAWeekBy")] }
-      ]
-    },
-    knowledge: {
-      items: [
-        {
-          fact: t("ui.lessons.fixture.files.eliasKilledTheDuke"),
-          knownBy: ["char:mara"],
-          hiddenFrom: ["char:captain"],
-          falseBeliefs: [{ who: "char:captain", believes: t("ui.lessons.fixture.files.banditsDidIt") }]
-        },
-        {
-          fact: t("ui.lessons.fixture.files.maraKeepsThePawnbrokerSReceiptSewn"),
-          knownBy: ["char:mara"],
-          hiddenFrom: ["char:elias", "char:captain"],
-          note: t("ui.lessons.fixture.files.herLeverageIfEliasRunsAlone")
-        }
-      ]
-    }
-  };
-  const out = {};
-  for (const [k, v] of Object.entries(files))
-    out[k] = JSON.stringify(v, null, 2);
-  return out;
-}
-var CODEX_FILE_TOKENS = {
-  characters: 240,
-  locations: 80,
-  things: 60,
-  relations: 170,
-  timeline: 160,
-  threads: 120,
-  world: 70,
-  knowledge: 110
-};
-function coverageFor(stubs, profileLag, profileWindow) {
-  let covered = 0;
-  let uncoveredTokens = 0;
-  for (const m of stubs) {
-    if (m.covered)
-      covered++;
-    else
-      uncoveredTokens += m.approxTokens;
-  }
-  const uncovered = stubs.length - covered;
-  return {
-    totalMessages: stubs.length,
-    coveredMessages: covered,
-    uncoveredMessages: uncovered,
-    approxUncoveredTokens: uncoveredTokens,
-    lagSatisfied: uncovered >= profileLag,
-    windowAvailable: uncovered - profileLag >= profileWindow
-  };
-}
-function applyCoverage(stubs, entries, hide) {
-  for (const e of entries) {
-    if (e.isGhost || !e.active)
-      continue;
-    for (const id of e.meta.msgIds) {
-      const idx = Number(id.slice(1)) - 1;
-      const m = stubs[idx];
-      if (!m)
-        continue;
-      m.covered = true;
-      m.coveredByEntryId = e.entryId;
-      m.hidden = hide;
-    }
-  }
-}
-function booksLessons() {
-  return {
-    version: 1,
-    freshInstall: false,
-    booksSealSkipped: false,
-    codexSealSkipped: false,
-    books: { ...emptyLessonCourse(), status: "in_progress" },
-    codex: emptyLessonCourse()
-  };
-}
-var VARIANTS = {
-  filing: { total: 160, chapters: [CH[0], CH[1]] },
-  "filing-after": { total: 160, chapters: [CH[0], CH[1], CH[2]] },
-  pills: { total: 104, chapters: [CH[0], CH[1], CH[2]] },
-  desk: { total: 165, chapters: [CH[0], CH[1], CH[2], CH[3], CH[4]], arcs: [ARC1], ghost: true, busy: true, failure: true },
-  shelf: { total: 165, chapters: [CH[0], CH[1], CH[2], CH[3], CH[4]], arcs: [ARC1], ghost: true },
-  compose: { total: 140, chapters: [CH[0], CH[1]], excluded: [100, 101, 102] },
-  continuity: { total: 140, chapters: [CH[0], CH[1]], roots: true },
-  tuning: { total: 140, chapters: [CH[0], CH[1]] },
-  codex: { total: 165, chapters: [CH[0], CH[1], CH[2], CH[3], CH[4]], arcs: [ARC1], codex: true },
-  "codex-noinject": {
-    total: 165,
-    chapters: [CH[0], CH[1], CH[2], CH[3], CH[4]],
-    arcs: [ARC1],
-    codex: true,
-    codexFileStates: { relations: "noInject" }
-  },
-  "codex-stale": {
-    total: 165,
-    chapters: [CH[0], CH[1], CH[2], CH[3], CH[4]],
-    arcs: [ARC1],
-    codex: true,
-    codexFileStates: { relations: "frozen" },
-    codexStale: ["relations"]
-  }
-};
-var FIXTURE_VARIANTS = Object.keys(VARIANTS);
-function buildFixture(variant) {
-  const spec = VARIANTS[variant] ?? VARIANTS["filing"];
-  const profile = makeDefaultProfile("default", t("ui.lessons.fixture.profile.default"));
-  profile.codexEnabled = !!spec.codex;
-  const stubs = makeMessages(spec.total);
-  for (const idx of spec.excluded ?? []) {
-    const m = stubs[idx];
-    if (m)
-      m.excluded = true;
-  }
-  const superseded = new Set((spec.arcs ?? []).flatMap((a) => a.sources ?? []));
-  const chapters = spec.chapters.map((c) => makeView({ ...c, superseded: superseded.has(c.id) }));
-  if (spec.ghost)
-    chapters.push(makeView(CH[5]));
-  const arcs = (spec.arcs ?? []).map((a) => makeView(a));
-  for (const a of arcs)
-    a.sourceChapterEntryIds = (spec.arcs ?? []).find((s) => s.id === a.entryId)?.sources ?? [];
-  applyCoverage(stubs, [...arcs, ...chapters], profile.hideCoveredMessages);
-  const coverage = coverageFor(stubs, profile.lagValue, profile.windowValue);
-  const headroom = Math.max(0, coverage.uncoveredMessages - profile.lagValue);
-  const lessons = spec.codex ? unlockedLessons() : booksLessons();
-  return {
-    activeChatId: FIXTURE_CHAT_ID,
-    activeChatName: t("ui.lessons.fixture.buildFixture.theAshfordCase"),
-    activeCharacterId: "lesson_char",
-    activeCharacterName: t("ui.lessons.fixture.buildFixture.elias"),
-    settings: { ...DEFAULT_SETTINGS, profiles: [profile], activeProfileId: "default" },
-    activeProfile: profile,
-    chapters,
-    arcs,
-    higherBooks: [],
-    volumes: [],
-    bookId: "book_lesson",
-    bookName: t("ui.lessons.fixture.buildFixture.lumiBooksTheAshfordCase"),
-    connections: [
-      { id: FIXTURE_CONN, name: t("ui.lessons.fixture.buildFixture.storyteller"), provider: "example", model: FIXTURE_MODEL, isDefault: true, hasApiKey: true }
-    ],
-    resolvedSidecarConnectionId: FIXTURE_CONN,
-    coverage,
-    busy: spec.busy ? [{ kind: "chapter", chatId: FIXTURE_CHAT_ID, label: t("ui.lessons.fixture.buildFixture.memoriaIsWritingAChapter13kt"), startedAt: Date.now() - 24000 }] : [],
-    lastFailure: spec.failure ? { kind: "chapter", message: t("ui.lessons.fixture.buildFixture.noTokenWithin60sTheProviderMay"), retriedTimes: 4, at: Date.now() - 90000 } : null,
-    messages: stubs,
-    chapterPresets: BUILTIN_CHAPTER_PRESETS,
-    arcPresets: BUILTIN_ARC_PRESETS,
-    volumePresets: BUILTIN_VOLUME_PRESETS,
-    codexPresets: BUILTIN_CODEX_PRESETS,
-    customPresets: [],
-    pendingPreviews: [],
-    backlogChapters: Math.floor(headroom / Math.max(1, profile.windowValue)),
-    backlogArcs: 0,
-    rootOrigin: null,
-    rootOriginName: null,
-    rootEntryCount: 0,
-    availableRoots: spec.roots ? [{ chatId: `${LESSON_CHAT_PREFIX}vol1`, chatName: t("ui.lessons.fixture.buildFixture.theAshfordCaseVol1"), entryCount: 5 }] : [],
-    codexExists: !!spec.codex,
-    codexBacklog: spec.codex ? 4 : 0,
-    codexBacklogPasses: spec.codex ? 1 : 0,
-    codexLastRunAt: spec.codex ? Date.now() - 11 * 60000 : null,
-    codexUndoAt: null,
-    codexUndoReason: null,
-    codexSources: [],
-    codexRootOrigin: null,
-    codexRootOriginName: null,
-    codexTokensApproximate: true,
-    codexTokensError: null,
-    codexInjectedTokens: spec.codex ? 940 : 0,
-    lumiCacheAvailable: false,
-    codexFileStates: spec.codexFileStates ?? {},
-    codexStaleFiles: spec.codexStale ?? [],
-    codexRefreshPending: [],
-    codexFileTokens: spec.codex ? { ...CODEX_FILE_TOKENS } : {},
-    codexRevision: 0,
-    lessons
-  };
-}
-function applyFiledChapter(state) {
-  if (state.chapters.some((c) => c.entryId === "c3"))
-    return;
-  const spec = CH[2];
-  const view = makeView(spec);
-  state.chapters.push(view);
-  applyCoverage(state.messages, [view], state.activeProfile.hideCoveredMessages);
-  const cov = coverageFor(state.messages, state.activeProfile.lagValue, state.activeProfile.windowValue);
-  state.coverage = cov;
-  const headroom = Math.max(0, cov.uncoveredMessages - state.activeProfile.lagValue);
-  state.backlogChapters = Math.floor(headroom / Math.max(1, state.activeProfile.windowValue));
-}
-var FIXTURE_BUSY_FILING = {
-  kind: "chapter",
-  chatId: FIXTURE_CHAT_ID,
-  label: t("ui.lessons.fixture.fixtureBusyFiling.memoriaIsFilingAChapter2s"),
-  startedAt: 0
-};
 
 // src/ui/tab-meta.ts
 var APP_TABS = [
@@ -20550,1590 +16450,6 @@ var APP_TABS = [
     icon: `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l1.8 5.2L19 10l-5.2 1.8L12 17l-1.8-5.2L5 10l5.2-1.8z"/><path d="M19 16l0.9 2.1L22 19l-2.1 0.9L19 22l-0.9-2.1L16 19l2.1-0.9z"/></svg>`
   }
 ];
-
-// src/ui/lessons/diploma.ts
-var GRADE_REMARK = {
-  gilded: t("ui.lessons.diploma.gradeRemark.notAPageOutOfPlaceMy"),
-  silver: t("ui.lessons.diploma.gradeRemark.nearlyFlawlessFilingTheShelfApproves"),
-  bronze: t("ui.lessons.diploma.gradeRemark.aSolidApprenticeshipTheStacksWillTeach"),
-  apprentice: t("ui.lessons.diploma.gradeRemark.theLibraryForgivesRetakeASectionWhenever")
-};
-function renderRegister(host, defaultName, onSign) {
-  host.replaceChildren();
-  const card = document.createElement("div");
-  card.className = "lmb-register";
-  const title = document.createElement("div");
-  title.className = "lmb-seal-title";
-  title.textContent = t("ui.lessons.diploma.renderRegister.signTheRegister");
-  const hint = document.createElement("div");
-  hint.className = "lmb-seal-pitch";
-  hint.textContent = t("ui.lessons.diploma.renderRegister.theNameGoesOnYourDiploma");
-  const input = textInput({ value: defaultName, placeholder: t("ui.lessons.diploma.input.reader"), autoFocus: true });
-  input.maxLength = 40;
-  const row = document.createElement("div");
-  row.className = "lmb-seal-actions";
-  const sign = makeButton(t("ui.lessons.diploma.sign.sign"), () => onSign(input.value.trim() || t("ui.lessons.diploma.sign.reader")), { primary: true });
-  input.addEventListener("keydown", (e) => {
-    if (e.key === "Enter")
-      sign.click();
-  });
-  row.appendChild(sign);
-  card.append(title, hint, input, row);
-  host.appendChild(card);
-}
-function renderDiploma(host, data, actions) {
-  host.replaceChildren();
-  const wrap = document.createElement("div");
-  wrap.className = "lmb-diploma";
-  const frame = document.createElement("div");
-  frame.className = "lmb-diploma-frame";
-  const arch = document.createElement("div");
-  arch.className = "lmb-diploma-arch";
-  arch.textContent = t("ui.lessons.diploma.renderDiploma.lumibooksAcademy");
-  const course = document.createElement("div");
-  course.className = "lmb-diploma-course";
-  course.textContent = data.courseTitle;
-  const grant = document.createElement("div");
-  grant.className = "lmb-diploma-grant";
-  grant.textContent = t("ui.lessons.diploma.renderDiploma.certifiesThat");
-  const name = document.createElement("div");
-  name.className = "lmb-diploma-name";
-  name.textContent = data.name;
-  const line = document.createElement("div");
-  line.className = "lmb-diploma-line";
-  line.textContent = t("ui.lessons.diploma.renderDiploma.hasReadTheStacksAndUnderstoodThem");
-  const stamp = document.createElement("div");
-  stamp.className = `lmb-diploma-stamp lmb-grade-${data.grade}`;
-  stamp.textContent = LESSON_GRADE_LABEL[data.grade];
-  const score = document.createElement("div");
-  score.className = "lmb-diploma-score";
-  const gold = data.total - data.wrong;
-  score.textContent = t("ui.lessons.diploma.renderDiploma.ofGoldStamps", { gold, total: data.total, toLocaleDateString: new Date(data.completedAt).toLocaleDateString() });
-  const sealRow = document.createElement("div");
-  sealRow.className = "lmb-diploma-seal";
-  sealRow.appendChild(memoriaSprite(48));
-  const remark = document.createElement("div");
-  remark.className = "lmb-diploma-remark";
-  remark.textContent = GRADE_REMARK[data.grade];
-  sealRow.appendChild(remark);
-  frame.append(arch, course, grant, name, line, stamp, score, sealRow);
-  wrap.appendChild(frame);
-  const btnRow = document.createElement("div");
-  btnRow.className = "lmb-seal-actions";
-  btnRow.appendChild(makeButton(t("ui.lessons.diploma.renderDiploma.saveAsImage"), () => void downloadDiploma(data), { small: true }));
-  for (const a of actions) {
-    btnRow.appendChild(makeButton(a.label, a.onClick, { small: true, primary: a.primary }));
-  }
-  wrap.appendChild(btnRow);
-  host.appendChild(wrap);
-  if (!window.matchMedia(t("ui.lessons.diploma.renderDiploma.prefersReducedMotionReduce")).matches) {
-    wrap.appendChild(makeConfetti());
-  }
-}
-function makeConfetti() {
-  const layer = document.createElement("div");
-  layer.className = "lmb-confetti";
-  layer.setAttribute("aria-hidden", "true");
-  for (let i = 0;i < 36; i++) {
-    const d = document.createElement("span");
-    d.textContent = t("ui.lessons.diploma.makeConfetti.value");
-    d.style.left = `${i * 137 % 100}%`;
-    d.style.animationDelay = `${i % 12 * 90}ms`;
-    d.style.fontSize = `${8 + i % 4 * 3}px`;
-    layer.appendChild(d);
-  }
-  setTimeout(() => layer.remove(), 3200);
-  return layer;
-}
-async function downloadDiploma(data) {
-  const W = 900;
-  const H = 640;
-  const canvas = document.createElement("canvas");
-  const dpr = Math.min(2, window.devicePixelRatio || 1);
-  canvas.width = W * dpr;
-  canvas.height = H * dpr;
-  const g = canvas.getContext("2d");
-  if (!g)
-    return;
-  g.scale(dpr, dpr);
-  try {
-    await Promise.all([
-      document.fonts.load('20px "Marcellus"'),
-      document.fonts.load('42px "Marcellus"')
-    ]);
-  } catch {}
-  const display = (px) => `${px}px "Marcellus", "Palatino Linotype", Georgia, serif`;
-  g.fillStyle = "#181422";
-  g.fillRect(0, 0, W, H);
-  g.strokeStyle = "rgba(201, 168, 106, 0.9)";
-  g.lineWidth = 3;
-  g.strokeRect(24, 24, W - 48, H - 48);
-  g.lineWidth = 1;
-  g.strokeStyle = "rgba(201, 168, 106, 0.5)";
-  g.strokeRect(34, 34, W - 68, H - 68);
-  for (const [x, y] of [[24, 24], [W - 24, 24], [24, H - 24], [W - 24, H - 24]]) {
-    g.save();
-    g.translate(x, y);
-    g.rotate(Math.PI / 4);
-    g.fillStyle = "rgba(201, 168, 106, 0.9)";
-    g.fillRect(-5, -5, 10, 10);
-    g.restore();
-  }
-  g.textAlign = "center";
-  g.fillStyle = "#c9a86a";
-  g.font = display(24);
-  g.fillText(t("ui.lessons.diploma.downloadDiploma.lUMIBOO"), W / 2, 96);
-  g.fillStyle = "rgba(255,255,255,0.85)";
-  g.font = display(20);
-  g.fillText(data.courseTitle, W / 2, 140);
-  g.fillStyle = "rgba(255,255,255,0.55)";
-  g.font = "15px Georgia, serif";
-  g.fillText(t("ui.lessons.diploma.downloadDiploma.certifiesThat"), W / 2, 190);
-  g.fillStyle = "#e8ddc0";
-  g.font = display(44);
-  g.fillText(data.name, W / 2, 246);
-  g.fillStyle = "rgba(255,255,255,0.55)";
-  g.font = "15px Georgia, serif";
-  g.fillText(t("ui.lessons.diploma.downloadDiploma.hasReadTheStacksAndUnderstoodThem"), W / 2, 284);
-  const gold = data.total - data.wrong;
-  g.fillStyle = "rgba(255,255,255,0.7)";
-  g.font = "14px Georgia, serif";
-  g.fillText(t("ui.lessons.diploma.downloadDiploma.ofGoldStamps", { gold, total: data.total, toLocaleDateString: new Date(data.completedAt).toLocaleDateString() }), W / 2, 330);
-  g.save();
-  g.translate(W / 2 + 250, 420);
-  g.rotate(-0.14);
-  g.strokeStyle = "#c9a86a";
-  g.lineWidth = 3;
-  g.strokeRect(-90, -34, 180, 68);
-  g.fillStyle = "#c9a86a";
-  g.font = display(30);
-  g.fillText(LESSON_GRADE_LABEL[data.grade].toUpperCase(), 0, 10);
-  g.restore();
-  await new Promise((resolve) => {
-    const img = new Image;
-    img.onload = () => {
-      g.save();
-      g.beginPath();
-      g.arc(W / 2 - 220, 430, 56, 0, Math.PI * 2);
-      g.clip();
-      g.drawImage(img, W / 2 - 276, 374, 112, 112);
-      g.restore();
-      g.strokeStyle = "rgba(201, 168, 106, 0.8)";
-      g.lineWidth = 2;
-      g.beginPath();
-      g.arc(W / 2 - 220, 430, 57, 0, Math.PI * 2);
-      g.stroke();
-      resolve();
-    };
-    img.onerror = () => resolve();
-    img.src = MEMORIA_AVATAR;
-  });
-  g.textAlign = "center";
-  g.fillStyle = "rgba(255,255,255,0.6)";
-  g.font = "italic 14px Georgia, serif";
-  g.fillText(GRADE_REMARK[data.grade], W / 2, 560);
-  g.fillStyle = "rgba(201, 168, 106, 0.8)";
-  g.font = display(13);
-  g.fillText(t("ui.lessons.diploma.downloadDiploma.memoriaLibrarian"), W / 2, 588);
-  const a = document.createElement("a");
-  a.download = `lumibooks-diploma-${data.courseTitle.toLowerCase().replace(/[^a-z0-9]+/g, "-")}.png`;
-  a.href = canvas.toDataURL("image/png");
-  a.click();
-}
-
-// src/ui/lessons/diagrams.ts
-function renderDiagram(host, kind) {
-  host.replaceChildren();
-  const wrap = document.createElement("div");
-  wrap.className = "lmb-lesson-diagram";
-  host.appendChild(wrap);
-  switch (kind) {
-    case "rot":
-      diagramRot(wrap);
-      break;
-    case "fold":
-      diagramFold(wrap);
-      break;
-    case "unfold":
-      diagramUnfold(wrap);
-      break;
-    case "fade":
-      diagramFade(wrap);
-      break;
-  }
-}
-function el(cls, text) {
-  const d = document.createElement("div");
-  d.className = cls;
-  if (text !== undefined)
-    d.textContent = text;
-  return d;
-}
-function bar(kind, width, label) {
-  const b = el(`lmb-dg-bar ${kind}`);
-  b.style.width = `${width}%`;
-  if (label) {
-    const tag = el("lmb-dg-tag", label);
-    b.appendChild(tag);
-  }
-  return b;
-}
-function loop(anchor, phases, total) {
-  let timers = [];
-  const cycle = () => {
-    if (!anchor.isConnected) {
-      for (const t of timers)
-        clearTimeout(t);
-      return;
-    }
-    timers = phases.map((p) => setTimeout(() => {
-      if (anchor.isConnected)
-        p.run();
-    }, p.at));
-    timers.push(setTimeout(cycle, total));
-  };
-  cycle();
-}
-var MSG_WIDTHS = [46, 72, 38, 66, 52, 74, 42, 68, 56, 70, 44, 64];
-function diagramRot(wrap) {
-  wrap.appendChild(el("lmb-dg-label", t("ui.lessons.diagrams.diagramRot.theContextWindow")));
-  const win = el("lmb-dg-window");
-  const col = el("lmb-dg-col bottom");
-  win.appendChild(col);
-  wrap.appendChild(win);
-  const caption = el("lmb-dg-caption", t("ui.lessons.diagrams.caption.newTurnsPushInTheOldestGet"));
-  wrap.appendChild(caption);
-  const MAX = 9;
-  let n = 0;
-  for (let i = 0;i < MAX - 2; i++)
-    col.appendChild(bar("msg", MSG_WIDTHS[n++ % MSG_WIDTHS.length]));
-  const timer = setInterval(() => {
-    if (!col.isConnected) {
-      clearInterval(timer);
-      return;
-    }
-    const fresh = bar("msg", MSG_WIDTHS[n++ % MSG_WIDTHS.length]);
-    fresh.classList.add("in");
-    col.appendChild(fresh);
-    requestAnimationFrame(() => fresh.classList.remove("in"));
-    while (col.childElementCount > MAX) {
-      const oldest = col.firstElementChild;
-      if (!oldest)
-        break;
-      if (oldest.classList.contains("clipped")) {
-        oldest.remove();
-      } else {
-        oldest.classList.add("clipped");
-        break;
-      }
-    }
-  }, 1000);
-}
-function paintFold(col, caption, state) {
-  col.replaceChildren();
-  for (const [i, r] of state.rows.entries()) {
-    const b = bar(r.kind, r.kind === "msg" ? MSG_WIDTHS[i % MSG_WIDTHS.length] : r.kind === "chapter" ? 82 : 90, r.label);
-    b.classList.add("in");
-    col.appendChild(b);
-    requestAnimationFrame(() => b.classList.remove("in"));
-  }
-  caption.textContent = state.caption;
-}
-function diagramFold(wrap) {
-  wrap.appendChild(el("lmb-dg-label", t("ui.lessons.diagrams.diagramFold.yourChatHistory")));
-  const win = el("lmb-dg-window tall");
-  const col = el("lmb-dg-col");
-  win.appendChild(col);
-  wrap.appendChild(win);
-  const caption = el("lmb-dg-caption", "");
-  wrap.appendChild(caption);
-  const msgs = (k) => Array.from({ length: k }, () => ({ kind: "msg" }));
-  const states = [
-    { rows: [...msgs(9)], caption: t("ui.lessons.diagrams.states.oldMessagesPileUp") },
-    { rows: [{ kind: "chapter", label: t("ui.lessons.diagrams.states.ch1") }, ...msgs(6)], caption: t("ui.lessons.diagrams.states.theOldestFoldIntoAChapterIn") },
-    { rows: [{ kind: "chapter", label: t("ui.lessons.diagrams.states.ch1") }, { kind: "chapter", label: t("ui.lessons.diagrams.states.ch2") }, ...msgs(3)], caption: t("ui.lessons.diagrams.states.thenTheNextWindowFolds") },
-    { rows: [{ kind: "arc", label: t("ui.lessons.diagrams.states.arc1") }, ...msgs(3)], caption: t("ui.lessons.diagrams.states.andChaptersBindIntoASingleArc") }
-  ];
-  paintFold(col, caption, states[0]);
-  loop(wrap, [
-    { at: 2000, run: () => paintFold(col, caption, states[1]) },
-    { at: 4000, run: () => paintFold(col, caption, states[2]) },
-    { at: 6000, run: () => paintFold(col, caption, states[3]) },
-    { at: 8500, run: () => paintFold(col, caption, states[0]) }
-  ], 10500);
-}
-function diagramUnfold(wrap) {
-  wrap.appendChild(el("lmb-dg-label", t("ui.lessons.diagrams.diagramUnfold.theShelf")));
-  const win = el("lmb-dg-window");
-  const col = el("lmb-dg-col");
-  win.appendChild(col);
-  wrap.appendChild(win);
-  const caption = el("lmb-dg-caption", "");
-  wrap.appendChild(caption);
-  const filed = {
-    rows: [{ kind: "chapter", label: t("ui.lessons.diagrams.filed.ch3") }],
-    caption: t("ui.lessons.diagrams.filed.aChapterCoversMessages3754They")
-  };
-  const deleted = {
-    rows: [{ kind: "msg" }, { kind: "msg" }, { kind: "msg" }, { kind: "msg" }],
-    caption: t("ui.lessons.diagrams.deleted.deleteItAndTheMessagesComeRight")
-  };
-  paintFold(col, caption, filed);
-  loop(wrap, [
-    { at: 2400, run: () => paintFold(col, caption, deleted) },
-    { at: 5400, run: () => paintFold(col, caption, filed) }
-  ], 7800);
-}
-var FADE_CHIPS = [
-  t("ui.lessons.diagrams.fadeChips.eliasMaraLovesHerHidesIt"),
-  t("ui.lessons.diagrams.fadeChips.captainWronglyBelievesBandits"),
-  t("ui.lessons.diagrams.fadeChips.day12SheSawTheFall"),
-  t("ui.lessons.diagrams.fadeChips.openThreadTheReceipt")
-];
-function diagramFade(wrap) {
-  wrap.appendChild(el("lmb-dg-label", t("ui.lessons.diagrams.diagramFade.oneSummaryCompressedAgainAndAgain")));
-  const tier = el("lmb-dg-tier", t("ui.lessons.diagrams.tier.chapter"));
-  wrap.appendChild(tier);
-  const card = el("lmb-dg-card");
-  for (const w of [88, 74, 81]) {
-    const line = el("lmb-dg-line");
-    line.style.width = `${w}%`;
-    card.appendChild(line);
-  }
-  wrap.appendChild(card);
-  const chips = el("lmb-dg-chips");
-  const chipEls = FADE_CHIPS.map((c) => {
-    const chip = el("lmb-dg-chip", `◆ ${c}`);
-    chips.appendChild(chip);
-    return chip;
-  });
-  wrap.appendChild(chips);
-  const caption = el("lmb-dg-caption", t("ui.lessons.diagrams.caption.thePlotSurvivesTheStructuredFactsThin"));
-  wrap.appendChild(caption);
-  const reset = () => {
-    tier.textContent = t("ui.lessons.diagrams.reset.chapter");
-    tier.classList.remove("hot");
-    chips.classList.remove("kept");
-    for (const c of chipEls)
-      c.classList.remove("gone");
-    caption.textContent = t("ui.lessons.diagrams.reset.thePlotSurvivesTheStructuredFactsThin");
-  };
-  loop(wrap, [
-    { at: 1800, run: () => {
-      tier.textContent = t("ui.lessons.diagrams.diagramFade.arc");
-      chipEls[0].classList.add("gone");
-    } },
-    { at: 3400, run: () => {
-      chipEls[2].classList.add("gone");
-    } },
-    { at: 5000, run: () => {
-      tier.textContent = t("ui.lessons.diagrams.diagramFade.volume");
-      chipEls[1].classList.add("gone");
-      chipEls[3].classList.add("gone");
-    } },
-    {
-      at: 6600,
-      run: () => {
-        tier.textContent = t("ui.lessons.diagrams.diagramFade.withACodex");
-        tier.classList.add("hot");
-        chips.classList.add("kept");
-        for (const c of chipEls)
-          c.classList.remove("gone");
-        caption.textContent = t("ui.lessons.diagrams.diagramFade.theCodexTracksThemExplicitlyOutsideThe");
-      }
-    },
-    { at: 9600, run: reset }
-  ], 10400);
-}
-
-// src/ui/lessons/engine.ts
-var EXAM_SIZE = 10;
-var EXAM_PASS_MAX_WRONG = 1;
-function createLessonEngine(deps) {
-  let active = null;
-  let host = null;
-  let stage = null;
-  let demoWrap = null;
-  let demoStrip = null;
-  let demoInner = null;
-  let overlay = [];
-  let ring = null;
-  let hintRing = null;
-  let spotTag = null;
-  let sheetBody = null;
-  let railEl = null;
-  let headLabel = null;
-  let resizeObs = null;
-  let paneObs = null;
-  let patchTimer = null;
-  let anchorRaf = 0;
-  let lastSpotAnchor = null;
-  function courseDef(key) {
-    return key === "books" ? COURSE_BOOKS : COURSE_CODEX;
-  }
-  function currentStep() {
-    if (!active)
-      return null;
-    if (active.mode === "exam" && active.phase === "steps") {
-      return active.examSet[active.examIdx] ?? null;
-    }
-    if (active.phase === "steps")
-      return active.main[active.sIdx]?.steps[active.tIdx] ?? null;
-    if (active.phase === "finale")
-      return active.finale?.steps[active.fIdx] ?? null;
-    return null;
-  }
-  function schedulePatch() {
-    if (!active || active.viewOnly || active.mode === "exam" || active.phase !== "steps")
-      return;
-    if (patchTimer)
-      clearTimeout(patchTimer);
-    patchTimer = setTimeout(flushPatch, 400);
-  }
-  function flushPatch() {
-    if (patchTimer) {
-      clearTimeout(patchTimer);
-      patchTimer = null;
-    }
-    if (!active || active.viewOnly || active.mode === "exam" || active.phase !== "steps")
-      return;
-    const saved = deps.getState()?.lessons?.[active.key];
-    const patch = {
-      ...saved?.status === "done" ? {} : { status: "in_progress" },
-      section: active.sIdx,
-      step: active.tIdx,
-      answers: { ...active.answers },
-      startedAt: saved?.startedAt ?? Date.now()
-    };
-    deps.send({ type: "lesson_patch", course: active.key, patch });
-    deps.applyLessons(active.key, patch);
-  }
-  function deepestPresent(path) {
-    for (let i = path.length - 1;i >= 0; i--) {
-      const a = path[i];
-      if (demoWrap?.querySelector(`[data-lesson="${a}"]`))
-        return a;
-    }
-    return path[0];
-  }
-  function anchorFor(step) {
-    if (!step)
-      return;
-    if (step.kind === "nav") {
-      if (active?.doPhase === "done")
-        return;
-      return deepestPresent(step.path);
-    }
-    if (step.kind === "do") {
-      if (active?.doPhase === "done")
-        return step.doneAnchor ?? step.anchor;
-      if (step.path)
-        return deepestPresent(step.path) ?? step.anchor;
-      return step.anchor;
-    }
-    return step.anchor;
-  }
-  function navArrived(step) {
-    return !!demoWrap?.querySelector(`[data-lesson="${step.arrive}"]`);
-  }
-  function checkNavArrival(step, fromClick) {
-    if (!active || active.doPhase !== "idle")
-      return;
-    if (!navArrived(step))
-      return;
-    active.doPhase = "done";
-    demoWrap?.classList.remove("lmb-demo-funnel");
-    hideSpotlight();
-    renderSheet(step);
-    if (fromClick) {
-      setTimeout(() => {
-        if (active && currentStep() === step)
-          advance();
-      }, 350);
-    }
-  }
-  function shuffled(q) {
-    let seed = 0;
-    for (let i = 0;i < q.id.length; i++)
-      seed = seed * 31 + q.id.charCodeAt(i) >>> 0;
-    const arr = q.options.map((o) => ({ text: o.text, correct: !!o.correct }));
-    for (let i = arr.length - 1;i > 0; i--) {
-      seed = seed * 1103515245 + 12345 >>> 0;
-      const j = seed % (i + 1);
-      const tmp = arr[i];
-      arr[i] = arr[j];
-      arr[j] = tmp;
-    }
-    return arr;
-  }
-  function isActive() {
-    return active !== null;
-  }
-  function start(courseKey, opts) {
-    const course = courseDef(courseKey);
-    const main = course.sections.filter((s) => s.id !== "finale");
-    const finale = course.sections.find((s) => s.id === "finale") ?? null;
-    const saved = deps.getState()?.lessons?.[courseKey];
-    const base = {
-      key: courseKey,
-      course,
-      mode: opts?.mode === "exam" ? "exam" : "lesson",
-      main,
-      finale,
-      sIdx: 0,
-      tIdx: 0,
-      fIdx: 0,
-      phase: "steps",
-      answers: { ...saved?.answers ?? {} },
-      fixture: null,
-      fixtureStep: null,
-      codexFiles: codexFixtureFiles(),
-      doPhase: "idle",
-      prepFor: null,
-      demoTab: null,
-      navTab: null,
-      examSet: [],
-      examIdx: 0,
-      signedName: saved?.signedName ?? null,
-      wrong: saved?.lastWrong ?? 0,
-      grade: saved?.grade ?? "apprentice",
-      total: scoredQuestions(course).length,
-      completedAt: saved?.completedAt ?? Date.now(),
-      viewOnly: false
-    };
-    if (opts?.mode === "diploma") {
-      base.viewOnly = true;
-      base.phase = "diploma";
-    } else if (opts?.mode === "exam") {
-      const pool = scoredQuestions(course);
-      const picked = [];
-      const used = new Set;
-      while (picked.length < Math.min(EXAM_SIZE, pool.length)) {
-        const i = Math.floor(Math.random() * pool.length);
-        if (used.has(i))
-          continue;
-        used.add(i);
-        picked.push(pool[i]);
-      }
-      base.examSet = picked;
-      base.answers = {};
-    } else {
-      if (opts?.fresh)
-        base.answers = {};
-      if (typeof opts?.section === "number") {
-        base.sIdx = Math.min(Math.max(0, opts.section), main.length - 1);
-        for (const id of allQuestionIds(course, base.sIdx))
-          delete base.answers[id];
-      } else if (saved?.status === "in_progress") {
-        if (saved.section >= main.length) {
-          base.phase = "register";
-        } else {
-          base.sIdx = saved.section;
-          base.tIdx = Math.min(saved.step, (main[saved.section]?.steps.length ?? 1) - 1);
-        }
-      }
-    }
-    active = base;
-    schedulePatch();
-    deps.onModeChange();
-  }
-  function exit() {
-    flushPatch();
-    if (patchTimer)
-      clearTimeout(patchTimer);
-    resizeObs?.disconnect();
-    resizeObs = null;
-    paneObs?.disconnect();
-    paneObs = null;
-    active = null;
-    stage = null;
-    demoWrap = null;
-    demoStrip = null;
-    demoInner = null;
-    sheetBody = null;
-    railEl = null;
-    headLabel = null;
-    overlay = [];
-    ring = null;
-    hintRing = null;
-    resetHomeTabLocal();
-    resetBooksTabLocal();
-    resetCodexTabLocal();
-    resetTuningTabLocal();
-    setSamplerView("main");
-    setPromptsCategory("chapter");
-    deps.onModeChange();
-  }
-  function mount(target) {
-    if (!active)
-      return;
-    if (stage && stage.isConnected && host === target)
-      return;
-    host = target;
-    buildStage();
-    renderStep();
-  }
-  function onHostState() {
-    if (!active || !stage)
-      return;
-    const step = currentStep();
-    if (step && step.real) {
-      renderDemoFor(step);
-      scheduleAnchor(anchorFor(step));
-      if (step.kind === "nav")
-        checkNavArrival(step, true);
-    }
-  }
-  function buildStage() {
-    if (!host || !active)
-      return;
-    host.replaceChildren();
-    stage = document.createElement("div");
-    stage.className = "lmb-lesson-stage";
-    stage.setAttribute("role", "dialog");
-    stage.setAttribute("aria-label", active.course.title);
-    const head = document.createElement("div");
-    head.className = "lmb-lesson-head";
-    const title = document.createElement("span");
-    title.className = "lmb-lesson-title";
-    title.textContent = active.mode === "exam" ? t("ui.lessons.engine.buildStage.exam", { title: active.course.title }) : active.course.title;
-    headLabel = document.createElement("span");
-    headLabel.className = "lmb-lesson-headlabel";
-    const close = document.createElement("button");
-    close.type = "button";
-    close.className = "lmb-lesson-close";
-    close.textContent = t("ui.lessons.engine.buildStage.value");
-    close.title = active.mode === "exam" ? t("ui.lessons.engine.buildStage.leaveTheExamAnUnfinishedExamIs") : deps.getState()?.lessons?.[active.key]?.status === "done" ? t("ui.lessons.engine.buildStage.leaveAnytimeYourDiplomaAndPreviousGrade") : t("ui.lessons.engine.buildStage.leaveTheLessonProgressIsSaved");
-    close.setAttribute("aria-label", t("ui.lessons.engine.buildStage.leaveTheLesson"));
-    close.addEventListener("click", exit);
-    head.append(title, headLabel, close);
-    railEl = document.createElement("div");
-    railEl.className = "lmb-lesson-rail";
-    demoWrap = document.createElement("div");
-    demoWrap.className = "lmb-lesson-demo";
-    demoStrip = document.createElement("div");
-    demoStrip.className = "lmb-lesson-demostrip";
-    demoStrip.style.display = "none";
-    demoWrap.appendChild(demoStrip);
-    demoInner = document.createElement("div");
-    demoInner.className = "lmb-lesson-demo-inner";
-    demoWrap.appendChild(demoInner);
-    for (let i = 0;i < 4; i++) {
-      const p = document.createElement("div");
-      p.className = "lmb-spot-panel";
-      p.style.display = "none";
-      demoWrap.appendChild(p);
-      overlay.push(p);
-    }
-    ring = document.createElement("div");
-    ring.className = "lmb-spot-ring";
-    ring.style.display = "none";
-    demoWrap.appendChild(ring);
-    hintRing = document.createElement("div");
-    hintRing.className = "lmb-spot-hint";
-    hintRing.style.display = "none";
-    demoWrap.appendChild(hintRing);
-    spotTag = document.createElement("div");
-    spotTag.className = "lmb-spot-tag";
-    spotTag.style.display = "none";
-    demoWrap.appendChild(spotTag);
-    demoWrap.addEventListener("click", () => {
-      const step = currentStep();
-      if (!active || !step || step.kind !== "nav" || active.doPhase !== "idle")
-        return;
-      requestAnimationFrame(() => {
-        setTimeout(() => {
-          if (!active || currentStep() !== step)
-            return;
-          scheduleAnchor(anchorFor(step), false);
-          checkNavArrival(step, true);
-        }, 40);
-      });
-    });
-    const sheet = document.createElement("div");
-    sheet.className = "lmb-lesson-sheet";
-    const grab = document.createElement("button");
-    grab.type = "button";
-    grab.className = "lmb-lesson-grab";
-    grab.setAttribute("aria-label", t("ui.lessons.engine.buildStage.collapseTheDialogue"));
-    grab.addEventListener("click", () => sheet.classList.toggle("collapsed"));
-    sheetBody = document.createElement("div");
-    sheetBody.className = "lmb-lesson-sheet-body";
-    sheet.append(grab, sheetBody);
-    stage.append(head, railEl, demoWrap, sheet);
-    host.appendChild(stage);
-    resizeObs?.disconnect();
-    resizeObs = new ResizeObserver(() => scheduleAnchor(anchorFor(currentStep()), false));
-    resizeObs.observe(demoWrap);
-    demoInner.addEventListener("scroll", () => scheduleAnchor(anchorFor(currentStep()), false), { passive: true });
-  }
-  function renderRail() {
-    if (!railEl || !active)
-      return;
-    railEl.replaceChildren();
-    if (active.mode === "exam") {
-      const label = document.createElement("span");
-      label.className = "lmb-lesson-headlabel";
-      label.textContent = active.phase === "steps" ? t("ui.lessons.engine.renderRail.questionOf", { examIdx1: active.examIdx + 1, length: active.examSet.length }) : "";
-      railEl.appendChild(label);
-      return;
-    }
-    const nodes = active.main.length + (active.finale ? 1 : 0);
-    for (let i = 0;i < nodes; i++) {
-      const node = document.createElement("span");
-      const isFinale = i >= active.main.length;
-      const done = active.phase !== "steps" ? isFinale ? active.phase === "diploma" : true : i < active.sIdx;
-      const current = active.phase === "steps" ? i === active.sIdx : active.phase === "finale" && isFinale;
-      node.className = `lmb-rail-node${done ? " done" : ""}${current ? " current" : ""}`;
-      const sec = isFinale ? active.finale : active.main[i];
-      node.title = sec.title;
-      railEl.appendChild(node);
-    }
-    if (headLabel) {
-      if (active.phase === "steps") {
-        const sec = active.main[active.sIdx];
-        headLabel.textContent = sec ? `${roman(active.sIdx + 1)} · ${sec.title}` : "";
-      } else if (active.phase === "finale") {
-        headLabel.textContent = active.finale?.title ?? "";
-      } else {
-        headLabel.textContent = "";
-      }
-    }
-  }
-  function roman(n) {
-    const table = [[10, "X"], [9, t("ui.lessons.engine.table.ix")], [5, "V"], [4, t("ui.lessons.engine.table.iv")], [1, "I"]];
-    let out = "";
-    let v = n;
-    for (const [num, sym] of table) {
-      while (v >= num) {
-        out += sym;
-        v -= num;
-      }
-    }
-    return out;
-  }
-  function fixtureFor(step) {
-    if (!active)
-      return null;
-    if (step.fixture && active.fixtureStep !== step) {
-      const s = buildFixture(step.fixture.variant);
-      step.fixture.patch?.(s);
-      active.fixture = s;
-      active.fixtureStep = step;
-    }
-    return active.fixture;
-  }
-  function makeSandboxSend(step) {
-    return (m) => {
-      if (!active)
-        return;
-      if (m.type === "codex_set_file_state") {
-        const fx = active.fixture;
-        if (fx) {
-          const states = { ...fx.codexFileStates };
-          if (m.state === "on")
-            delete states[m.file];
-          else
-            states[m.file] = m.state;
-          fx.codexFileStates = states;
-          if (m.state !== "frozen")
-            fx.codexStaleFiles = fx.codexStaleFiles.filter((f) => f !== m.file);
-        }
-        if (m.seq !== undefined)
-          deliverCodexFileState(m.chatId, m.file, m.seq);
-        if (step.kind === "do" && step.expect === "codex_set_file_state" && active.doPhase === "idle") {
-          markDoDone(step);
-        }
-        scheduleDemoRerender(step);
-        return;
-      }
-      if (step.kind === "do" && m.type === step.expect && active.doPhase === "idle" && currentStep() === step) {
-        runDoScript(step, m);
-        return;
-      }
-      if (m.type === "codex_read") {
-        deliverCodexFiles(FIXTURE_CHAT_ID, active.codexFiles, 0);
-        scheduleDemoRerender(step);
-        return;
-      }
-      if (m.type === "codex_write_file") {
-        active.codexFiles = { ...active.codexFiles, [m.file]: m.content };
-        deliverCodexFiles(FIXTURE_CHAT_ID, active.codexFiles, 0, m.file, m.seq);
-        showToast("success", t("ui.lessons.engine.makeSandboxSend.memoriaSavedJson", { file: m.file }));
-        scheduleDemoRerender(step);
-        return;
-      }
-      if (m.type === "edit_preview" || m.type === "watch_stream" || m.type === "lesson_patch")
-        return;
-      shimmer();
-    };
-  }
-  function runDoScript(step, m) {
-    if (!active)
-      return;
-    if (m.type === "create_chapter") {
-      const fx = active.fixture;
-      if (!fx) {
-        markDoDone(step);
-        return;
-      }
-      active.doPhase = "running";
-      fx.busy = [{ kind: "chapter", chatId: FIXTURE_CHAT_ID, label: t("ui.lessons.engine.runDoScript.memoriaIsFilingAChapter1s"), startedAt: Date.now() }];
-      scheduleDemoRerender(step);
-      showToast("info", t("ui.lessons.engine.runDoScript.memoriaOpensAFreshPageForYou"));
-      setTimeout(() => {
-        if (!active || currentStep() !== step)
-          return;
-        const cur = active.fixture;
-        if (cur) {
-          cur.busy = [];
-          applyFiledChapter(cur);
-        }
-        showToast("success", t("ui.lessons.engine.runDoScript.memoriaSlidTheChapterOntoYourShelf"));
-        markDoDone(step);
-        scheduleDemoRerender(step);
-      }, 1400);
-      return;
-    }
-    if (m.type === "codex_write_file") {
-      active.codexFiles = { ...active.codexFiles, [m.file]: m.content };
-      deliverCodexFiles(FIXTURE_CHAT_ID, active.codexFiles, 0, m.file, m.seq);
-      showToast("success", t("ui.lessons.engine.runDoScript.memoriaSavedJson", { file: m.file }));
-      markDoDone(step);
-      scheduleDemoRerender(step);
-      return;
-    }
-    markDoDone(step);
-  }
-  function markDoDone(step) {
-    if (!active || currentStep() !== step)
-      return;
-    active.doPhase = "done";
-    renderSheet(step);
-    if (step.doneAnchor)
-      scheduleAnchor(step.doneAnchor);
-  }
-  function shimmer() {
-    if (!demoWrap)
-      return;
-    demoWrap.classList.remove("lmb-shimmer");
-    demoWrap.offsetWidth;
-    demoWrap.classList.add("lmb-shimmer");
-  }
-  function makeSandboxCtx() {
-    const base = deps.ctx;
-    const baseUi = base["ui"] ?? {};
-    const fake = {
-      ...base,
-      ui: {
-        ...baseUi,
-        showConfirm: async () => ({ confirmed: true }),
-        showModal: (opts) => makeStageModal(opts?.title ?? "")
-      }
-    };
-    return fake;
-  }
-  function makeStageModal(title) {
-    const overlayEl = document.createElement("div");
-    overlayEl.className = "lmb-lesson-modal";
-    const card = document.createElement("div");
-    card.className = "lmb-lesson-modal-card";
-    const head = document.createElement("div");
-    head.className = "lmb-seal-title";
-    head.textContent = title;
-    const root = document.createElement("div");
-    card.append(head, root);
-    overlayEl.appendChild(card);
-    (stage ?? document.body).appendChild(overlayEl);
-    let dismissCb = null;
-    const dismiss = () => {
-      overlayEl.remove();
-      dismissCb?.();
-    };
-    overlayEl.addEventListener("click", (e) => {
-      if (e.target === overlayEl)
-        dismiss();
-    });
-    return { root, dismiss, onDismiss: (cb) => {
-      dismissCb = cb;
-    } };
-  }
-  function renderDemoStrip(current) {
-    if (!demoStrip)
-      return;
-    demoStrip.replaceChildren();
-    if (!current) {
-      demoStrip.style.display = "none";
-      return;
-    }
-    demoStrip.style.display = "";
-    for (const t of APP_TABS) {
-      const btn = document.createElement("button");
-      btn.type = "button";
-      btn.className = `lmb-demo-tab${t.key === current ? " active" : ""}`;
-      lessonMark(btn, `tab.${t.key}`);
-      const icon = document.createElement("span");
-      icon.className = "lmb-demo-tab-icon";
-      icon.innerHTML = t.icon;
-      const label = document.createElement("span");
-      label.className = "lmb-demo-tab-label";
-      label.textContent = t.label;
-      btn.append(icon, label);
-      btn.addEventListener("click", () => {
-        if (!active)
-          return;
-        const step = currentStep();
-        if (!step)
-          return;
-        active.navTab = t.key;
-        renderDemoFor(step);
-        scheduleAnchor(anchorFor(step), false);
-      });
-      demoStrip.appendChild(btn);
-    }
-  }
-  function renderDemoFor(step) {
-    if (!demoInner || !active)
-      return;
-    const tab = active.navTab ?? step.tab ?? active.demoTab;
-    if (!tab)
-      return;
-    active.demoTab = tab;
-    renderDemoStrip(tab);
-    const real = step.real === true;
-    const state = real ? deps.getState() : fixtureFor(step);
-    if (!state) {
-      demoInner.replaceChildren();
-      const empty = document.createElement("div");
-      empty.className = "lmb-empty";
-      empty.textContent = real ? t("ui.lessons.engine.renderDemoFor.noChatIsOpenRightNowSkip") : "";
-      demoInner.appendChild(empty);
-      return;
-    }
-    if (active.prepFor !== step) {
-      step.prep?.();
-      active.prepFor = step;
-    }
-    const send = real ? (m) => {
-      deps.send(m);
-      if (step.kind === "do" && m.type === step.expect && active.doPhase !== "done")
-        markDoDone(step);
-    } : makeSandboxSend(step);
-    const ctx = real ? deps.ctx : makeSandboxCtx();
-    demoInner.replaceChildren();
-    const pane = document.createElement("div");
-    pane.className = "lmb-root lmb-lesson-demo-root";
-    demoInner.appendChild(pane);
-    paneObs?.disconnect();
-    paneObs = new ResizeObserver(() => scheduleAnchor(anchorFor(currentStep()), false));
-    paneObs.observe(pane);
-    switch (tab) {
-      case "home":
-        renderHomeTab(pane, state, ctx, send);
-        break;
-      case "books":
-        renderBooksTab(pane, state, ctx, send);
-        break;
-      case "codex":
-        renderCodexTab(pane, state, ctx, send);
-        break;
-      case "tuning":
-        renderTuningTab(pane, state, ctx, send);
-        break;
-      case "stuff":
-        renderAboutTab(pane, state, send);
-        break;
-    }
-    demoInner.removeAttribute("inert");
-    demoWrap?.classList.toggle("lmb-demo-funnel", step.kind === "nav" && active.doPhase === "idle");
-  }
-  function scheduleDemoRerender(step) {
-    requestAnimationFrame(() => {
-      if (!active || currentStep() !== step)
-        return;
-      renderDemoFor(step);
-      scheduleAnchor(anchorFor(step));
-      if (step.kind === "nav")
-        checkNavArrival(step, true);
-    });
-  }
-  function renderCover(subtitle) {
-    if (!demoInner || !active)
-      return;
-    demoInner.replaceChildren();
-    demoInner.removeAttribute("inert");
-    demoWrap?.classList.remove("lmb-demo-funnel");
-    renderDemoStrip(null);
-    hideSpotlight();
-    const cover = document.createElement("div");
-    cover.className = "lmb-lesson-cover";
-    cover.appendChild(memoriaSprite(96));
-    const title = document.createElement("div");
-    title.className = "lmb-lesson-cover-title";
-    title.textContent = active.course.title;
-    const orn = document.createElement("div");
-    orn.className = "lmb-lesson-cover-orn";
-    orn.textContent = t("ui.lessons.engine.renderCover.value");
-    cover.append(title, orn);
-    const secTitle = subtitle ?? (active.mode === "lesson" && active.phase === "steps" ? active.main[active.sIdx]?.title : undefined);
-    if (secTitle) {
-      const sec = document.createElement("div");
-      sec.className = "lmb-lesson-cover-sec";
-      sec.textContent = secTitle;
-      cover.appendChild(sec);
-    }
-    demoInner.appendChild(cover);
-  }
-  function demoIsShowing() {
-    return !!demoInner?.querySelector(".lmb-lesson-demo-root, .lmb-lesson-diagram");
-  }
-  function scheduleAnchor(anchor, scroll = true) {
-    cancelAnimationFrame(anchorRaf);
-    anchorRaf = requestAnimationFrame(() => positionSpotlight(anchor, scroll));
-  }
-  function hideSpotlight() {
-    for (const p of overlay)
-      p.style.display = "none";
-    if (ring)
-      ring.style.display = "none";
-    if (hintRing)
-      hintRing.style.display = "none";
-    if (spotTag)
-      spotTag.style.display = "none";
-  }
-  function positionSpotlight(anchor, scroll) {
-    if (!demoWrap || !demoInner)
-      return;
-    if (!anchor) {
-      hideSpotlight();
-      return;
-    }
-    const target = demoWrap.querySelector(`[data-lesson="${anchor}"]`);
-    if (!target) {
-      hideSpotlight();
-      return;
-    }
-    const focusMoved = anchor !== lastSpotAnchor;
-    lastSpotAnchor = anchor;
-    if ((scroll || focusMoved) && demoInner.contains(target)) {
-      const cRect = demoInner.getBoundingClientRect();
-      const tRect = target.getBoundingClientRect();
-      if (tRect.height > cRect.height * 0.75) {
-        demoInner.scrollTop += tRect.top - cRect.top - 10;
-      } else {
-        demoInner.scrollTop += tRect.top + tRect.height / 2 - (cRect.top + cRect.height / 2);
-      }
-    }
-    const c = demoWrap.getBoundingClientRect();
-    const r = target.getBoundingClientRect();
-    const pad = 5;
-    const top = Math.max(0, r.top - c.top - pad);
-    const left = Math.max(0, r.left - c.left - pad);
-    const right = Math.min(c.width, r.right - c.left + pad);
-    const bottom = Math.min(c.height, r.bottom - c.top + pad);
-    const [pT, pL, pR, pB] = overlay;
-    Object.assign(pT.style, { display: "", top: "0", left: "0", right: "0", height: `${top}px` });
-    Object.assign(pB.style, { display: "", top: `${bottom}px`, left: "0", right: "0", bottom: "0", height: "auto" });
-    Object.assign(pL.style, { display: "", top: `${top}px`, left: "0", width: `${left}px`, height: `${bottom - top}px` });
-    Object.assign(pR.style, { display: "", top: `${top}px`, left: `${right}px`, right: "0", width: "auto", height: `${bottom - top}px` });
-    if (ring) {
-      Object.assign(ring.style, {
-        display: "",
-        top: `${top}px`,
-        left: `${left}px`,
-        width: `${right - left}px`,
-        height: `${bottom - top}px`
-      });
-    }
-    if (hintRing) {
-      const hint = currentStep()?.hintAnchor;
-      const hintEl = hint ? demoWrap.querySelector(`[data-lesson="${hint}"]`) : null;
-      if (!hintEl) {
-        hintRing.style.display = "none";
-      } else {
-        const h = hintEl.getBoundingClientRect();
-        const hT = Math.max(0, h.top - c.top - 3);
-        const hL = Math.max(0, h.left - c.left - 3);
-        const hR = Math.min(c.width, h.right - c.left + 3);
-        const hB = Math.min(c.height, h.bottom - c.top + 3);
-        Object.assign(hintRing.style, {
-          display: "",
-          top: `${hT}px`,
-          left: `${hL}px`,
-          width: `${hR - hL}px`,
-          height: `${hB - hT}px`
-        });
-      }
-    }
-    if (spotTag) {
-      const step = currentStep();
-      const chip = step?.kind === "quiz" ? step.chip : step?.kind === "nav" && active?.doPhase === "idle" ? "tap" : undefined;
-      if (chip) {
-        spotTag.textContent = t("ui.lessons.engine.positionSpotlight.value", { chip });
-        spotTag.style.display = "";
-        const tagTop = top - 27;
-        spotTag.style.top = tagTop < 4 ? `${bottom + 7}px` : `${tagTop}px`;
-        spotTag.style.left = `${Math.max(4, left)}px`;
-      } else {
-        spotTag.style.display = "none";
-      }
-    }
-  }
-  function renderStep() {
-    if (!active || !stage)
-      return;
-    renderRail();
-    if (active.phase === "register") {
-      renderCover(t("ui.lessons.engine.renderStep.signTheRegister"));
-      if (sheetBody) {
-        renderRegister(sheetBody, active.signedName ?? "", onSigned);
-      }
-      return;
-    }
-    if (active.phase === "diploma") {
-      hideSpotlight();
-      renderDemoStrip(null);
-      if (demoInner)
-        demoInner.replaceChildren();
-      renderDiplomaPhase();
-      return;
-    }
-    const step = currentStep();
-    if (!step) {
-      advance();
-      return;
-    }
-    if (!stepApplies(step)) {
-      advance();
-      return;
-    }
-    active.doPhase = "idle";
-    active.navTab = null;
-    demoWrap?.classList.remove("lmb-demo-funnel");
-    if (step.kind === "nav") {
-      if (!step.tab && !active.demoTab)
-        active.demoTab = lastTabBefore() ?? "home";
-      renderDemoFor(step);
-      renderSheet(step);
-      scheduleAnchor(anchorFor(step));
-      checkNavArrival(step, false);
-      return;
-    }
-    if (step.tab) {
-      renderDemoFor(step);
-      scheduleAnchor(anchorFor(step));
-    } else if (step.diagram) {
-      if (demoInner) {
-        renderDiagram(demoInner, step.diagram);
-        demoInner.setAttribute("inert", "");
-        renderDemoStrip(null);
-      }
-      hideSpotlight();
-    } else if (demoIsShowing()) {
-      scheduleAnchor(step.anchor);
-    } else {
-      renderCover();
-    }
-    renderSheet(step);
-  }
-  function renderSheet(step) {
-    if (!sheetBody || !active)
-      return;
-    sheetBody.replaceChildren();
-    const row = document.createElement("div");
-    row.className = "lmb-lesson-row";
-    row.appendChild(memoriaSprite(44));
-    const content = document.createElement("div");
-    content.className = "lmb-lesson-content";
-    row.appendChild(content);
-    sheetBody.appendChild(row);
-    if (step.kind === "quiz") {
-      renderQuiz(content, step);
-      return;
-    }
-    const done = active.doPhase === "done";
-    const text = document.createElement("div");
-    text.className = "lmb-lesson-text";
-    text.textContent = step.kind === "do" && done && step.done ? step.done : step.kind === "nav" && done ? step.done ?? t("ui.lessons.engine.renderSheet.rightWhereWeNeedToBe") : step.text;
-    text.setAttribute("aria-live", "polite");
-    content.appendChild(text);
-    const nav = document.createElement("div");
-    nav.className = "lmb-lesson-nav";
-    nav.appendChild(makeButton(t("ui.lessons.engine.renderSheet.back"), back, { small: true, disabled: atStart() || active.mode === "exam" }));
-    const spacer = document.createElement("span");
-    spacer.className = "lmb-spacer";
-    nav.appendChild(spacer);
-    if ((step.kind === "do" || step.kind === "nav") && !done) {
-      if (step.optional && active.doPhase === "idle") {
-        nav.appendChild(makeButton(t("ui.lessons.engine.renderSheet.skip"), advance, { small: true }));
-      }
-      const hint = document.createElement("span");
-      hint.className = "lmb-lesson-waiting";
-      hint.textContent = active.doPhase === "running" ? t("ui.lessons.engine.renderSheet.working") : t("ui.lessons.engine.renderSheet.yourMove");
-      nav.appendChild(hint);
-    } else {
-      nav.appendChild(makeButton(t("ui.lessons.engine.renderSheet.next"), advance, { small: true, primary: true }));
-    }
-    content.appendChild(nav);
-  }
-  function renderQuiz(content, q) {
-    if (!active)
-      return;
-    const already = active.mode === "lesson" && active.answers[q.id];
-    const stem = document.createElement("div");
-    stem.className = "lmb-lesson-text";
-    stem.textContent = q.text;
-    content.appendChild(stem);
-    if (q.exhibit) {
-      const ex = document.createElement("div");
-      ex.className = `lmb-lesson-exhibit ${q.exhibitTone ?? "info"}`;
-      ex.textContent = q.exhibit;
-      content.appendChild(ex);
-    }
-    const verdict = document.createElement("div");
-    verdict.className = "lmb-lesson-verdict";
-    verdict.setAttribute("aria-live", "polite");
-    const nav = document.createElement("div");
-    nav.className = "lmb-lesson-nav";
-    if (already) {
-      const note = document.createElement("div");
-      note.className = "lmb-lesson-why";
-      note.textContent = already === "gold" ? t("ui.lessons.engine.renderQuiz.alreadyStampedGoldFromTheExamOr") : t("ui.lessons.engine.renderQuiz.answeredOnAnEarlierPass");
-      content.appendChild(note);
-      nav.appendChild(makeButton(t("ui.lessons.engine.renderQuiz.back"), back, { small: true, disabled: atStart() || active.mode === "exam" }));
-      const spacer = document.createElement("span");
-      spacer.className = "lmb-spacer";
-      nav.appendChild(spacer);
-      nav.appendChild(makeButton(t("ui.lessons.engine.renderQuiz.next"), advance, { small: true, primary: true }));
-      content.appendChild(nav);
-      return;
-    }
-    const group = document.createElement("div");
-    group.className = "lmb-lesson-options";
-    group.setAttribute("role", "radiogroup");
-    const options = shuffled(q);
-    let locked = false;
-    const btns = [];
-    options.forEach((o) => {
-      const btn = document.createElement("button");
-      btn.type = "button";
-      btn.className = "lmb-lesson-option";
-      btn.setAttribute("role", "radio");
-      btn.setAttribute("aria-checked", "false");
-      btn.textContent = o.text;
-      btn.addEventListener("click", () => {
-        if (locked)
-          return;
-        locked = true;
-        btn.setAttribute("aria-checked", "true");
-        const answer = o.correct ? "gold" : "silver";
-        recordAnswer(q, answer);
-        for (const b of btns) {
-          b.disabled = true;
-          const wasCorrect = options[btns.indexOf(b)].correct;
-          if (wasCorrect)
-            b.classList.add("correct");
-        }
-        if (!o.correct)
-          btn.classList.add("wrong");
-        verdict.textContent = o.correct ? t("ui.lessons.engine.renderQuiz.filed") : t("ui.lessons.engine.renderQuiz.notQuite");
-        verdict.classList.add(o.correct ? "ok" : "miss");
-        const why = document.createElement("div");
-        why.className = "lmb-lesson-why";
-        why.textContent = q.why;
-        content.insertBefore(why, nav);
-        skipLink.remove();
-        nav.appendChild(makeButton(t("ui.lessons.engine.renderQuiz.continue"), advance, { small: true, primary: true }));
-      });
-      btns.push(btn);
-      group.appendChild(btn);
-    });
-    content.appendChild(group);
-    content.appendChild(verdict);
-    const skipLink = document.createElement("button");
-    skipLink.type = "button";
-    skipLink.className = "lmb-lesson-skip";
-    skipLink.textContent = t("ui.lessons.engine.renderQuiz.skipMarkForRevisit");
-    skipLink.addEventListener("click", () => {
-      if (locked)
-        return;
-      locked = true;
-      recordAnswer(q, "skip");
-      advance();
-    });
-    nav.appendChild(makeButton(t("ui.lessons.engine.renderQuiz.back"), back, { small: true, disabled: atStart() || active.mode === "exam" }));
-    const spacer = document.createElement("span");
-    spacer.className = "lmb-spacer";
-    nav.append(spacer, skipLink);
-    content.appendChild(nav);
-    if (q.anchor || q.tab) {
-      const peek = document.createElement("button");
-      peek.type = "button";
-      peek.className = "lmb-lesson-peek";
-      peek.textContent = t("ui.lessons.engine.renderQuiz.holdToPeekAtThePane");
-      const sheet = sheetBody?.parentElement;
-      const down = () => sheet?.classList.add("peeking");
-      const up = () => sheet?.classList.remove("peeking");
-      peek.addEventListener("pointerdown", down);
-      peek.addEventListener("pointerup", up);
-      peek.addEventListener("pointercancel", up);
-      peek.addEventListener("pointerleave", up);
-      content.appendChild(peek);
-    }
-  }
-  function recordAnswer(q, answer) {
-    if (!active)
-      return;
-    active.answers[q.id] = answer;
-    schedulePatch();
-  }
-  function atStart() {
-    if (!active)
-      return true;
-    if (active.mode === "exam")
-      return active.examIdx === 0;
-    if (active.phase === "finale")
-      return active.fIdx === 0;
-    return active.sIdx === 0 && active.tIdx === 0;
-  }
-  function stepApplies(step) {
-    if (!step)
-      return false;
-    if (step.onlyFreshInstall && !(deps.getState()?.lessons?.freshInstall ?? false))
-      return false;
-    if (step.requires) {
-      const state = deps.getState();
-      if (!state || !step.requires(state))
-        return false;
-    }
-    return true;
-  }
-  function lastTabBefore() {
-    if (!active)
-      return null;
-    if (active.phase === "finale") {
-      const steps = active.finale?.steps ?? [];
-      for (let t = Math.min(active.fIdx, steps.length - 1);t >= 0; t--) {
-        const tab = steps[t]?.tab;
-        if (tab)
-          return tab;
-      }
-      return null;
-    }
-    for (let s = active.sIdx;s >= 0; s--) {
-      const steps = active.main[s]?.steps ?? [];
-      const from = s === active.sIdx ? Math.min(active.tIdx, steps.length - 1) : steps.length - 1;
-      for (let t = from;t >= 0; t--) {
-        const tab = steps[t]?.tab;
-        if (tab)
-          return tab;
-      }
-    }
-    return null;
-  }
-  function back() {
-    if (!active || atStart())
-      return;
-    if (active.mode === "exam")
-      return;
-    for (let guard = 0;guard < 50; guard++) {
-      if (atStart())
-        break;
-      if (active.phase === "finale") {
-        active.fIdx = Math.max(0, active.fIdx - 1);
-      } else if (active.tIdx > 0) {
-        active.tIdx--;
-      } else {
-        active.sIdx--;
-        active.tIdx = Math.max(0, (active.main[active.sIdx]?.steps.length ?? 1) - 1);
-      }
-      if (stepApplies(currentStep()))
-        break;
-    }
-    renderStep();
-  }
-  function advance() {
-    if (!active)
-      return;
-    if (active.mode === "exam") {
-      active.examIdx++;
-      if (active.examIdx >= active.examSet.length) {
-        finishExam();
-        return;
-      }
-      renderStep();
-      return;
-    }
-    if (active.phase === "finale") {
-      active.fIdx++;
-      if (!active.finale || active.fIdx >= active.finale.steps.length) {
-        active.phase = "diploma";
-      }
-      renderStep();
-      return;
-    }
-    const section = active.main[active.sIdx];
-    if (!section) {
-      enterRegister();
-      return;
-    }
-    active.tIdx++;
-    if (active.tIdx >= section.steps.length) {
-      active.sIdx++;
-      active.tIdx = 0;
-      if (active.sIdx >= active.main.length) {
-        enterRegister();
-        return;
-      }
-    }
-    schedulePatch();
-    renderStep();
-  }
-  function enterRegister() {
-    if (!active)
-      return;
-    flushPatch();
-    active.phase = "register";
-    renderStep();
-  }
-  function onSigned(name) {
-    if (!active)
-      return;
-    active.signedName = name;
-    if (active.mode === "lesson") {
-      const scored = scoredQuestions(active.course);
-      active.wrong = scored.filter((s) => {
-        const a = active.answers[s.id];
-        return a !== undefined && a !== "gold";
-      }).length;
-      active.total = scored.length;
-    }
-    active.grade = active.mode === "exam" ? active.wrong === 0 ? "gilded" : "silver" : lessonGradeForWrong(active.wrong);
-    active.completedAt = Date.now();
-    deps.send({
-      type: "lesson_complete",
-      course: active.key,
-      wrong: active.wrong,
-      total: active.total,
-      grade: active.grade,
-      signedName: active.signedName,
-      answers: active.answers
-    });
-    deps.applyLessons(active.key, {
-      status: "done",
-      grade: active.grade,
-      lastWrong: active.wrong,
-      lastTotal: active.total,
-      signedName: active.signedName,
-      completedAt: active.completedAt,
-      answers: { ...active.answers }
-    });
-    active.phase = active.finale ? "finale" : "diploma";
-    active.fIdx = 0;
-    renderStep();
-  }
-  function finishExam() {
-    if (!active)
-      return;
-    const wrong = active.examSet.filter((q) => active.answers[q.id] !== "gold").length;
-    if (wrong <= EXAM_PASS_MAX_WRONG) {
-      active.wrong = wrong;
-      active.total = active.examSet.length;
-      active.mode = "lesson";
-      active.phase = "register";
-      active.grade = wrong === 0 ? "gilded" : "silver";
-      active.completedAt = Date.now();
-      deps.send({
-        type: "lesson_complete",
-        course: active.key,
-        wrong,
-        total: active.total,
-        grade: active.grade,
-        signedName: null,
-        answers: active.answers
-      });
-      deps.applyLessons(active.key, {
-        status: "done",
-        grade: active.grade,
-        lastWrong: wrong,
-        lastTotal: active.total,
-        completedAt: active.completedAt,
-        answers: { ...active.answers }
-      });
-      renderStepExamPass();
-      return;
-    }
-    const gold = {};
-    for (const q of active.examSet) {
-      if (active.answers[q.id] === "gold")
-        gold[q.id] = "gold";
-    }
-    const key = active.key;
-    const failPatch = { status: "in_progress", section: 0, step: 0, answers: gold };
-    deps.send({ type: "lesson_patch", course: key, patch: failPatch });
-    deps.applyLessons(key, failPatch);
-    const correct = active.examSet.length - wrong;
-    active.mode = "lesson";
-    active.answers = gold;
-    active.sIdx = 0;
-    active.tIdx = 0;
-    active.phase = "steps";
-    renderStep();
-    showToast("info", t("ui.lessons.engine.finishExam.ofThePassedTopicsStayStampedWhile", { correct, length: active.examSet.length }));
-  }
-  function renderStepExamPass() {
-    if (!active || !sheetBody)
-      return;
-    renderRail();
-    renderCover(t("ui.lessons.engine.renderStepExamPass.signTheRegister"));
-    renderRegister(sheetBody, active.signedName ?? "", (name) => {
-      if (!active)
-        return;
-      active.signedName = name;
-      deps.send({ type: "lesson_patch", course: active.key, patch: { signedName: name } });
-      deps.applyLessons(active.key, { signedName: name });
-      active.phase = active.finale ? "finale" : "diploma";
-      active.fIdx = 0;
-      renderStep();
-    });
-  }
-  function renderDiplomaPhase() {
-    if (!active || !sheetBody)
-      return;
-    const saved = deps.getState()?.lessons?.[active.key];
-    const data = {
-      courseTitle: active.course.title,
-      name: (active.viewOnly ? saved?.signedName : active.signedName) ?? saved?.signedName ?? t("ui.lessons.engine.data.reader"),
-      grade: active.viewOnly ? saved?.grade ?? active.grade : active.grade,
-      wrong: active.viewOnly ? saved?.lastWrong ?? active.wrong : active.wrong,
-      total: active.viewOnly ? saved?.lastTotal ?? active.total : active.total,
-      completedAt: active.viewOnly ? saved?.completedAt ?? active.completedAt : active.completedAt
-    };
-    const actions = [];
-    if (!active.viewOnly && active.key === "books") {
-      actions.push({ label: t("ui.lessons.engine.renderDiplomaPhase.enterTheArchive"), onClick: exit, primary: true });
-    } else if (!active.viewOnly) {
-      actions.push({ label: t("ui.lessons.engine.renderDiplomaPhase.openTheCodex"), onClick: exit, primary: true });
-    } else {
-      actions.push({ label: t("ui.lessons.engine.renderDiplomaPhase.close"), onClick: exit, primary: true });
-    }
-    if (demoInner) {
-      demoInner.replaceChildren();
-      demoInner.removeAttribute("inert");
-      renderDiploma(demoInner, data, actions);
-    }
-    sheetBody.replaceChildren();
-    const row = document.createElement("div");
-    row.className = "lmb-lesson-row";
-    row.appendChild(memoriaSprite(44));
-    const text = document.createElement("div");
-    text.className = "lmb-lesson-text";
-    text.textContent = active.viewOnly ? t("ui.lessons.engine.renderDiplomaPhase.yourDiplomaAsFiledInTheAcademy") : t("ui.lessons.engine.renderDiplomaPhase.signedStampedAndShelvedCongratulationsNyaa");
-    row.appendChild(text);
-    sheetBody.appendChild(row);
-  }
-  return { isActive, start, mount, onHostState, exit };
-}
 
 // src/ui/app.ts
 var FONT_LINK_ID = "lmb-deco-fonts";
@@ -22203,11 +16519,6 @@ function setupApp(ctx, diagnostics, setContext) {
   loadNotice.className = "lmb-load-notice";
   loadNotice.setAttribute("role", "status");
   root.appendChild(loadNotice);
-  const lessonSyncNotice = document.createElement("div");
-  lessonSyncNotice.className = "lmb-help";
-  lessonSyncNotice.setAttribute("role", "status");
-  lessonSyncNotice.hidden = true;
-  root.appendChild(lessonSyncNotice);
   const transferHost = document.createElement("div");
   transferHost.hidden = true;
   root.appendChild(transferHost);
@@ -22230,20 +16541,7 @@ function setupApp(ctx, diagnostics, setContext) {
     return { ...state, activeProfile: apply(state.activeProfile), settings: { ...state.settings, profiles: state.settings.profiles.map(apply) } };
   };
   const tabButtons = new Map;
-  let lessonStorage = null;
-  try {
-    lessonStorage = window.localStorage;
-  } catch {}
-  const lessonOutbox = new LessonOutbox((message) => ctx.sendToBackend(message), lessonStorage, () => {
-    lessonSyncNotice.hidden = lessonOutbox.pending === 0;
-    lessonSyncNotice.textContent = lessonOutbox.pending ? t("ui.app.lessonSync.pending") : "";
-  });
-  const lessonRetryTimer = setInterval(() => lessonOutbox.flush(), 3000);
-  const retryLessons = () => lessonOutbox.flush();
-  window.addEventListener("online", retryLessons);
   const send = (msg) => {
-    if (lessonOutbox.enqueue(msg))
-      return;
     if (lastState?.settings.cacheFriendly && CACHE_BREAKING_ACTIONS.has(msg.type)) {
       confirmCacheBreak(ctx).then((confirmed) => {
         if (confirmed)
@@ -22323,44 +16621,10 @@ function setupApp(ctx, diagnostics, setContext) {
       showLoadNotice(t("ui.app.requestState.couldNotLoadLumiBooks", { string: String(err) }));
     }
   };
-  const engine = createLessonEngine({
-    ctx,
-    send,
-    getState: () => lastState,
-    onModeChange: () => {
-      refreshTabStyles();
-      doRender();
-    },
-    applyLessons: (course, patch) => {
-      if (!lastState)
-        return;
-      const cur = lastState.lessons[course];
-      lastState = {
-        ...lastState,
-        lessons: {
-          ...lastState.lessons,
-          [course]: {
-            ...cur,
-            ...patch,
-            answers: patch.answers ? { ...cur.answers, ...patch.answers } : cur.answers
-          }
-        }
-      };
-    }
-  });
-  const viewMode = () => {
-    if (engine.isActive())
-      return "lesson";
-    if (lastState && lastState.lessons && lastState.lessons.books.status !== "done" && !lastState.lessons.booksSealSkipped) {
-      return "sealed";
-    }
-    return "tabs";
-  };
   const refreshTabStyles = () => {
     for (const [key, btn] of tabButtons) {
       btn.classList.toggle("active", key === activeTab);
     }
-    strip.style.display = engine.isActive() ? "none" : "";
   };
   for (const t of APP_TABS) {
     const btn = document.createElement("button");
@@ -22417,28 +16681,6 @@ function setupApp(ctx, diagnostics, setContext) {
       lastRenderedTab = null;
       return;
     }
-    const mode = viewMode();
-    if (mode === "lesson") {
-      lastRenderedTab = null;
-      clearSealBusy();
-      engine.mount(content);
-      return;
-    }
-    if (mode === "sealed") {
-      lastRenderedTab = null;
-      content.replaceChildren();
-      const wrap = document.createElement("div");
-      wrap.className = "lmb-seal-wrap";
-      const under = document.createElement("div");
-      under.className = "lmb-seal-under";
-      under.setAttribute("inert", "");
-      renderTabInto(under);
-      wrap.appendChild(under);
-      renderSealPanel(wrap, lastState, send);
-      content.appendChild(wrap);
-      return;
-    }
-    clearSealBusy();
     const renderInner = () => renderTabInto(content);
     if (lastRenderedTab === activeTab) {
       preserveScroll(content, renderInner);
@@ -22448,7 +16690,7 @@ function setupApp(ctx, diagnostics, setContext) {
     lastRenderedTab = activeTab;
   };
   const doRender = () => {
-    setContext({ chatId: lastState?.activeChatId, view: engine.isActive() ? "lesson" : activeTab });
+    setContext({ chatId: lastState?.activeChatId, view: activeTab });
     try {
       renderContent();
       diagnostics.record("render", { code: "ok" });
@@ -22461,10 +16703,6 @@ function setupApp(ctx, diagnostics, setContext) {
     }
   };
   const renderActive = () => {
-    if (viewMode() === "lesson") {
-      engine.onHostState();
-      return;
-    }
     if (hasFocusedEditableChild()) {
       renderPending = true;
       return;
@@ -22474,8 +16712,6 @@ function setupApp(ctx, diagnostics, setContext) {
   };
   content.addEventListener("focusout", () => {
     if (!renderPending)
-      return;
-    if (viewMode() === "lesson")
       return;
     setTimeout(() => {
       if (hasFocusedEditableChild())
@@ -22509,8 +16745,6 @@ function setupApp(ctx, diagnostics, setContext) {
           showLoadNotice("");
           if (lastState && lastState.activeChatId !== msg.state.activeChatId)
             closeCodexCatchupModal();
-          if (msg.state.userId)
-            lessonOutbox.setUser(msg.state.userId);
           {
             const acks = msg.state.profileSaveAcks;
             if (acks && lastState?.profileSaveAcks && acks.boot !== lastState.profileSaveAcks.boot)
@@ -22518,16 +16752,9 @@ function setupApp(ctx, diagnostics, setContext) {
             const acked = acks?.sessions[saveSession] ?? 0;
             pendingProfileSaves = pendingProfileSaves.filter((save) => save.seq > acked);
           }
-          lastState = overlayProfileSaves({ ...msg.state, lessons: lessonOutbox.overlay(msg.state.lessons) });
-          lessonOutbox.flush();
+          lastState = overlayProfileSaves(msg.state);
           transferPanel.setChat(lastState.activeChatId);
           renderActive();
-          break;
-        case "lesson_saved":
-          if (lessonOutbox.acknowledge(msg.id, msg.userId, msg.lessons) && lastState) {
-            lastState = { ...lastState, lessons: lessonOutbox.overlay(msg.lessons) };
-            renderActive();
-          }
           break;
         case "state_loading":
           clearLoadTimer();
@@ -22569,15 +16796,6 @@ function setupApp(ctx, diagnostics, setContext) {
               if (codexWantsRefresh(chatId))
                 send({ type: "codex_read", chatId });
             }
-            const mode = viewMode();
-            if (mode === "lesson") {
-              engine.onHostState();
-              break;
-            }
-            if (mode === "sealed") {
-              updateSealBusy(lastState);
-              break;
-            }
             const sameShape = prev.length === next.length && prev.every((b, i) => b.kind === next[i].kind && b.chatId === next[i].chatId);
             if (activeTab === "home") {
               if (sameShape && tryUpdateBusyLabelsInPlace(next))
@@ -22602,10 +16820,8 @@ function setupApp(ctx, diagnostics, setContext) {
           break;
         case "codex_files":
           deliverCodexFiles(msg.chatId, msg.files, msg.revision, msg.savedFile, msg.savedSeq);
-          if (viewMode() === "tabs" && activeTab === "codex" && lastState)
+          if (activeTab === "codex" && lastState)
             renderActive();
-          else if (viewMode() === "lesson")
-            engine.onHostState();
           break;
         case "codex_file_state_saved": {
           const confirmed = deliverCodexFileState(msg.chatId, msg.file, msg.seq, msg.error);
@@ -22640,8 +16856,6 @@ function setupApp(ctx, diagnostics, setContext) {
     }
   });
   const onRevealEntry = (e) => {
-    if (viewMode() !== "tabs")
-      return;
     const entryId = e.detail?.entryId;
     if (!entryId || !lastState)
       return;
@@ -22652,28 +16866,13 @@ function setupApp(ctx, diagnostics, setContext) {
     scrollPaneTop(content);
   };
   document.addEventListener("lmb-reveal-entry", onRevealEntry);
-  const onLessonRequest = (e) => {
-    if (engine.isActive())
-      return;
-    const detail = e.detail;
-    if (!detail || detail.course !== "books" && detail.course !== "codex")
-      return;
-    engine.start(detail.course, { mode: detail.mode ?? "lesson", section: detail.section, fresh: detail.fresh });
-  };
-  document.addEventListener("lmb-lesson-request", onLessonRequest);
   const unsubActivate = tab.onActivate(() => requestState("refresh"));
   requestState("ready");
   return () => {
     disposed = true;
-    clearInterval(lessonRetryTimer);
-    window.removeEventListener("online", retryLessons);
     resetRegexPicker();
     resetHomeTabLocal();
     clearLoadTimer();
-    try {
-      if (engine.isActive())
-        engine.exit();
-    } catch (_) {}
     try {
       unsub();
     } catch (_) {}
@@ -22682,9 +16881,6 @@ function setupApp(ctx, diagnostics, setContext) {
     } catch (_) {}
     try {
       document.removeEventListener("lmb-reveal-entry", onRevealEntry);
-    } catch (_) {}
-    try {
-      document.removeEventListener("lmb-lesson-request", onLessonRequest);
     } catch (_) {}
     document.removeEventListener("lmb-summary-transfer", onLocalTransfer);
     try {

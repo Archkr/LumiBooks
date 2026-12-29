@@ -13,7 +13,6 @@ import { extraContextActive, getBusy, getLastFailure, getPendingPreviews } from 
 import { getCodexTokenCounts, getCodexPanelState, getCodexRevision, getCodexStatus } from "./codex/index";
 import { codexUndoInfo } from "./codex/backup";
 import { listCodexChatIds, loadCursor } from "./codex/store";
-import { effectiveProfile, ensureLessons } from "./lessons";
 import { ensureForkAdoption } from "./fork";
 import { describeError, warn } from "./runtime";
 import { lumiCacheAvailable } from "./cache-friendly";
@@ -50,9 +49,6 @@ export async function buildState(userId: string, requestedChatId?: string | null
   const settings = await loadSettings(userId);
   const activeProfile =
     settings.profiles.find((p) => p.id === settings.activeProfileId) ?? settings.profiles[0]!;
-  const lessons = await ensureLessons(userId);
-  // Codex-derived fields respect the Course 2 gate; the raw profile still
-  // ships so Tuning shows the user's real values.
 
   let chat;
   if (requestedChatId) {
@@ -62,7 +58,7 @@ export async function buildState(userId: string, requestedChatId?: string | null
   }
 
   const scope = memoryScope(settings, chat?.id ?? "", chat?.character_id);
-  const codexProfile = effectiveProfile({ ...activeProfile, codexEnabled: scope.codex }, lessons);
+  const codexProfile = { ...activeProfile, codexEnabled: scope.codex };
   const [connectionsRaw, rootCandidatesRaw] = await Promise.all([
     listConnections(userId),
     listRootCandidates(userId).catch(() => []),
@@ -142,7 +138,6 @@ export async function buildState(userId: string, requestedChatId?: string | null
     codexTokensApproximate: true,
     codexTokensError: null,
     codexRevision: 0,
-    lessons,
     lumiCacheAvailable: lumiCache,
   };
 

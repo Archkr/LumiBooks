@@ -1,5 +1,3 @@
-import { LESSON_STYLES } from "./lessons/styles-lessons";
-
 /**
  * LumiBooks visual system - "Gilded Archive".
  *
@@ -1872,7 +1870,15 @@ input.lmb-input[type="number"]::-webkit-inner-spin-button { opacity: 0.6; }
 .lmb-spine-seg.saga, .lmb-spine-swatch.saga { background: #ab72c9; }
 .lmb-spine-seg.library, .lmb-spine-swatch.library { background: #cb77ab; }
 .lmb-spine-seg.universe, .lmb-spine-swatch.universe { background: #d19472; }
-` + LESSON_STYLES;
+.lmb-memoria-sprite {
+  border: 1px solid var(--lmb-frame-strong);
+  border-radius: var(--lmb-r);
+  background: var(--lmb-fill-strong);
+  padding: 2px;
+  flex: 0 0 auto;
+  object-fit: cover;
+}
+`;
 
 /** Lucide "book-marked" (ISC license, lucide.dev): a book with a ribbon
  * bookmark, hinted to stay crisp at drawer-tab size. */

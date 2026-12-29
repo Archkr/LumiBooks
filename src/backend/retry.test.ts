@@ -62,8 +62,6 @@ test("retry must respect the failed automatic batch and reserved lag", async () 
  (globalThis as any).spindle.userStorage.setJson = async (path: string, value: any) => { disk.set(path, structuredClone(value)); };
  (globalThis as any).spindle.userStorage.exists = async (path: string) => disk.has(path);
  (globalThis as any).spindle.userStorage.read = async (path: string) => JSON.stringify(disk.get(path));
- const { unlockedLessons } = await import("../shared");
- disk.set("lessons.json", unlockedLessons());
  const { retryLastFailure } = await import("./index");
  registerPipelineCallbacks({ onBusyChange() {}, onStateChange() {}, onToast() {}, onStreamText() {} });
  entries = Array.from({ length: 4 }, (_, i) => source(2, i));

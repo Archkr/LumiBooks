@@ -7,7 +7,6 @@ import {
   HIDDEN_ICON,
   checkbox,
   formatTokens,
-  lessonMark,
   makeButton,
   makeSubtabs,
   preserveScroll,
@@ -175,7 +174,6 @@ function renderShelf(
   sec.body.appendChild(search.wrap);
   const listHost = document.createElement("div");
   listHost.className = "lmb-pane";
-  lessonMark(listHost, "books.shelf.list");
   listHost.classList.add("lmb-has-higher"); listHost.tabIndex = 0;
   sec.body.appendChild(listHost);
 
@@ -267,8 +265,6 @@ function renderEntryRow(
   const head = document.createElement("button");
   head.type = "button";
   head.className = "lmb-entry-row";
-  // Lesson nav steps spotlight a specific entry row by its id.
-  lessonMark(head, `books.entry.${view.entryId}`);
   const tag = document.createElement("span");
   tag.className = `lmb-entry-tag ${kind}${view.isGhost ? " ghost" : ""}`;
   tag.textContent = view.isGhost ? tr("ui.tabs.booksTab.renderEntryRow.ghost") : tr("shared.summaryKindTag", { kind });
@@ -335,7 +331,6 @@ function renderEntryDetail(
   const chatId = state.activeChatId;
   const actions = document.createElement("div");
   actions.className = "lmb-entry-actions";
-  lessonMark(actions, "books.entry.actions");
   actions.append(
     makeButton(tr("ui.tabs.booksTab.renderEntryDetail.edit"), () => {
       openEditModal(ctx, tr("ui.tabs.booksTab.renderEntryDetail.edit2", { kind: kind }), {
@@ -478,20 +473,20 @@ function renderChapterPicker(
     return true;
   };
 
-  const compressBtn = lessonMark(makeButton(tr("ui.tabs.booksTab.compressBtn.compress"), () => {
+  const compressBtn = makeButton(tr("ui.tabs.booksTab.compressBtn.compress"), () => {
     const ids = Array.from(localState.selectedMessages);
     if (ids.length === 0) return;
     send({ type: "create_chapter_range", chatId, messageIds: ids });
     localState.selectedMessages.clear();
     localState.anchorMessageId = null;
     redraw();
-  }, { primary: true, disabled: localState.selectedMessages.size === 0 }), "books.compose.compress");
+  }, { primary: true, disabled: localState.selectedMessages.size === 0 });
 
-  const excludeBtn = lessonMark(makeButton(tr("ui.tabs.booksTab.excludeBtn.exclude"), () => {
+  const excludeBtn = makeButton(tr("ui.tabs.booksTab.excludeBtn.exclude"), () => {
     const ids = Array.from(localState.selectedMessages);
     if (ids.length === 0) return;
     send({ type: "set_message_excluded", chatId, messageIds: ids, excluded: !allSelectedExcluded() });
-  }, { title: tr("ui.tabs.booksTab.excludeBtn.toggleExclusionForTheSelectedMessagesExcluded") }), "books.compose.exclude");
+  }, { title: tr("ui.tabs.booksTab.excludeBtn.toggleExclusionForTheSelectedMessagesExcluded") });
 
   const syncControls = (): void => {
     const tokens = sumSelectedTokens(state);
@@ -504,7 +499,6 @@ function renderChapterPicker(
 
   const listEl = document.createElement("div");
   listEl.className = "lmb-message-list";
-  lessonMark(listEl, "books.compose.list");
   listEl.replaceChildren(...buildRows(state, syncControls, redraw));
   sec.body.appendChild(listEl);
   syncControls();
@@ -712,7 +706,6 @@ function renderArcPicker(
   redraw: () => void,
 ): void {
   const sec = section(tr("ui.tabs.booksTab.sec.bindChaptersIntoAnArc"));
-  lessonMark(sec.wrap, "books.compose.arcs");
   // Ghosts sit in state.chapters as inactive, so the gate must count
   // bindable chapters or an all-ghost list renders dead controls.
   const bindable = state.chapters.filter((ch) => ch.active);
@@ -793,7 +786,6 @@ function renderVolumePicker(
   redraw: () => void,
 ): void {
   const sec = section(tr("ui.tabs.booksTab.sec.pressArcsIntoAVolume"));
-  lessonMark(sec.wrap, "books.compose.volumes");
   const activeArcs = state.arcs.filter((a) => a.active);
   if (activeArcs.length === 0) {
     sec.body.appendChild(textNode(tr("ui.tabs.booksTab.renderVolumePicker.memoriaHasNoUnboundArcsToPress"), "lmb-empty"));
@@ -960,7 +952,6 @@ function renderContinuity(
         }
       : null,
   });
-  lessonMark(wrap, "books.cont.root");
 }
 
 function renderMaintenance(
@@ -972,7 +963,6 @@ function renderMaintenance(
   const chatId = state.activeChatId!;
   const disabled = state.busy.length > 0 || !state.settings.enabled;
   const sec = section(tr("ui.tabs.booksTab.sec.maintenance"));
-  lessonMark(sec.wrap, "books.maint");
   const help = document.createElement("div");
   help.className = "lmb-help";
   help.textContent = tr("ui.tabs.booksTab.renderMaintenance.repairToolsForWhenTheShelfAnd");
@@ -1077,10 +1067,10 @@ function renderMigration(host: HTMLElement, state: FrontendState, ctx: SpindleFr
         if (!file) return;
         const data = JSON.parse(new TextDecoder().decode(file.bytes));
         if (data?.kind !== "lumibooks.transfer" || data.version !== 1 || !Array.isArray(data.chats)) throw new Error();
-        const { kind, version, settings, lessons, chats } = data;
+        const { kind, version, settings, chats } = data;
         preview.replaceChildren();
         preview.appendChild(makeButton(tr("updates.takePrefs"), async () => {
-          if (await confirmDelete(ctx, tr("updates.takePrefs"), tr("updates.replacePrefs"), tr("updates.takePrefs"))) restore("settings", { kind, version, settings, lessons });
+          if (await confirmDelete(ctx, tr("updates.takePrefs"), tr("updates.replacePrefs"), tr("updates.takePrefs"))) restore("settings", { kind, version, settings });
         }));
         if (!chats.length) { preview.appendChild(textNode(tr("updates.noMemory"), "lmb-help")); return; }
         let selected = Math.max(0, chats.findIndex((c: { id: string }) => c.id === chatId));

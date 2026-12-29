@@ -1324,1030 +1324,1030 @@ var init_icu_messageformat_parser = __esm(() => {
       "hB",
       "hb"
     ],
-    AC: [
+    "AC": [
       "H",
       "h",
       "hb",
       "hB"
     ],
-    AD: ["H", "hB"],
-    AE: [
+    "AD": ["H", "hB"],
+    "AE": [
       "h",
       "hB",
       "hb",
       "H"
     ],
-    AF: [
+    "AF": [
       "H",
       "hb",
       "hB",
       "h"
     ],
-    AG: [
+    "AG": [
       "h",
       "hb",
       "H",
       "hB"
     ],
-    AI: [
+    "AI": [
       "H",
       "h",
       "hb",
       "hB"
     ],
-    AL: [
+    "AL": [
       "h",
       "H",
       "hB"
     ],
-    AM: ["H", "hB"],
-    AO: ["H", "hB"],
-    AR: [
+    "AM": ["H", "hB"],
+    "AO": ["H", "hB"],
+    "AR": [
       "h",
       "H",
       "hB",
       "hb"
     ],
-    AS: ["h", "H"],
-    AT: ["H", "hB"],
-    AU: [
+    "AS": ["h", "H"],
+    "AT": ["H", "hB"],
+    "AU": [
       "h",
       "hb",
       "H",
       "hB"
     ],
-    AW: ["H", "hB"],
-    AX: ["H"],
-    AZ: [
+    "AW": ["H", "hB"],
+    "AX": ["H"],
+    "AZ": [
       "H",
       "hB",
       "h"
     ],
-    BA: [
+    "BA": [
       "H",
       "hB",
       "h"
     ],
-    BB: [
+    "BB": [
       "h",
       "hb",
       "H",
       "hB"
     ],
-    BD: [
+    "BD": [
       "h",
       "hB",
       "H"
     ],
-    BE: ["H", "hB"],
-    BF: ["H", "hB"],
-    BG: [
+    "BE": ["H", "hB"],
+    "BF": ["H", "hB"],
+    "BG": [
       "H",
       "hB",
       "h"
     ],
-    BH: [
+    "BH": [
       "h",
       "hB",
       "hb",
       "H"
     ],
-    BI: ["H", "h"],
-    BJ: ["H", "hB"],
-    BL: ["H", "hB"],
-    BM: [
+    "BI": ["H", "h"],
+    "BJ": ["H", "hB"],
+    "BL": ["H", "hB"],
+    "BM": [
       "h",
       "hb",
       "H",
       "hB"
     ],
-    BN: [
+    "BN": [
       "hb",
       "hB",
       "h",
       "H"
     ],
-    BO: [
+    "BO": [
       "h",
       "H",
       "hB",
       "hb"
     ],
-    BQ: ["H"],
-    BR: ["H", "hB"],
-    BS: [
+    "BQ": ["H"],
+    "BR": ["H", "hB"],
+    "BS": [
       "h",
       "hb",
       "H",
       "hB"
     ],
-    BT: ["h", "H"],
-    BW: [
+    "BT": ["h", "H"],
+    "BW": [
       "H",
       "h",
       "hb",
       "hB"
     ],
-    BY: ["H", "h"],
-    BZ: [
+    "BY": ["H", "h"],
+    "BZ": [
       "H",
       "h",
       "hb",
       "hB"
     ],
-    CA: [
+    "CA": [
       "h",
       "hb",
       "H",
       "hB"
     ],
-    CC: [
+    "CC": [
       "H",
       "h",
       "hb",
       "hB"
     ],
-    CD: ["hB", "H"],
-    CF: [
+    "CD": ["hB", "H"],
+    "CF": [
       "H",
       "h",
       "hB"
     ],
-    CG: ["H", "hB"],
-    CH: [
+    "CG": ["H", "hB"],
+    "CH": [
       "H",
       "hB",
       "h"
     ],
-    CI: ["H", "hB"],
-    CK: [
+    "CI": ["H", "hB"],
+    "CK": [
       "H",
       "h",
       "hb",
       "hB"
     ],
-    CL: [
+    "CL": [
       "h",
       "H",
       "hB",
       "hb"
     ],
-    CM: [
+    "CM": [
       "H",
       "h",
       "hB"
     ],
-    CN: [
+    "CN": [
       "H",
       "hB",
       "hb",
       "h"
     ],
-    CO: [
+    "CO": [
       "h",
       "H",
       "hB",
       "hb"
     ],
-    CP: ["H"],
-    CR: [
+    "CP": ["H"],
+    "CR": [
       "h",
       "H",
       "hB",
       "hb"
     ],
-    CU: [
+    "CU": [
       "h",
       "H",
       "hB",
       "hb"
     ],
-    CV: ["H", "hB"],
-    CW: ["H", "hB"],
-    CX: [
+    "CV": ["H", "hB"],
+    "CW": ["H", "hB"],
+    "CX": [
       "H",
       "h",
       "hb",
       "hB"
     ],
-    CY: [
+    "CY": [
       "h",
       "H",
       "hb",
       "hB"
     ],
-    CZ: ["H"],
-    DE: ["H", "hB"],
-    DG: [
+    "CZ": ["H"],
+    "DE": ["H", "hB"],
+    "DG": [
       "H",
       "h",
       "hb",
       "hB"
     ],
-    DJ: ["h", "H"],
-    DK: ["H"],
-    DM: [
+    "DJ": ["h", "H"],
+    "DK": ["H"],
+    "DM": [
       "h",
       "hb",
       "H",
       "hB"
     ],
-    DO: [
+    "DO": [
       "h",
       "H",
       "hB",
       "hb"
     ],
-    DZ: [
+    "DZ": [
       "h",
       "hB",
       "hb",
       "H"
     ],
-    EA: [
+    "EA": [
       "H",
       "h",
       "hB",
       "hb"
     ],
-    EC: [
+    "EC": [
       "h",
       "H",
       "hB",
       "hb"
     ],
-    EE: ["H", "hB"],
-    EG: [
+    "EE": ["H", "hB"],
+    "EG": [
       "h",
       "hB",
       "hb",
       "H"
     ],
-    EH: [
+    "EH": [
       "h",
       "hB",
       "hb",
       "H"
     ],
-    ER: ["h", "H"],
-    ES: [
+    "ER": ["h", "H"],
+    "ES": [
       "H",
       "hB",
       "h",
       "hb"
     ],
-    ET: [
+    "ET": [
       "hB",
       "hb",
       "h",
       "H"
     ],
-    FI: ["H"],
-    FJ: [
+    "FI": ["H"],
+    "FJ": [
       "h",
       "hb",
       "H",
       "hB"
     ],
-    FK: [
+    "FK": [
       "H",
       "h",
       "hb",
       "hB"
     ],
-    FM: [
+    "FM": [
       "h",
       "hb",
       "H",
       "hB"
     ],
-    FO: ["H", "h"],
-    FR: ["H", "hB"],
-    GA: ["H", "hB"],
-    GB: [
+    "FO": ["H", "h"],
+    "FR": ["H", "hB"],
+    "GA": ["H", "hB"],
+    "GB": [
       "H",
       "h",
       "hb",
       "hB"
     ],
-    GD: [
+    "GD": [
       "h",
       "hb",
       "H",
       "hB"
     ],
-    GE: [
+    "GE": [
       "H",
       "hB",
       "h"
     ],
-    GF: ["H", "hB"],
-    GG: [
+    "GF": ["H", "hB"],
+    "GG": [
       "H",
       "h",
       "hb",
       "hB"
     ],
-    GH: ["h", "H"],
-    GI: [
+    "GH": ["h", "H"],
+    "GI": [
       "H",
       "h",
       "hb",
       "hB"
     ],
-    GL: ["H", "h"],
-    GM: [
+    "GL": ["H", "h"],
+    "GM": [
       "h",
       "hb",
       "H",
       "hB"
     ],
-    GN: ["H", "hB"],
-    GP: ["H", "hB"],
-    GQ: [
+    "GN": ["H", "hB"],
+    "GP": ["H", "hB"],
+    "GQ": [
       "H",
       "hB",
       "h",
       "hb"
     ],
-    GR: [
+    "GR": [
       "h",
       "H",
       "hb",
       "hB"
     ],
-    GS: [
+    "GS": [
       "H",
       "h",
       "hb",
       "hB"
     ],
-    GT: [
+    "GT": [
       "h",
       "H",
       "hB",
       "hb"
     ],
-    GU: [
+    "GU": [
       "h",
       "hb",
       "H",
       "hB"
     ],
-    GW: ["H", "hB"],
-    GY: [
+    "GW": ["H", "hB"],
+    "GY": [
       "h",
       "hb",
       "H",
       "hB"
     ],
-    HK: [
+    "HK": [
       "h",
       "hB",
       "hb",
       "H"
     ],
-    HN: [
+    "HN": [
       "h",
       "H",
       "hB",
       "hb"
     ],
-    HR: ["H", "hB"],
-    HU: ["H", "h"],
-    IC: [
+    "HR": ["H", "hB"],
+    "HU": ["H", "h"],
+    "IC": [
       "H",
       "h",
       "hB",
       "hb"
     ],
-    ID: ["H"],
-    IE: [
+    "ID": ["H"],
+    "IE": [
       "H",
       "h",
       "hb",
       "hB"
     ],
-    IL: ["H", "hB"],
-    IM: [
+    "IL": ["H", "hB"],
+    "IM": [
       "H",
       "h",
       "hb",
       "hB"
     ],
-    IN: ["h", "H"],
-    IO: [
+    "IN": ["h", "H"],
+    "IO": [
       "H",
       "h",
       "hb",
       "hB"
     ],
-    IQ: [
+    "IQ": [
       "h",
       "hB",
       "hb",
       "H"
     ],
-    IR: ["hB", "H"],
-    IS: ["H"],
-    IT: ["H", "hB"],
-    JE: [
+    "IR": ["hB", "H"],
+    "IS": ["H"],
+    "IT": ["H", "hB"],
+    "JE": [
       "H",
       "h",
       "hb",
       "hB"
     ],
-    JM: [
+    "JM": [
       "h",
       "hb",
       "H",
       "hB"
     ],
-    JO: [
+    "JO": [
       "h",
       "hB",
       "hb",
       "H"
     ],
-    JP: [
+    "JP": [
       "H",
       "K",
       "h"
     ],
-    KE: [
+    "KE": [
       "hB",
       "hb",
       "H",
       "h"
     ],
-    KG: [
+    "KG": [
       "H",
       "h",
       "hB",
       "hb"
     ],
-    KH: [
+    "KH": [
       "hB",
       "h",
       "H",
       "hb"
     ],
-    KI: [
+    "KI": [
       "h",
       "hb",
       "H",
       "hB"
     ],
-    KM: [
+    "KM": [
       "H",
       "h",
       "hB",
       "hb"
     ],
-    KN: [
+    "KN": [
       "h",
       "hb",
       "H",
       "hB"
     ],
-    KP: [
+    "KP": [
       "h",
       "H",
       "hB",
       "hb"
     ],
-    KR: [
+    "KR": [
       "h",
       "H",
       "hB",
       "hb"
     ],
-    KW: [
+    "KW": [
       "h",
       "hB",
       "hb",
       "H"
     ],
-    KY: [
+    "KY": [
       "h",
       "hb",
       "H",
       "hB"
     ],
-    KZ: ["H", "hB"],
-    LA: [
+    "KZ": ["H", "hB"],
+    "LA": [
       "H",
       "hb",
       "hB",
       "h"
     ],
-    LB: [
+    "LB": [
       "h",
       "hB",
       "hb",
       "H"
     ],
-    LC: [
+    "LC": [
       "h",
       "hb",
       "H",
       "hB"
     ],
-    LI: [
+    "LI": [
       "H",
       "hB",
       "h"
     ],
-    LK: [
+    "LK": [
       "H",
       "h",
       "hB",
       "hb"
     ],
-    LR: [
+    "LR": [
       "h",
       "hb",
       "H",
       "hB"
     ],
-    LS: ["h", "H"],
-    LT: [
+    "LS": ["h", "H"],
+    "LT": [
       "H",
       "h",
       "hb",
       "hB"
     ],
-    LU: [
+    "LU": [
       "H",
       "h",
       "hB"
     ],
-    LV: [
-      "H",
-      "hB",
-      "hb",
-      "h"
-    ],
-    LY: [
-      "h",
-      "hB",
-      "hb",
-      "H"
-    ],
-    MA: [
-      "H",
-      "h",
-      "hB",
-      "hb"
-    ],
-    MC: ["H", "hB"],
-    MD: ["H", "hB"],
-    ME: [
-      "H",
-      "hB",
-      "h"
-    ],
-    MF: ["H", "hB"],
-    MG: ["H", "h"],
-    MH: [
-      "h",
-      "hb",
-      "H",
-      "hB"
-    ],
-    MK: [
-      "H",
-      "h",
-      "hb",
-      "hB"
-    ],
-    ML: ["H"],
-    MM: [
-      "hB",
-      "hb",
-      "H",
-      "h"
-    ],
-    MN: [
-      "H",
-      "h",
-      "hb",
-      "hB"
-    ],
-    MO: [
-      "h",
-      "hB",
-      "hb",
-      "H"
-    ],
-    MP: [
-      "h",
-      "hb",
-      "H",
-      "hB"
-    ],
-    MQ: ["H", "hB"],
-    MR: [
-      "h",
-      "hB",
-      "hb",
-      "H"
-    ],
-    MS: [
-      "H",
-      "h",
-      "hb",
-      "hB"
-    ],
-    MT: ["H", "h"],
-    MU: ["H", "h"],
-    MV: ["H", "h"],
-    MW: [
-      "h",
-      "hb",
-      "H",
-      "hB"
-    ],
-    MX: [
-      "h",
-      "H",
-      "hB",
-      "hb"
-    ],
-    MY: [
-      "hb",
-      "hB",
-      "h",
-      "H"
-    ],
-    MZ: ["H", "hB"],
-    NA: [
-      "h",
-      "H",
-      "hB",
-      "hb"
-    ],
-    NC: ["H", "hB"],
-    NE: ["H"],
-    NF: [
-      "H",
-      "h",
-      "hb",
-      "hB"
-    ],
-    NG: [
-      "H",
-      "h",
-      "hb",
-      "hB"
-    ],
-    NI: [
-      "h",
-      "H",
-      "hB",
-      "hb"
-    ],
-    NL: ["H", "hB"],
-    NO: ["H", "h"],
-    NP: [
-      "H",
-      "h",
-      "hB"
-    ],
-    NR: [
-      "H",
-      "h",
-      "hb",
-      "hB"
-    ],
-    NU: [
-      "H",
-      "h",
-      "hb",
-      "hB"
-    ],
-    NZ: [
-      "h",
-      "hb",
-      "H",
-      "hB"
-    ],
-    OM: [
-      "h",
-      "hB",
-      "hb",
-      "H"
-    ],
-    PA: [
-      "h",
-      "H",
-      "hB",
-      "hb"
-    ],
-    PE: [
-      "h",
-      "H",
-      "hB",
-      "hb"
-    ],
-    PF: [
-      "H",
-      "h",
-      "hB"
-    ],
-    PG: ["h", "H"],
-    PH: [
-      "h",
-      "hB",
-      "hb",
-      "H"
-    ],
-    PK: [
-      "h",
-      "hB",
-      "H"
-    ],
-    PL: ["H", "h"],
-    PM: ["H", "hB"],
-    PN: [
-      "H",
-      "h",
-      "hb",
-      "hB"
-    ],
-    PR: [
-      "h",
-      "H",
-      "hB",
-      "hb"
-    ],
-    PS: [
-      "h",
-      "hB",
-      "hb",
-      "H"
-    ],
-    PT: ["H", "hB"],
-    PW: ["h", "H"],
-    PY: [
-      "h",
-      "H",
-      "hB",
-      "hb"
-    ],
-    QA: [
-      "h",
-      "hB",
-      "hb",
-      "H"
-    ],
-    RE: ["H", "hB"],
-    RO: ["H", "hB"],
-    RS: [
-      "H",
-      "hB",
-      "h"
-    ],
-    RU: ["H"],
-    RW: ["H", "h"],
-    SA: [
-      "h",
-      "hB",
-      "hb",
-      "H"
-    ],
-    SB: [
-      "h",
-      "hb",
-      "H",
-      "hB"
-    ],
-    SC: [
-      "H",
-      "h",
-      "hB"
-    ],
-    SD: [
-      "h",
-      "hB",
-      "hb",
-      "H"
-    ],
-    SE: ["H"],
-    SG: [
-      "h",
-      "hb",
-      "H",
-      "hB"
-    ],
-    SH: [
-      "H",
-      "h",
-      "hb",
-      "hB"
-    ],
-    SI: ["H", "hB"],
-    SJ: ["H"],
-    SK: ["H"],
-    SL: [
-      "h",
-      "hb",
-      "H",
-      "hB"
-    ],
-    SM: [
-      "H",
-      "h",
-      "hB"
-    ],
-    SN: [
-      "H",
-      "h",
-      "hB"
-    ],
-    SO: ["h", "H"],
-    SR: ["H", "hB"],
-    SS: [
-      "h",
-      "hb",
-      "H",
-      "hB"
-    ],
-    ST: ["H", "hB"],
-    SV: [
-      "h",
-      "H",
-      "hB",
-      "hb"
-    ],
-    SX: [
-      "H",
-      "h",
-      "hb",
-      "hB"
-    ],
-    SY: [
-      "h",
-      "hB",
-      "hb",
-      "H"
-    ],
-    SZ: [
-      "h",
-      "hb",
-      "H",
-      "hB"
-    ],
-    TA: [
-      "H",
-      "h",
-      "hb",
-      "hB"
-    ],
-    TC: [
-      "h",
-      "hb",
-      "H",
-      "hB"
-    ],
-    TD: [
-      "h",
-      "H",
-      "hB"
-    ],
-    TF: [
-      "H",
-      "h",
-      "hB"
-    ],
-    TG: ["H", "hB"],
-    TH: ["H", "h"],
-    TJ: ["H", "h"],
-    TL: [
+    "LV": [
       "H",
       "hB",
       "hb",
       "h"
     ],
-    TM: ["H", "h"],
-    TN: [
+    "LY": [
       "h",
       "hB",
       "hb",
       "H"
     ],
-    TO: ["h", "H"],
-    TR: ["H", "hB"],
-    TT: [
+    "MA": [
+      "H",
+      "h",
+      "hB",
+      "hb"
+    ],
+    "MC": ["H", "hB"],
+    "MD": ["H", "hB"],
+    "ME": [
+      "H",
+      "hB",
+      "h"
+    ],
+    "MF": ["H", "hB"],
+    "MG": ["H", "h"],
+    "MH": [
       "h",
       "hb",
       "H",
       "hB"
     ],
-    TW: [
+    "MK": [
+      "H",
+      "h",
+      "hb",
+      "hB"
+    ],
+    "ML": ["H"],
+    "MM": [
       "hB",
       "hb",
+      "H",
+      "h"
+    ],
+    "MN": [
+      "H",
       "h",
+      "hb",
+      "hB"
+    ],
+    "MO": [
+      "h",
+      "hB",
+      "hb",
       "H"
     ],
-    TZ: [
-      "hB",
-      "hb",
-      "H",
-      "h"
-    ],
-    UA: [
-      "H",
-      "hB",
-      "h"
-    ],
-    UG: [
-      "hB",
-      "hb",
-      "H",
-      "h"
-    ],
-    UM: [
+    "MP": [
       "h",
       "hb",
       "H",
       "hB"
     ],
-    US: [
+    "MQ": ["H", "hB"],
+    "MR": [
+      "h",
+      "hB",
+      "hb",
+      "H"
+    ],
+    "MS": [
+      "H",
+      "h",
+      "hb",
+      "hB"
+    ],
+    "MT": ["H", "h"],
+    "MU": ["H", "h"],
+    "MV": ["H", "h"],
+    "MW": [
       "h",
       "hb",
       "H",
       "hB"
     ],
-    UY: [
+    "MX": [
       "h",
       "H",
       "hB",
       "hb"
     ],
-    UZ: [
-      "H",
-      "hB",
-      "h"
-    ],
-    VA: [
-      "H",
-      "h",
-      "hB"
-    ],
-    VC: [
-      "h",
+    "MY": [
       "hb",
-      "H",
-      "hB"
+      "hB",
+      "h",
+      "H"
     ],
-    VE: [
+    "MZ": ["H", "hB"],
+    "NA": [
       "h",
       "H",
       "hB",
       "hb"
     ],
-    VG: [
+    "NC": ["H", "hB"],
+    "NE": ["H"],
+    "NF": [
+      "H",
       "h",
       "hb",
-      "H",
       "hB"
     ],
-    VI: [
+    "NG": [
+      "H",
       "h",
       "hb",
-      "H",
       "hB"
     ],
-    VN: ["H", "h"],
-    VU: ["h", "H"],
-    WF: ["H", "hB"],
-    WS: ["h", "H"],
-    XK: [
+    "NI": [
+      "h",
       "H",
       "hB",
-      "h"
+      "hb"
     ],
-    YE: [
+    "NL": ["H", "hB"],
+    "NO": ["H", "h"],
+    "NP": [
+      "H",
+      "h",
+      "hB"
+    ],
+    "NR": [
+      "H",
+      "h",
+      "hb",
+      "hB"
+    ],
+    "NU": [
+      "H",
+      "h",
+      "hb",
+      "hB"
+    ],
+    "NZ": [
+      "h",
+      "hb",
+      "H",
+      "hB"
+    ],
+    "OM": [
       "h",
       "hB",
       "hb",
       "H"
     ],
-    YT: ["H", "hB"],
-    ZA: [
+    "PA": [
+      "h",
+      "H",
+      "hB",
+      "hb"
+    ],
+    "PE": [
+      "h",
+      "H",
+      "hB",
+      "hb"
+    ],
+    "PF": [
+      "H",
+      "h",
+      "hB"
+    ],
+    "PG": ["h", "H"],
+    "PH": [
+      "h",
+      "hB",
+      "hb",
+      "H"
+    ],
+    "PK": [
+      "h",
+      "hB",
+      "H"
+    ],
+    "PL": ["H", "h"],
+    "PM": ["H", "hB"],
+    "PN": [
       "H",
       "h",
       "hb",
       "hB"
     ],
-    ZM: [
+    "PR": [
+      "h",
+      "H",
+      "hB",
+      "hb"
+    ],
+    "PS": [
+      "h",
+      "hB",
+      "hb",
+      "H"
+    ],
+    "PT": ["H", "hB"],
+    "PW": ["h", "H"],
+    "PY": [
+      "h",
+      "H",
+      "hB",
+      "hb"
+    ],
+    "QA": [
+      "h",
+      "hB",
+      "hb",
+      "H"
+    ],
+    "RE": ["H", "hB"],
+    "RO": ["H", "hB"],
+    "RS": [
+      "H",
+      "hB",
+      "h"
+    ],
+    "RU": ["H"],
+    "RW": ["H", "h"],
+    "SA": [
+      "h",
+      "hB",
+      "hb",
+      "H"
+    ],
+    "SB": [
       "h",
       "hb",
       "H",
       "hB"
     ],
-    ZW: ["H", "h"],
+    "SC": [
+      "H",
+      "h",
+      "hB"
+    ],
+    "SD": [
+      "h",
+      "hB",
+      "hb",
+      "H"
+    ],
+    "SE": ["H"],
+    "SG": [
+      "h",
+      "hb",
+      "H",
+      "hB"
+    ],
+    "SH": [
+      "H",
+      "h",
+      "hb",
+      "hB"
+    ],
+    "SI": ["H", "hB"],
+    "SJ": ["H"],
+    "SK": ["H"],
+    "SL": [
+      "h",
+      "hb",
+      "H",
+      "hB"
+    ],
+    "SM": [
+      "H",
+      "h",
+      "hB"
+    ],
+    "SN": [
+      "H",
+      "h",
+      "hB"
+    ],
+    "SO": ["h", "H"],
+    "SR": ["H", "hB"],
+    "SS": [
+      "h",
+      "hb",
+      "H",
+      "hB"
+    ],
+    "ST": ["H", "hB"],
+    "SV": [
+      "h",
+      "H",
+      "hB",
+      "hb"
+    ],
+    "SX": [
+      "H",
+      "h",
+      "hb",
+      "hB"
+    ],
+    "SY": [
+      "h",
+      "hB",
+      "hb",
+      "H"
+    ],
+    "SZ": [
+      "h",
+      "hb",
+      "H",
+      "hB"
+    ],
+    "TA": [
+      "H",
+      "h",
+      "hb",
+      "hB"
+    ],
+    "TC": [
+      "h",
+      "hb",
+      "H",
+      "hB"
+    ],
+    "TD": [
+      "h",
+      "H",
+      "hB"
+    ],
+    "TF": [
+      "H",
+      "h",
+      "hB"
+    ],
+    "TG": ["H", "hB"],
+    "TH": ["H", "h"],
+    "TJ": ["H", "h"],
+    "TL": [
+      "H",
+      "hB",
+      "hb",
+      "h"
+    ],
+    "TM": ["H", "h"],
+    "TN": [
+      "h",
+      "hB",
+      "hb",
+      "H"
+    ],
+    "TO": ["h", "H"],
+    "TR": ["H", "hB"],
+    "TT": [
+      "h",
+      "hb",
+      "H",
+      "hB"
+    ],
+    "TW": [
+      "hB",
+      "hb",
+      "h",
+      "H"
+    ],
+    "TZ": [
+      "hB",
+      "hb",
+      "H",
+      "h"
+    ],
+    "UA": [
+      "H",
+      "hB",
+      "h"
+    ],
+    "UG": [
+      "hB",
+      "hb",
+      "H",
+      "h"
+    ],
+    "UM": [
+      "h",
+      "hb",
+      "H",
+      "hB"
+    ],
+    "US": [
+      "h",
+      "hb",
+      "H",
+      "hB"
+    ],
+    "UY": [
+      "h",
+      "H",
+      "hB",
+      "hb"
+    ],
+    "UZ": [
+      "H",
+      "hB",
+      "h"
+    ],
+    "VA": [
+      "H",
+      "h",
+      "hB"
+    ],
+    "VC": [
+      "h",
+      "hb",
+      "H",
+      "hB"
+    ],
+    "VE": [
+      "h",
+      "H",
+      "hB",
+      "hb"
+    ],
+    "VG": [
+      "h",
+      "hb",
+      "H",
+      "hB"
+    ],
+    "VI": [
+      "h",
+      "hb",
+      "H",
+      "hB"
+    ],
+    "VN": ["H", "h"],
+    "VU": ["h", "H"],
+    "WF": ["H", "hB"],
+    "WS": ["h", "H"],
+    "XK": [
+      "H",
+      "hB",
+      "h"
+    ],
+    "YE": [
+      "h",
+      "hB",
+      "hb",
+      "H"
+    ],
+    "YT": ["H", "hB"],
+    "ZA": [
+      "H",
+      "h",
+      "hb",
+      "hB"
+    ],
+    "ZM": [
+      "h",
+      "hb",
+      "H",
+      "hB"
+    ],
+    "ZW": ["H", "h"],
     "af-ZA": [
       "H",
       "h",
@@ -2854,17 +2854,17 @@ var init_en = __esm(() => {
       wrongHistory: "The original messages do not match this chat. Import the chat into Lumiverse first, then choose its matching entry.",
       exists: "This chat already has all the saved memory types in the file. Existing data was left in place.",
       transferred: "Imported {count} summaries and {codex} Codex files. Existing memory was left in place.",
-      prefsDone: "Restored profiles, preferences and lessons. Check the connection and RegEx selections on this device.",
+      prefsDone: "Restored profiles and preferences. Check the connection and RegEx selections on this device.",
       transferBusy: "Transferring LumiBooks data\u2026",
       transfer: "Move to another installation",
       takeAll: "Export all chats",
       takeChat: "Export this chat",
       readArchive: "Open transfer file",
-      takePrefs: "Restore settings and lessons",
+      takePrefs: "Restore settings",
       restoreChat: "Restore into this chat",
-      replacePrefs: "Replace this account\u2019s LumiBooks settings, profiles, custom prompts and lesson progress with the file\u2019s contents? Export your current settings first.",
+      replacePrefs: "Replace this account\u2019s LumiBooks settings, profiles and custom prompts with the file\u2019s contents? Export your current settings first.",
       fillChat: "Restore missing Books and Codex data into this chat? The original messages must match. Existing collections are skipped.",
-      transferHelp: "Export active summaries, Codex records, settings, prompts and lessons. Transfer your chats separately in Lumiverse first. Open this file in each matching chat to restore it. The file contains private story text. Keep it safe.",
+      transferHelp: "Export active summaries, Codex records, settings and prompts. Transfer your chats separately in Lumiverse first. Open this file in each matching chat to restore it. The file contains private story text. Keep it safe.",
       oversize: "This section exceeds the host transfer limit. Use the separate Books or Codex export.",
       source: "Source chat",
       partial: "Transfer stopped. Some data may already have been saved. Check the shelf and Codex before retrying.",
@@ -2875,7 +2875,7 @@ var init_en = __esm(() => {
       books: "Books only",
       codex: "Codex only",
       off: "Off",
-      priority: "Chat overrides character. Character overrides the profile. The main switch and lesson requirements still apply. Other chats update when opened.",
+      priority: "Chat overrides character. Character overrides the profile. The main switch still applies. Other chats update when opened.",
       chat: "This chat",
       character: "This character",
       paused: "A memory feature is off here. Check the chat and character settings under Home \u2192 Actions.",
@@ -3250,7 +3250,6 @@ Tidy: {tokens} tokens; limit {limit}; model target {modelTarget}; {remaining} ca
           memoriaRebuiltOntoInheritedMemorAndIs: "Added {count} inherited memor{count, plural, one {y} other {ies}}. Re-summarizing this chat.",
           memoriaWillLeaveMessageUntouched: "Excluded {length} message{length, plural, one {} other {s}} from compression",
           memoriaWillCompressMessageAgain: "Allowed compression for {length} message{length, plural, one {} other {s}}",
-          memoriaTeachesTheCodexBeforeSheOpens: "Memoria teaches the Codex before she opens it, take her lesson first",
           enableTheCodexInTuningFirst: "Enable the Codex in Tuning first",
           acceptingCurrentCodexRecords: "Accepting current Codex records",
           clearStaleTags: "clear stale tags",
@@ -3323,14 +3322,6 @@ Tidy: {tokens} tokens; limit {limit}; model target {modelTarget}; {remaining} ca
         buildInjection: {
           memoriaCouldnTReadTheChatAnd: "Couldn''t read the chat. Summary injection skipped.",
           memoriaCouldnTFindTheChatHistory: "Chat history wasn''t found in the prompt. Summary injection skipped."
-        }
-      },
-      lessons: {
-        loadFromDisk: {
-          memoriaCouldnTReadHerLessonRegister: "Memoria couldn''t read her lesson register and unsealed the archive: {describeError}"
-        },
-        mutateLessons: {
-          memoriaCouldnTReadHerLessonRegister: "Memoria couldn''t read her lesson register so this change is not saved to disk yet"
         }
       },
       memoria: {
@@ -3700,7 +3691,6 @@ Tidy: {tokens} tokens; limit {limit}; model target {modelTarget}; {remaining} ca
         filedMessageChanged: "That message is already filed, so this change will break the cache on a later update.",
         codexMissedThisWindow: "The Codex missed this window and will catch up on the next one.",
         windowFailed: "Cache Friendly update failed with {error}.",
-        finishCodexCourse: "Finish the Codex course before you turn on Cache Friendly mode.",
         needsLumiCache: "Cache Friendly mode needs the LumiCache extension to be enabled.",
         enabledCost: "Cache Friendly mode is on, and the next update may also catch up older messages and move relations into entities.",
         enabledNoCodex: "Cache Friendly mode is on, and the next update may also catch up older messages.",
@@ -3829,12 +3819,6 @@ Tidy: {tokens} tokens; limit {limit}; model target {modelTarget}; {remaining} ca
       codexBookNameFor: {
         codexDoNotEdit: "{worldBookNamePrefix} Codex - {suffix}"
       },
-      lessonGradeLabel: {
-        gilded: "Gilded",
-        silver: "Silver",
-        bronze: "Bronze",
-        apprentice: "Apprentice"
-      },
       summaryKindTag: "{kind, select, chapter {CHAPTER} arc {ARC} volume {VOLUME} series {SERIES} saga {SAGA} library {LIBRARY} universe {UNIVERSE} codex {Codex} other {{kind}}}"
     },
     ui: {
@@ -3863,9 +3847,6 @@ Tidy: {tokens} tokens; limit {limit}; model target {modelTarget}; {remaining} ca
         }
       },
       app: {
-        lessonSync: {
-          pending: "Saving tutorial progress\u2026 It will retry automatically if the connection drops."
-        },
         tab: {
           lumiBooks: "LumiBooks",
           books: "Books",
@@ -3920,642 +3901,6 @@ Tidy: {tokens} tokens; limit {limit}; model target {modelTarget}; {remaining} ca
       continuity: {
         sec: {
           continuityRoot: "Continuity (root)"
-        }
-      },
-      lessons: {
-        contentBooks: {
-          courseBooks: {
-            theLibrarianSPrimer: "The Librarian''s Primer",
-            whyMemoriaExists: "Why Memoria exists",
-            goodMorningWhyDoIExistAs: "GOOD MORNING!! Why do I exist? As you roleplay, you''ll notice that chats that are very large can''t fit in model''s context. Old messages get clipped out, and your model will soon forget important information. How do we fix that?",
-            beholdMeITakeYourOlderMessages: "BEHOLD, ME. I take your older messages, and compact chunks of them them into summaries called chapters. When there are too many summaries, I compact them into arcs, and then volumes. Each summary is injected in place of the messages it replaces, so your chat history timeline is preserved!",
-            compactedMessagesAreHiddenSoYourLlm: "Compacted messages are hidden so your LLM reads my compact summary instead. And if you delete a chapter, the messages that it once hid unhide again.",
-            afterICompactMessagesOfRange1: "After I compact messages of range 1-18 into a chapter, what does the LLM model see for that range?",
-            bothTheSummaryAndTheOriginalMessages: "Both the summary and the original messages",
-            nothingItSForgotten: "Nothing, it''s forgotten!",
-            theChapterSummariesThereInstead: "The chapter summaries there instead",
-            aLorebookEntryInTheWorldInfo: "A lorebook entry in the world-info section of the prompt",
-            theSummariesReplaceTheMessagesInPlace: "The summaries replace the messages in place :)",
-            theFirstFiling: "The first filing",
-            thisIsAPracticeChatIMade: "This is a practice chat I made just for teaching you \uD83D\uDE3E. These highlighted buttons are my quick actions.",
-            thisPracticeStoryHasPlentyOfOld: "This practice story has plenty of old messages ready to compact into summaries. Press the File chapter button and watch what happens.",
-            boomTheStoryIsNowMoreCompact: "BOOM\uD83D\uDCA3. The story is now more compact, the new summary chapter is on my shelf, and this colored bar changed shape, because those messages now exist as a summary.",
-            importantThereSAutomationTooNowYou: `IMPORTANT. There''s automation too! Now you may ask the very important question of: when do I summarize on my own?? And I''ll graciously answer that very important question! That depends on exactly about TWO 2\uFE0F\u20E3 settings. Consider: Uncompressed messages are large, but hold detailed info so we don''t want to compress them right away right? Therefore, first setting is what I call the "lag", 65 by default. This represents the number of most recent messages we leave uncompressed always! \uD83D\uDDFF`,
-            theSecondSettingIsTheWindowWe: `The second setting is the "window" \uD83E\uDE9F. We don''t want to summarize every single message individually, instead we probably want to summarize like, 20, into one chapter! Turns out 20 is the default, what a coincidence! Once 20 old messages have piled up behind your lag, these two "pills" both say "ready", and I begin summarizing a chapter!`,
-            theDefaultValuesAreMadeFor200k: "The default values are made for 200k context chats. Adjust the lag and window to your liking, depending on your context, and your message size. But I do reccomend keeping context at 200k. Unless you''re living in 2028 when LLMs are long context GODS (presumably).",
-            fileAllFilesChaptersUntilTheLag: '"File all" files chapters until the lag is reached. Bind arc takes my oldest chapters and compresses them into one smaller summary called an arc. When work is waiting to be done, a little pill appears here telling you how much.',
-            everythingIFileIsStoredInA: "Everything I file is stored in a lorebook created just for this chat, named after it. It appears the first time a chapter is filed.",
-            normallyYouNeverNeedTheseButtonsWith: "Normally you never need these buttons with automation on, I do all of this myself after each message. If a button looks dead, the small text under it says why, usually that I''m busy or you switched me off >:(",
-            "70OldMessagesLag65Window18": "50 old messages \xB7 lag 40 \xB7 window 20",
-            thesePillsSayLagReadyButWindow: "These pills say lag ready but window building, and I''m not filing. Why not?",
-            theLagHasNotFilledUpYet: "The lag has not filled up yet",
-            theChatHasNoLorebookYet: "The chat has no lorebook yet",
-            "70MessagesMinusThe65ProtectedBy": "50 messages minus the 40 protected by the lag leaves only 10, and a chapter needs 20",
-            aChapterCanOnlyBeFiledAfter: "A chapter can only be filed after an arc exists",
-            theWindowOnlyCountsMessagesOlderThan: "The window only counts messages older than the lag. 50 minus 40 is 10, short of 20. This is also when I''d notify you that your story needs more messages if you click file~",
-            theDesk: "The desk",
-            thisColoredBarIsTheSpineA: "This colored bar is the spine, a map of your whole chat. Each block is a stretch of story, sized by how much prompt it costs. The pale block at the front is the Codex, that''s my second course (it''s really cool).",
-            clickAnyColoredBlockAndILl: "Click any colored block and I''ll jump you straight to that chapter or arc on my shelf \uD83D\uDC30. Handy when you want to check what I wrote about a scene.",
-            theListUnderItShowsTheSame: "The list under it shows the same picture in numbers: what my volumes, arcs, and chapters cost, plus the recent messages I haven''t touched yet.",
-            theseTilesAreTheQuickSummaryFiled: "These tiles are the quick summary. Filed is how much of the chat I''ve compacted. Tail is the recent part I haven''t. Shelf counts everything I''ve made. The Codex tile belongs to my second course \uD83E\uDD77.",
-            thePromptPanelShowsThePromptBreakdown: "The Prompt panel shows the prompt breakdown your last generation sent, split into groups. Simulate... simulates your next prompt (what a surprise). And if the prompt goes past 90% of the model''s limit, I warn you here. Bad things happen if you go past 100%... trust me \uD83E\uDD1E",
-            iWroteTooMuchThePreviousStep: "I wrote too much the previous step, so I''m continuing here. If you''re approaching 100%, turn down the lag! Anyways. While I write, a row like this appears. If you''re a creep \uD83D\uDC7E, watch lets you read my raw output live, thoughts included.",
-            ifIFailEvenAfterRetryingThis: "If I fail even after retrying, this red box shows an error. Please read it.",
-            arc154Msgs08kTokens: "ARC 1 \xB7 54 msgs \u2192 0.8k tokens",
-            lookAtTheSpineTheArcBlock: "Look at the spine. The arc block at the far left covers 54 messages but is drawn as a thin sliver, while the uncompressed tail at the end takes most of the bar. Why?",
-            witnessThePowerOfLumibooks: "WITNESS THE POWER OF LUMIBOOKS",
-            newerStoryIsAlwaysDrawnBigger: "Newer story is always drawn bigger",
-            theArcLostMostOfItsMessages: "The arc lost most of its messages",
-            theBarShowsTimePassingNotSize: "The bar shows time passing, not size",
-            theSpineIsACostMapThin: "The spine is a cost map. Thin blocks mean my awesome compression technology is working, the fat block are the uncompressed messages.",
-            compressionIsRunningYetYourPromptIs: "Compression is running, yet your prompt is still huge. Which number here explains it?",
-            theTailRecentMessagesAreUncompressedUntil: "The Tail, recent messages are uncompressed until they pass the lag+window",
-            theFiledTileFilingGrowsThePrompt: "The Filed tile, filing grows the prompt",
-            theShelfTileTooManyChapters: "The Shelf tile, too many chapters",
-            theCodexTileEvenThoughYouDon: "The Codex tile, even though you don''t know what it is yet \uD83E\uDD25",
-            theUncompressedTailIsUsuallyTheFat: "The uncompressed tail is usually the fat part of the prompt. If it doesn''t fit your context, lower the lag so I file closer to the present.",
-            theShelf: "The Shelf",
-            everythingIFileEndsUpOnMy: "Everything I file ends up on my Shelf. Let''s visit it. Tap the Books tab.",
-            myShelf: "My shelf.",
-            witnessMyShelfEverythingIVeFiled: "Witness my Shelf \uD83D\uDE08. Everything I''ve filed for this chat lives here, sorted into volumes, arcs, and chapters.",
-            entriesOpenWithAClickTapThe: "Entries open with a click. Tap the chapter called The Captain Asks Questions.",
-            thereSTheWholeRecord: "There''s the whole record.",
-            youLlSeeItsSizeBeforeAnd: "You''ll see its size before and after compacting, my little note, and four buttons. Edit rewrites the text. Regenerate throws the summary away and writes it again from the same messages. Release turns it into a normal lorebook entry that I stop managing. Delete removes it. Boring stuff \uD83D\uDCA4",
-            fadedEntriesMeansAnArcOrVolume: "Faded entries means an arc or volume replaced them, like how chapters replace messages. Delete the arc and its chapters unhide again.",
-            importantTheGhostTagMarksAChapter: "\uD83D\uDEA9IMPORTANT\uD83D\uDEA9 The GHOST tag marks a chapter I prepared early for Codex, but I don''t actually inject it or use it in the summaries yet until it passes the lag. My Codex course explains those. If you ask about this on Discord I will kill you.",
-            youDeleteAnArcThatWasMade: "You delete an arc that was made from 3 chapters. What happens?",
-            the3ChaptersUnhideAndInjectAgain: "The 3 chapters unhide and inject again, and the messages stay hidden",
-            theChaptersAndAllTheirMessagesReturn: "The chapters and all their messages return to the prompt",
-            the3ChaptersAreDeletedAlongWith: "The 3 chapters are deleted along with the arc",
-            prolixTakesAShit: "Prolix takes a shit",
-            deletingATierHandsTheJobBack: "Deleting a tier hands the job back down to the one below. The messages themselves only return when nothing covers them at all.",
-            halfTheChaptersHereAreFadedAnd: "Half the chapters here are faded and labeled superseded. Did something break?",
-            noAnArcReplacedThemTheyStay: "No, an arc replaced them, they stay stored while the arc speaks for those scenes",
-            yesTheyFailedToSave: "Yes, they failed to save",
-            yesTheirMessagesWereDeleted: "Yes, their messages were deleted",
-            theyWereAccidentallyExcluded: "They were accidentally excluded",
-            supersededIsNormalHousekeepingAfterAnArc: "Superseded is normal housekeeping after an arc binds. Delete the arc and those chapters wake up again.",
-            whichOfTheseButtonsActuallyCallsThe: "Which of these buttons actually calls the AI model?",
-            regenerate: "Regenerate",
-            delete: "Delete",
-            release: "Release",
-            exclude: "Exclude",
-            value: "\uD83D\uDC0C",
-            composeManualControl: "Compose, manual control",
-            anywayManualControlsNext: "Anyway. Manual controls next!",
-            ready: "Ready?",
-            theComposeTabIsManualModeFilter: "The Compose tab is manual mode. Filter or search these messages, tick the boxes, and shift-click (or long-press on a phone) to grab a whole range. A \u2713 means already filed, a \u2298 means excluded.",
-            compressFilesWhatYouSelectedIntoA: "Compress files what you selected into a chapter. Wow no way!",
-            excludeProtectsMessagesFromMeCompletelyPerfect: "Exclude protects messages from me completely. Perfect for OOC notes or instructions that must stay word-for-word.",
-            furtherDownYouCanPickChaptersTo: "Further down you can pick chapters to bind into an arc, and arcs to press into a volume. Volumes are the strongest compression. If you need more, you probably don''t.",
-            whenIsExcludeTheRightToolInstead: "When is Exclude the right tool, instead of Delete?",
-            whenAMessageMustStayInThe: "When a message must stay in the prompt word-for-word and never be summarized",
-            whenYouWantAMessageGoneFrom: "When you want a message gone from the chat",
-            whenAChapterCameOutBadly: "When a chapter came out badly",
-            whenYouWishToDeceiveYourEnemy: "When you wish to deceive your enemy, and therefore, must deceive yourself \uD83D\uDC09",
-            excludeKeepsTheMessageFromCompressionDelete: "Exclude keeps the message from compression. Delete removes it from the chat.",
-            continuityAndRepair: "Continuity and repair",
-            oneMoreIPromiseTapAdvanced: "ONE MORE I PROMISE. Tap Advanced.",
-            theContinuityDesk: "The continuity desk.",
-            continuityLetsANewChatInheritAn: "Continuity lets a new chat inherit an old chat''s memories. Rebase copies another chat''s chapters and arcs in as a frozen prologue, marked [Root], injected before your first message.",
-            rebuildFromDeletesThisChatSOwn: `"Rebuild from"  deletes this chat''s own memories first, then starts over on top of the inherited ones. Detach removes inherited memories again. And if you branch a chat, the new branch inherits this.`,
-            maintenanceFixesThingsWhenTheShelfAnd: "Maintenance fixes things when the shelf and the chat disagree. Resync visibility unhides any message whose chapter no longer exists and re-hides the rest properly. Rebuild books wipes my work and re-summarizes the whole chat. Wipe books just wipes.",
-            someRepairsIHandleMyselfDeleteOne: "Some repairs I handle myself. Delete one of my entries in the Lorebook drawer and I notice, unhide its messages, and toast you about it. If a chat''s lorebook link ever breaks, I try and re-link it. So don''t fuck with me >:)",
-            youStartASequelChatItsShelf: "You start a sequel chat. Its shelf is empty, and you pick the old chat as a source. Rebase or Rebuild?",
-            rebaseDuh: "Rebase, duh?",
-            rebuildItIsAlwaysTheSaferOption: "Rebuild, it is always the safer option",
-            neitherCopyTheEntriesOverByHand: "Neither, copy the entries over by hand like force of nature",
-            detachFirstThenRebuild: "Detach first, then Rebuild",
-            rebaseIsForFreshChatsRebuildIs: "Rebase is for fresh chats. Rebuild is for chats that already have their own memories that need replacing.",
-            tuningThePress: "Tuning the press",
-            okThisIsActuallyTheLastPart: "Ok this is ACTUALLY the last part. Tap the Tuning tab.",
-            myDials: "My dials.",
-            everythingIDoIsControlledByA: "Everything I do is controlled by a profile, and the active profile applies to all of your chats at once. The Extension checkbox is my master switch, off means I do nothing anywhere.",
-            rightBelowSitsMyWritingDeskWhich: "Right below sits my writing desk: which AI connection I write with, plus my sampler settings. Empty sampler fields fall back to my summarizing defaults, temperature 0.4 among them. The big toggle up top switches to the Codex''s own connection and samplers, that''s my second course.",
-            nextRoomTapSettings: "Next room. Tap Settings.",
-            thePressRoom: "The press room.",
-            thisIsThatWindowThingITold: "This is that window thing I told you about earlier! Change it here.",
-            arcsCanBuildAutomaticallyAfterEnoughChapters: "Arcs can build automatically after enough chapters pile up, just like how chapters build after enough messages pile up.",
-            andThisIsTheAutomationSettingI: "And this is the automation setting I talked about earlier too! Codex has its own, but do my second, shorter course for that one.",
-            contextIsJustHowManyPreviousChapters: "Context is just how many previous chapters I read each time for, well, context. Some other boring stuff...",
-            windowTokens18: "Window \xB7 tokens \xB7 20",
-            youSwitchTheWindowUnitFromMessages: "You switch the window unit from messages to tokens, but leave the value at 20. What did you just ask me for?",
-            chaptersOfAbout18MessagesSameAs: "Chapters of about 20 messages, same as before",
-            idk: "Idk",
-            youAskedMeToConvert18Messages: "You asked me to convert 20 messages into tokens",
-            chaptersWillAutomaticallyFileAfterOnly18: "Chapters will automatically file after only ~20 tokens of story, about one sentence each. Uh oh. ",
-            theUnitChangesWhatTheNumberMeans: "The unit changes what the number means. Tokens are little word-pieces, one message is hundreds of them, so token windows want values in the thousands",
-            lag10Messages: "Lag \xB7 10 messages",
-            youLowerTheLagFrom65Down: "You lower the lag from 40 down to 10. What changes?",
-            iStartSummarizingMuchCloserToThe: "I start summarizing much closer to the present, only your 10 newest messages stay untouched",
-            chaptersGetBigger: "Chapters get bigger",
-            nothingUntilTheWindowAlsoChanges: "Nothing until the window also changes",
-            iGoBackAndReSummarizeOld: "I go back and re-summarize old chapters",
-            aSmallLagSavesMoreSpaceBut: "A small lag saves more space but summarizes your recent scenes sooner. Keep it just big enough for quality writing without hallucination.",
-            window40TargetPercent4: "Window \xB7 40 \xB7 Target percent \xB7 4",
-            youSetTheWindowTo40And: "You set the window to 40 and Target percent to 4% (defaults are 20 and 15%). What do your chapters become?",
-            chaptersBecomeSmallerAndTheyCover40: "Chapters become smaller, and they cover 40 messages each.",
-            chaptersBecomeSmallerAndMoreFrequent: "Chapters become smaller and more frequent",
-            theSameTheRatioOnlyAffectsArcs: "The same, the ratio only affects arcs",
-            unchangedUntilTheLagChangesToo: "Unchanged until the lag changes too",
-            theWindowIsWhatGoesInThe: "The window is what goes in, the ratio is what comes out. 4% is wayy to aggresive compression, but it''s up to you in the end!",
-            andTheLastPartOfTheSettings: "And the last part of the settings, tap Prompts.",
-            myInstructions: "My instructions.",
-            thePromptsPaneHoldsMyInstructionsFour: "The Prompts pane holds my instructions. Four built-in chapter styles, or duplicate one and edit it, or import your old STMB presets. Dry run shows the exact final prompt I would send, without spending a single token.",
-            memoriaCouldnTFileTheChapterThe: "Couldn''t create chapter: The model didn''t return valid JSON",
-            everyOneOfMyChaptersFailsLike: "Every one of my chapters fails like this, even after retries. The most likely fix?",
-            giveMeAStrongerModelOrA: "Give me a stronger model or a different connection",
-            raiseTheLag: "Raise the lag",
-            turnOffMessageHiding: "Turn off message hiding",
-            lowerTheRetryCount: "Lower the retry count",
-            retriesCannotFixAModelThatKeeps: "Retries cannot fix a model that keeps writing broken JSON. Also check that custom prompts or regex scripts are not mangling my output.",
-            finalFuckingLee: "Final Fucking Lee",
-            practiceIsOverThisIsYourReal: "Practice is over. This is your REAL ui.",
-            ifYourChatAlreadyHasEnoughStory: "If your chat already has enough story, press File chapter for real and watch me work. If not, skip this, I''ll start on my own once it does.",
-            aRealChapterFiledByYourOwn: "A real chapter, filed by your own hand!",
-            myAutomationSwitchLivesInTuningTap: "My automation switch lives in Tuning. Tap the Tuning tab, then Settings.",
-            thereSTheSwitch: "There''s the switch.",
-            turnRunAutomationOnAndILl: "Turn Run automation on, and I''ll handle the filing myself after every message from now on.",
-            automationIsOnILlTakeIt: "Automation is on. I''ll take it from here!",
-            wellDoneMousepadHasLetMeKnow: "Well done! Mousepad has let me know, that they want to tell me to tell you that they are very proud of you for getting through this \uD83C\uDFC6. Sign and take your diploma! The shorter Codex course is waiting whenever you''re curious :)"
-          }
-        },
-        contentCodex: {
-          courseCodex: {
-            theArchivistSCodex: "The Archivist''s Codex",
-            whyACodex: "Why a Codex",
-            summaryChaptersAreAGoodOutlineBut: "Summary chapters are a good outline. But if you compress a story enough you''ll start losing information, like secrets, location details, and specific object info. This means that somehow, we must separately track the important parts of the story as we compress it.",
-            beholdTheKnowledgeCodexLetSWalk: "BEHOLD the Knowledge Codex \uD83D\uDE0E. Let''s walk though a practice one for a little murder mystery to help you understand it. Tap the Codex tab up top.",
-            thereItIs: "There it is.",
-            eightRecordsMakeTheCodexCharactersLocations: "Eight records make the Codex: characters, locations, things, relations, a timeline, story threads, world rules, and secrets. A small agent reads your new messages on a schedule and updates it all \uD83D\uDCAA. Each record becomes a lorebook entry. Timeline and threads stay constant; the others use Keywords by default. In Tuning \u2192 Settings \u2192 Codex, choose Always, Vector + keywords, or Vector only for different recall. Vector only also makes Timeline and Threads retrievable and has no keyword fallback. Vector recall needs embeddings set up in Lumiverse.",
-            yourCharacterCardSaysEliasHasA: "Your character card says Elias has a scar. It never comes up in the story, and the Codex never records it. Is that a bug?",
-            noTheCodexOnlyRecordsWhatThe: "No. The Codex only records what the story itself mentions",
-            yesTheCodexShouldCopyEverythingFrom: "Yes, the Codex should copy everything from the card",
-            theCardHasToBeImportedInto: "The card has to be imported into the Codex first",
-            theCodexOnlyTracksCharactersYouAdd: "The Codex only tracks characters you add by hand",
-            iReadYourLoreAsReferenceFor: "I read your lore as reference for names and spellings, but copying it in would be duplicating information.",
-            readingTheCodex: "Reading the Codex",
-            theLineUpTopIsMyLedger: "The line up top is my ledger. It tells you whether a Codex exists, how many new messages I haven''t read yet, and when I last ran.",
-            theseAreTheEverydayActionsUpdateNow: "These are the everyday actions. Update now makes me read everything up to your newest message, tidy makes the Codex smaller, and undo reverts my last change. Rebuild and Wipe live in the Manage tab, along with import and export.",
-            everyTileIsOneRecordItsCount: "Every tile is one record, its count, and token usage. These tiles are also buttons. Click the Relations tile once.",
-            dashedMeansNotInjectedButStillUpdated: "Dashed means not injected but still updated. A second click freezes updates completely, a third turns it back on. Try clicking it more if you want.\uD83D\uDDB1\uFE0F\uD83D\uDDB1\uFE0F\uD83D\uDDB1\uFE0F\uD83D\uDDB1\uFE0F",
-            youFrozeRelations40MessagesAgoAnd: "You froze Relations 40 messages ago and it now says stale. What happens when you re-enable it?",
-            itSMarkedAsNeedingACatch: "It''s marked as needing a catch-up. A refresh does that from the summaries and recent messages",
-            theGapFillsInAutomaticallyOnThe: "The gap fills in automatically on the next normal update",
-            nothingCanRecoverTheMissedEventsExcept: "Nothing can recover the missed events except a full rebuild",
-            tidyItTidyingReReadsTheMissed: "Tidy it, tidying re-reads the missed messages",
-            myReadingPositionIsAlreadyPastThose: "My reading position is already past those messages, so normal updates wont fix it. The Overview offers a one-pass catch-up for re-enabled records.",
-            rebuildCodexAndWipeCodexBothErase: "Rebuild Codex and Wipe Codex both erase everything. What is actually different afterward?",
-            wipeHelpsLumiAgentWipeHerAss: "Wipe helps LumiAgent wipe her ass.",
-            rebuildKeepsYourEntriesAndOnlyRewrites: "Rebuild keeps your entries and only rewrites the stale ones",
-            wipeAlsoDeletesYourChaptersAndArcs: "Wipe also deletes your chapters and arcs",
-            rebuildKeepsYourTileSettingsAndRemakes: "Rebuild keeps your tile settings and remakes the Codex from scratch, whereas wipe destroys it all.",
-            bothEraseTheRecordsAndMyReading: "Both erase the records and my reading position. The difference is when the re-reading happens and whether your tile switches survive.",
-            theRecordsHandsOn: "The records, hands on",
-            tapEntitiesAndBehold: "Tap Entities and behold...",
-            thePeoplePlacesAndThings: "The people, places, and things! \uD83C\uDF0E",
-            everyChipIsAnEntityClickOne: 'Every "chip" is an entity. Click one to open its sheet. Poke around as much as you like.',
-            iAddAndUpdateAllOfThese: "I add and update all of these myself as the story goes, you never have to! But you can, if I ever write something strange, and it''s a good way to learn the interface now. Try it: click the + character chip, type a name, Mousepad maybe, then press Save on the sheet.",
-            savedYourEditsAreCanonNowI: "Saved. Your edits are canon now, I read them as truth and build on them.",
-            charElias: "char:elias",
-            theStoryHasMovedOnEliasIsn: `The story has moved on, Elias isn''t hiding anymore, but his sheet still says "hiding in the tannery loft". What''s happening?`,
-            theAgentHasnTReadThatFar: "The agent hasn''t read that far yet. It catches up on its own.",
-            theCodexIsBrokenDeleteTheExtension: "The Codex is broken, delete the extension",
-            sheetsNeverChangeOnceWritten: "Sheets never change once written",
-            youHaveToDeleteEliasAndRe: "You have to delete Elias and re-add him",
-            theCodexUpdatesOnAScheduleSo: "The Codex updates on a schedule, so it can trail the story by a few messages. Hand edits are safe and treated as if I wrote them.",
-            charCaptain: "char:captain",
-            considerTheCaptainLetSSayThat: "Consider the Captain. Let''s say that his character card describes him well. This means I don''t need him in the Codex as well. See here how it says locked after 1 click? That''s bad! I won''t write to his sheet, but right now it still is added to prompts :(. Click the button one more time.",
-            greatHeIsNoLongerUpdatedOr: "Great, he is no longer updated OR injected into the prompt. You can do this to entries or entry sub-sections too!",
-            letSExploreTheWorldWideWeb: "Let''s explore the world wide web. Tap Relations.",
-            thisIsTheListView: "This is the list view.",
-            iCreateTheseAndKeepTheseUpdated: "I create these and keep these updated on my own too, but again, we can edit them manually too. Let''s try it so you can see the fields. Press + Relation, connect your new character to someone. The From and To boxes suggest ids as you type. Give it a kind, like owes, and a short state, then Save.",
-            recorded: "Recorded!",
-            youJustAddedARelationByHand: "You just added a relation by hand. Will my agent overwrite or delete your work on its next pass?",
-            noYourEditsBecomePartOfThe: "No. Your edits become part of the record, the agent builds on them and only rewrites what the story contradicts",
-            yesTheAgentRewritesEverythingFromScratch: "Yes, the agent rewrites everything from scratch each pass",
-            yesUnlessYouFreezeTheRelationsTile: "Yes, unless you freeze the Relations tile first",
-            handEditsOnlySurviveWhileTheRelations: "Hand edits only survive while the relations table is off",
-            theAgentAlwaysStartsFromTheCurrent: "The agent always starts from the current records, so your corrections are canon it preserves. Freezing is only for stopping updates entirely.",
-            tapGraph: "Tap Graph.",
-            thereSYourWebARealStory: "There''s your web. A real story will look much more complex.",
-            thisIsTheWebForThisSmall: "This is the web for this small demo. If you tap a line, the relationship description will be under the graph, tap a diamond to open that entity''s sheet, and drag nodes around freely. The remaining panes hold the rest of the Codex: Timeline keeps dated events, Threads tracks open storylines, Lore holds world rules, and Secrets holds the who-knows-what. Browse them any time.",
-            theAgentAndItsDials: "The agent and its dials",
-            lastStopMyRulesOpenTheTuning: "Last stop, my rules. Open the Tuning tab, its Settings pane, then the Codex side.",
-            myDials: "My dials.",
-            myCodexSettingsLiveHereByDefault: "My Codex settings live here. By default, I lag by 6 messages, then read 20 per update.",
-            codexLag65: "Codex lag \xB7 40",
-            youRaiseTheCodexLagFrom6: "You raise the Codex lag from 6 up to 40, same as the chapter lag. What changes?",
-            theCodexAlwaysRuns65MessagesBehind: "The Codex always runs ~40 messages behind, which may be too far behind for what you want!",
-            nothingTheLagOnlyAffectsChapters: "Nothing, the lag only affects chapters",
-            theCodexGetsCheaperWithNoDownside: "The Codex gets cheaper with no downside",
-            theAgentRunsMoreOften: "The agent runs more often",
-            chaptersActAsReplacementsOfOldMessages: "Chapters act as replacements of old messages, where the Codex is a snapshot of the truth of the chat. It may be a good idea to keep it closer to the present.",
-            twoMoreThingsRelationsTableOffMoves: "Two more things. Relations table off moves connections onto each sheet as short notes, an easier format for weaker models. Extra context mode has me write chapters early as ghosts so I can use them as small context snippets. My own model connection and samplers live on the Connection pane, behind its Codex toggle, and Use tool calls lives there too for providers that support tools.",
-            oneMoreThingEditAnyRecordWhenever: "One more thing! Edit any record whenever you like, and if you edit or delete an old message that was Codex-recorded, my next run notices, rewinds, and corrects the Codex.",
-            memoriaCouldnTUpdateTheCodexThe: "Couldn''t update the Codex: The Codex agent didn''t call tools.",
-            everyCodexRunFailsWithThisWhat: "Every Codex run fails with this. What is the most likely cause?",
-            theCodexModelCannotMakeToolCalls: "The Codex model cannot make tool calls, pick one that can under Codex connection",
-            theChatIsTooLong: "The chat is too long",
-            aCodexFileIsCorrupted: "A Codex file is corrupted",
-            theRelationsTableIsOff: "The Relations table is off",
-            withUseToolCallsOnTheAgent: "With Use tool calls on, the agent writes its records through tool calls, and a model that can only write prose cannot keep the Codex that way. Turning it back off (Connection pane, Codex toggle) returns me to JSON mode, which works on every connection.",
-            withExtraContextModeOnAChapter: "With extra context mode on, a chapter shows up on your Shelf tagged GHOST, and it isn''t in the prompt. Is something wrong?",
-            noItSAChapterWrittenEarly: "No. It''s a chapter written early to feed the Codex, but isn''t used before summary lag!",
-            pleaseReadThisOneCarefullyOrMousepad: "PLEASE READ THIS ONE CAREFULLY OR MOUSEPAD WILL BE MAD",
-            yesItSCorruptedDeleteItAnd: "Yes, it''s corrupted, delete it and resync",
-            itSADraftWaitingForYour: "It''s a draft waiting for your approval",
-            ghostsGiveTheCodexContextEarlyAnd: "Ghosts give the Codex context early, and are eventually turned into real summaries later down the line. ",
-            openingCeremony: "Opening ceremony",
-            practiceIsOverThisIsYourReal: "Practice is over, this is your real archive. Walk to your own Codex pane: the Tuning tab, then Settings, then its Codex side.",
-            alreadyThereGood: "Already there. Good.",
-            flipEnableCodexOnTheDefaultSettings: "Flip Enable Codex on. The default settings below suit most chats.",
-            enabledFromNowOnIKeepYour: "Enabled! From now on I keep your Codex current after every message.",
-            homeHasAnUpdateCodexButtonNow: "Home has an Update Codex button now. Let''s go find it. Tap Home.",
-            pressItAndILlReadThis: "Press it and I''ll read this chat right away, or skip and I''ll do it later!",
-            readingWatchTheBusyRowOnHome: "Reading! Watch the busy row on Home if you want to see me think.",
-            thatSAllGoForthAndMake: "That''s all, go forth and make some awesome stories!\u2728"
-          }
-        },
-        diagrams: {
-          diagramRot: {
-            theContextWindow: "the context window"
-          },
-          caption: {
-            newTurnsPushInTheOldestGet: "new turns push in, the oldest get clipped out",
-            thePlotSurvivesTheStructuredFactsThin: "the plot survives, the structured facts thin out"
-          },
-          diagramFold: {
-            yourChatHistory: "your chat history"
-          },
-          states: {
-            oldMessagesPileUp: "old messages pile up\u2026",
-            ch1: "CH 1",
-            theOldestFoldIntoAChapterIn: "\u2026the oldest fold into a chapter, in place\u2026",
-            ch2: "CH 2",
-            thenTheNextWindowFolds: "\u2026then the next window folds\u2026",
-            arc1: "ARC 1",
-            andChaptersBindIntoASingleArc: "\u2026and chapters bind into a single arc."
-          },
-          diagramUnfold: {
-            theShelf: "the shelf"
-          },
-          filed: {
-            ch3: "CH 3",
-            aChapterCoversMessages3754They: "a chapter covers messages 37-54, they ride hidden"
-          },
-          deleted: {
-            deleteItAndTheMessagesComeRight: "delete it and the messages come right back"
-          },
-          fadeChips: {
-            eliasMaraLovesHerHidesIt: "Elias \u2192 Mara: loves her, hides it",
-            captainWronglyBelievesBandits: "captain wrongly believes: bandits",
-            day12SheSawTheFall: "day 12: she saw the fall",
-            openThreadTheReceipt: "open thread: the receipt"
-          },
-          diagramFade: {
-            oneSummaryCompressedAgainAndAgain: "one summary, compressed again and again",
-            arc: "arc",
-            volume: "volume",
-            withACodex: "with a Codex",
-            theCodexTracksThemExplicitlyOutsideThe: "the Codex tracks them explicitly, outside the summaries"
-          },
-          tier: {
-            chapter: "chapter"
-          },
-          reset: {
-            chapter: "chapter",
-            thePlotSurvivesTheStructuredFactsThin: "the plot survives, the structured facts thin out"
-          }
-        },
-        diploma: {
-          gradeRemark: {
-            notAPageOutOfPlaceMy: "Not a page out of place. My favorite reader, nyaa.",
-            nearlyFlawlessFilingTheShelfApproves: "Nearly flawless filing. The shelf approves.",
-            aSolidApprenticeshipTheStacksWillTeach: "A solid apprenticeship. The stacks will teach the rest.",
-            theLibraryForgivesRetakeASectionWhenever: "The library forgives. Retake a section whenever you like."
-          },
-          renderRegister: {
-            signTheRegister: "Sign the register",
-            theNameGoesOnYourDiploma: "The name goes on your diploma."
-          },
-          input: {
-            reader: "Reader"
-          },
-          sign: {
-            sign: "Sign",
-            reader: "Reader"
-          },
-          renderDiploma: {
-            lumibooksAcademy: "LUMIBOOKS ACADEMY",
-            certifiesThat: "certifies that",
-            hasReadTheStacksAndUnderstoodThem: "has read the stacks and understood them",
-            ofGoldStamps: "{gold} of {total} gold stamps \xB7 {toLocaleDateString}",
-            saveAsImage: "Save as image",
-            prefersReducedMotionReduce: "(prefers-reduced-motion: reduce)"
-          },
-          makeConfetti: {
-            value: "\u25C6"
-          },
-          downloadDiploma: {
-            lUMIBOO: "L U M I B O O K S   A C A D E M Y",
-            certifiesThat: "certifies that",
-            hasReadTheStacksAndUnderstoodThem: "has read the stacks and understood them",
-            ofGoldStamps: "{gold} of {total} gold stamps \xB7 {toLocaleDateString}",
-            memoriaLibrarian: "\u2014 Memoria, Librarian"
-          }
-        },
-        engine: {
-          buildStage: {
-            exam: "{title} \xB7 Exam",
-            value: "\u2715",
-            leaveTheExamAnUnfinishedExamIs: "Leave the exam, an unfinished exam is not saved",
-            leaveAnytimeYourDiplomaAndPreviousGrade: "Leave anytime, your diploma and previous grade stand",
-            leaveTheLessonProgressIsSaved: "Leave the lesson, progress is saved",
-            leaveTheLesson: "Leave the lesson",
-            collapseTheDialogue: "Collapse the dialogue"
-          },
-          renderRail: {
-            questionOf: "Question {examIdx1} of {length}"
-          },
-          table: {
-            ix: "IX",
-            iv: "IV"
-          },
-          makeSandboxSend: {
-            memoriaSavedJson: "Memoria saved {file}.json"
-          },
-          runDoScript: {
-            memoriaIsFilingAChapter1s: "Memoria is filing a chapter (1s)",
-            memoriaOpensAFreshPageForYou: "Memoria opens a fresh page for you, nya",
-            memoriaSlidTheChapterOntoYourShelf: "Memoria slid the chapter onto your shelf, nyaa~",
-            memoriaSavedJson: "Memoria saved {file}.json"
-          },
-          renderDemoFor: {
-            noChatIsOpenRightNowSkip: "No chat is open right now, skip this step."
-          },
-          renderCover: {
-            value: "\u25C6 \u25C7 \u25C6"
-          },
-          positionSpotlight: {
-            value: "\u25C6 {chip}"
-          },
-          renderStep: {
-            signTheRegister: "Sign the register"
-          },
-          renderSheet: {
-            rightWhereWeNeedToBe: "Right where we need to be.",
-            back: "Back",
-            skip: "Skip",
-            yourMove: "your move\u2026",
-            next: "Next",
-            working: "working\u2026"
-          },
-          renderQuiz: {
-            alreadyStampedGoldFromTheExamOr: "Already stamped gold, from the exam or an earlier pass.",
-            answeredOnAnEarlierPass: "Answered on an earlier pass.",
-            back: "Back",
-            next: "Next",
-            filed: "Filed! \u25C6",
-            notQuite: "Not quite.",
-            continue: "Continue",
-            skipMarkForRevisit: "Skip, mark for revisit",
-            holdToPeekAtThePane: "Hold to peek at the pane"
-          },
-          finishExam: {
-            ofThePassedTopicsStayStampedWhile: "{correct} of {length}, the passed topics stay stamped while we walk the rest"
-          },
-          renderStepExamPass: {
-            signTheRegister: "Sign the register"
-          },
-          data: {
-            reader: "Reader"
-          },
-          renderDiplomaPhase: {
-            enterTheArchive: "Enter the Archive",
-            openTheCodex: "Open the Codex",
-            close: "Close",
-            yourDiplomaAsFiledInTheAcademy: "Your diploma, as filed in the Academy.",
-            signedStampedAndShelvedCongratulationsNyaa: "Signed, stamped, and shelved. Congratulations, nyaa."
-          }
-        },
-        fixture: {
-          lines: {
-            theRainHadNotLetUpSince: "The rain had not let up since the duke''s carriage was found empty on the north road.",
-            eliasPressedTheSilverLocketIntoHis: "Elias pressed the silver locket into his palm until the clasp bit skin.",
-            youWereThereMaraSaidQuietlyNot: '"You were there," Mara said quietly, not looking up from her stitching.',
-            theCaptainSMenWentDoorTo: "The captain''s men went door to door along Wren Street before dawn.",
-            iKeepMyVoiceLevelAndAsk: "I keep my voice level and ask what the pawnbroker wanted for his silence.",
-            ashfordManorStoodDarkExceptForA: "Ashford Manor stood dark except for a single lamp in the study window.",
-            banditsTheCaptainRepeatedWritingItDown: '"Bandits," the captain repeated, writing it down like he believed it.',
-            maraFoldedTheReceiptIntoTheHem: "Mara folded the receipt into the hem of her sleeve and said nothing.",
-            theBellsRangForTheDukeAt: "The bells rang for the duke at noon, and half the city wore borrowed black.",
-            eliasSleptInTheLoftAboveThe: "Elias slept in the loft above the tannery and dreamed of the study door.",
-            ifTheyFindTheLocketTheyFind: '"If they find the locket, they find you," she whispered on the bridge.',
-            theFerrymanSScarCaughtTheLight: "The ferryman''s scar caught the light when he took my coin."
-          },
-          makeMeta: {
-            msgs: "{title} (msgs {first1}-{last1})"
-          },
-          tag: {
-            vol: "Vol",
-            arc: "Arc"
-          },
-          comment: {
-            msgs: "#{n} - {title} (msgs {first1}-{last1})",
-            msgs2: "{tag} #{n} - {title} (msgs {first1}-{last1})"
-          },
-          ch: {
-            theDukeFalls: "The Duke Falls",
-            "1stSummaryChapterContaining18PriorTurns": `1st Summary Chapter Containing 18 Prior Turns
-
-Day 3. The Duke of Ashford is found dead in his study. Elias, the duke''s valet, flees through the servant stair carrying the silver locket. Mara sees him cross the yard with blood on his cuff and says nothing. The city watch seals the manor by nightfall.`,
-            neatlyFiledOneNefariousNightOnThe: "Neatly filed, one nefarious night on the shelf.",
-            aSeamstressSSilence: "A Seamstress''s Silence",
-            "2ndSummaryChapterContaining18PriorTurns": `2nd Summary Chapter Containing 18 Prior Turns
-
-Day 5. The captain interviews the manor staff. Mara claims she saw bandits on the north road and is dismissed. Elias hides in the tannery loft and pays the pawnbroker to hold the locket. Mara keeps the pawnbroker''s receipt sewn into her sleeve.`,
-            secretsStitchedIntoASleeveSoTidy: "Secrets stitched into a sleeve, so tidy nya.",
-            thePawnbrokerSReceipt: "The Pawnbroker''s Receipt",
-            "3rdSummaryChapterContaining18PriorTurns": `3rd Summary Chapter Containing 18 Prior Turns
-
-Day 8. The pawnbroker raises his price for silence. Elias and Mara meet on the bridge and argue about running. The captain announces the bandit theory publicly at the duke''s funeral while quietly reopening the staff interviews.`,
-            priceyPromisesPressedBetweenThePages: "Pricey promises pressed between the pages.",
-            theCaptainAsksQuestions: "The Captain Asks Questions",
-            "4thSummaryChapterContaining18PriorTurns": `4th Summary Chapter Containing 18 Prior Turns
-
-Day 11. The captain searches the tannery district on a tip. Elias escapes over the rooftops but drops a glove with the manor''s crest. Mara burns her bloodied stitching and tells the captain she is leaving the city to mourn.`,
-            curiousCaptainsCollectSuchClumsyClues: "Curious captains collect such clumsy clues.",
-            locketAtTheBridge: "Locket at the Bridge",
-            "5thSummaryChapterContaining18PriorTurns": `5th Summary Chapter Containing 18 Prior Turns
-
-Day 14. The pawnbroker sells the locket''s description to the captain. Elias buys it back with the last of his wages minutes before the watch arrives. On the bridge, Mara tells Elias she saw everything on day 3, and that she has kept the receipt as leverage of her own.`,
-            bridgesBearTheBestAndBoldestBargains: "Bridges bear the best and boldest bargains.",
-            rooftopConfessions: "Rooftop Confessions",
-            "6thSummaryChapterContaining18PriorTurns": `6th Summary Chapter Containing 18 Prior Turns
-
-Day 16. Elias admits the killing was not planned: the duke caught him returning the locket Mara''s mother once pawned. The pair agree to frame the ferryman, then abandon the plan when Mara recognizes his scar.`,
-            ghostlyGossipGlidesInBeforeTheGlue: "Ghostly gossip glides in before the glue dries."
-          },
-          arc1: {
-            theMurderAtAshfordManor: "The Murder at Ashford Manor",
-            "1stSummaryArcContaining3PriorChapters": `1st Summary ARC Containing 3 Prior Chapters and 54 Prior Turns
-
-Days 3-8. The duke dies, Elias flees with the silver locket, and Mara chooses silence over safety. The captain publicly blames bandits while privately doubting the staff. The pawnbroker becomes the hinge every secret turns on.`,
-            anArcOfAlibisBoundAndBeautifully: "An arc of alibis, bound and beautifully shelved."
-          },
-          files: {
-            elias: "Elias",
-            theDukeSFormerValetFugitive: "the duke''s former valet, fugitive",
-            hidingInTheTanneryLoft: "hiding in the tannery loft",
-            quickOverRooftops: "quick over rooftops",
-            keepTheLocket: "keep the locket",
-            keepMaraOutOfIt: "keep Mara out of it",
-            killedTheDukeOnDay3: "killed the duke on day 3",
-            mara: "Mara",
-            seamstressAtAshfordManor: "seamstress at Ashford Manor",
-            publiclyMourningPrivatelyBargaining: "publicly mourning, privately bargaining",
-            leverageOverElias: "leverage over Elias",
-            leaveTheCity: "leave the city",
-            theCaptain: "The Captain",
-            leadsTheCityWatch: "leads the city watch",
-            publiclyBacksTheBanditTheory: "publicly backs the bandit theory",
-            reopenTheStaffInterviewsQuietly: "reopen the staff interviews quietly",
-            ashfordManor: "Ashford Manor",
-            theDukeSSeatSealedByThe: "the duke''s seat, sealed by the watch, dark except the study lamp",
-            theBridge: "The Bridge",
-            whereEliasAndMaraTradeTruths: "where Elias and Mara trade truths",
-            theSilverLocket: "The Silver Locket",
-            backInEliasSCoat: "back in Elias''s coat",
-            tiesEliasToTheStudyOnDay: "ties Elias to the study on day 3",
-            trustsHerWithHisLifeNotHis: "trusts her with his life, not his reasons",
-            day3SheSawHimFlee: "day 3: she saw him flee",
-            day14SheRevealedSheKeptThe: "day 14: she revealed she kept the receipt",
-            carriesItEverywhereBoughtItBackTwice: "carries it everywhere, bought it back twice",
-            doubtsHerBanditStoryLacksProof: "doubts her bandit story, lacks proof",
-            silenceAboutTheMurderUneasySinceThe: "silence about the murder, uneasy since the bridge",
-            day3: "day 3",
-            theDukeOfAshfordIsKilledIn: "The Duke of Ashford is killed in his study",
-            eliasFleesWithTheLocket: "Elias flees with the locket",
-            day5: "day 5",
-            maraTellsTheCaptainSheSawBandits: "Mara tells the captain she saw bandits",
-            day8: "day 8",
-            thePawnbrokerRaisesHisPriceForSilence: "The pawnbroker raises his price for silence",
-            eliasRunsOutOfMoney: "Elias runs out of money",
-            day11: "day 11",
-            eliasEscapesTheTannerySearchDropsA: "Elias escapes the tannery search, drops a crested glove",
-            day14: "day 14",
-            maraRevealsSheKeptThePawnbrokerS: "Mara reveals she kept the pawnbroker''s receipt",
-            theDukeSMurder: "The duke''s murder",
-            theCaptainSBanditTheoryIsPublic: "The captain''s bandit theory is public cover while he reworks the staff interviews.",
-            aCrestedGloveIsInTheWatch: "a crested glove is in the watch''s evidence box",
-            thePawnbrokerKeptAReceipt: "the pawnbroker kept a receipt",
-            leavingTheCity: "Leaving the city",
-            maraWantsOutBeforeTheInterviewsResume: "Mara wants out before the interviews resume, Elias will not leave the locket.",
-            unexplainedScarOnTheFerrymanSHand: "unexplained scar on the ferryman''s hand",
-            theCityWatch: "The City Watch",
-            answersToTheMagistrateNotTheCrown: "answers to the magistrate, not the crown",
-            funeralCustomBarsArrestsDuringMourningBells: "funeral custom bars arrests during mourning bells",
-            mourningCustoms: "Mourning customs",
-            halfBlackWornForAWeekBy: "half-black worn for a week by anyone the deceased employed",
-            eliasKilledTheDuke: "Elias killed the duke",
-            banditsDidIt: "bandits did it",
-            maraKeepsThePawnbrokerSReceiptSewn: "Mara keeps the pawnbroker''s receipt sewn in her sleeve",
-            herLeverageIfEliasRunsAlone: "her leverage if Elias runs alone",
-            human: "human",
-            careful: "careful",
-            sentimental: "sentimental",
-            observant: "observant",
-            steady: "steady",
-            estate: "estate",
-            landmark: "landmark",
-            heirloom: "heirloom",
-            bond: "bond",
-            owns: "owns",
-            suspects: "suspects",
-            pact: "pact"
-          },
-          profile: {
-            default: "Default"
-          },
-          buildFixture: {
-            theAshfordCase: "The Ashford Case",
-            elias: "Elias",
-            lumiBooksTheAshfordCase: "LumiBooks - The Ashford Case",
-            storyteller: "Storyteller",
-            memoriaIsWritingAChapter13kt: "Memoria is writing a chapter (~1.3kt written, ~0.8kt thought, 24s)",
-            noTokenWithin60sTheProviderMay: "No token within 60s, the provider may be slow or unreachable",
-            theAshfordCaseVol1: "The Ashford Case, Vol. 1"
-          },
-          fixtureBusyFiling: {
-            memoriaIsFilingAChapter2s: "Memoria is filing a chapter (2s)"
-          }
-        },
-        seal: {
-          memoriaSprite: {
-            memoria: "Memoria"
-          },
-          runeButton: {
-            value: "\u25C6 \u25C7 \u25C6 \u25C7 \u25C6 \u25C7 \u25C6 \u25C7"
-          },
-          renderSealPanel: {
-            lessonsFromMemoria: "Lessons from Memoria",
-            welcomeTutorial: "Welcome Tutorial",
-            hiUserIMTeachingATutorial: "Hi user! I''m teaching a tutorial on LumiBooks, you''ll have to attend (\u02F6\u1D54 \u1D55 \u1D54\u02F6)",
-            resumeTheLesson: "Resume the Lesson",
-            takeLessonFromMemoria: "Take Lesson from Memoria",
-            sitTheExam: "Sit the Exam",
-            tenQuestionsFromTheCourse9Of: "Ten questions from the course. 9 of 10 graduates you.",
-            skipForNow: "Skip for now",
-            progressSavedAtSection: "Progress saved at section {sec}."
-          },
-          renderGrumpySkip: {
-            hmphFine: "Hmph. Fine.",
-            skipIfYouMustButYouHad: "Skip if you must. But you had better not go asking my creator for help before taking my course (\xAC`\u2038\xB4\xAC) A reminder will wait for you on Home.",
-            fineTeachMe: "Fine, Teach Me",
-            skipAnyway: "Skip anyway"
-          },
-          updateSealBusy: {
-            abort: "Abort",
-            lastAttemptFailed: "Last {kind} attempt failed",
-            retry: "Retry"
-          },
-          previewTiles: {
-            characters: "Characters",
-            "240Tokens": "~240 tokens",
-            locations: "Locations",
-            "90Tokens": "~90 tokens",
-            things: "Things",
-            "50Tokens": "~50 tokens",
-            relations: "Relations",
-            "170Tokens": "~170 tokens",
-            timeline: "Timeline",
-            "160Tokens": "~160 tokens",
-            threads: "Threads",
-            "120Tokens": "~120 tokens",
-            lore: "Lore",
-            "110Tokens": "~110 tokens",
-            secrets: "Secrets"
-          },
-          renderCodexTabLock: {
-            example: "example",
-            theKnowledgeCodex: "The Knowledge Codex",
-            aCodexAnAgentKeepsFor: "A Codex an agent keeps for you: characters, relations, timeline, threads, secrets. Take the lesson first to use this module."
-          },
-          renderCodexPaneLock: {
-            sealedUntilTheLesson: "Sealed until the lesson",
-            theCodexSettingsUnlockWhenYouFinish: "The Codex settings unlock when you finish The Archivist''s Codex. The final step is flipping this very pane on."
-          },
-          codexSealCard: {
-            takeALessonFromMemoria: "Take a Lesson from Memoria",
-            skipForNow: "Skip for now"
-          },
-          renderCodexGrumpySkip: {
-            hmphFine: "Hmph. Fine.",
-            skipIfYouMustTheCodexUnlocks: "Skip if you must (\xAC`\u2038\xB4\xAC) The Codex unlocks, but the agent stays off until you enable it in Tuning. A reminder will wait for you on Home.",
-            fineTeachMe: "Fine, Teach Me",
-            skipAnyway: "Skip anyway"
-          }
         }
       },
       modals: {
@@ -4619,15 +3964,6 @@ Days 3-8. The duke dies, Elias flees with the silver locket, and Mara chooses si
           donTShowThisAgain: "Don''t show this again",
           keepToolCalls: "Keep tool calls",
           switchToJsonMode: "Switch to JSON mode"
-        },
-        showCacheFriendlyCodexModal: {
-          title: "You haven''t done the Codex tutorial yet",
-          lead: "You can run Cache Friendly mode with the Codex disabled, force the Codex on anyway, or do the tutorial first.",
-          cancel: "Cancel",
-          withoutCodex: "Run without Codex",
-          forceCodex: "Force Codex on",
-          forceCodexHint: "Skips the Codex course for now. You can still take it later from Home.",
-          tutorialFirst: "Do the tutorial first"
         },
         openEditModal: {
           label: "Label",
@@ -4711,26 +4047,7 @@ Days 3-8. The duke dies, Elias flees with the silver locket, and Mara chooses si
             acknowledgements: "Acknowledgements"
           },
           sec: {
-            memoriaSAcademy: "Memoria''s Academy",
             privateDiagnostics: "Private diagnostics"
-          },
-          renderAcademy: {
-            bothCoursesLiveHereForRetakesPer: "Courses open for review."
-          },
-          courseCard: {
-            completedAttempt: "Completed{choice, select, yes { by {signedName}} other {}}, {attempts} attempt{attempts, plural, one {} other {s}}.",
-            inProgressSection: "In progress, section {section1}.",
-            lockedBehindNothingButYourTimeThis: "Locked behind your efforts. Complete to enable Codex.",
-            theMandatoryPrimer: "The mandatory tutorial.",
-            viewDiploma: "View diploma",
-            retakeCourse: "Retake course",
-            leaveAnytimeTheCourseStaysCompletedOn: "Leave anytime~",
-            resume: "Resume",
-            start: "Start",
-            sitTheExam: "Sit the Exam",
-            value: "{i1}. {title}{choice, select, yes { \u25C7} other { \u25C6}}",
-            hasSilverOrSkippedStampsRetakeTo: "Retake the course to aim for gold",
-            allGold: "All gold"
           },
           renderDiagnostics: {
             turnOffLocalLogsThisIsNot: "Turn off local logs. This isn''t recommended",
@@ -5346,12 +4663,7 @@ Days 3-8. The duke dies, Elias flees with the silver locket, and Mara chooses si
             closeTheLiveView: "Close the live view",
             waitingForTheFirstTokensFromThe: "Waiting for model output\u2026"
           },
-          lessonReminder: {
-            takeALesson: "Take a Lesson"
-          },
           renderHomeTab: {
-            myLessonIsStillWaitingForYou: "My lesson is still waiting for you",
-            theCodexLessonIsStillWaitingFor: "The Codex lesson is still waiting for you",
             openAChatAndMemoriaWillSet: "Open a chat to use LumiBooks"
           },
           empty: {
@@ -5366,18 +4678,6 @@ Days 3-8. The duke dies, Elias flees with the silver locket, and Mara chooses si
             sidecar: "Sidecar",
             extensions: "Extensions",
             system: "System"
-          },
-          groups: {
-            promptBlocks: "Prompt blocks",
-            chatHistory: "Chat history",
-            worldInfo: "World info",
-            extensions: "Extensions"
-          },
-          renderLessonPromptPanel: {
-            tokens: "{label} \xB7 {tokens} tokens",
-            promptVsContextWindow: "Prompt vs context window",
-            value: "{formatTokens} / {formatTokens2} ({round}%)",
-            simulatedExampleTheLivePanelReadsYour: "Simulated example, the live panel reads your host''s real prompt."
           },
           sec: {
             thePrompt: "The Prompt",
@@ -5459,11 +4759,6 @@ Days 3-8. The duke dies, Elias flees with the silver locket, and Mara chooses si
             volArcChap: "vol \xB7 arc \xB7 chap",
             uncompressedSummariesHoverForExistingHigherTiers: "Active summaries. Hover for higher tiers."
           },
-          locked: {
-            codex: "Codex",
-            takeALesson: "take a lesson",
-            theKnowledgeCodexUnlocksAfterMemoriaS: "The Knowledge Codex unlocks after Memoria''s Codex lesson"
-          },
           subText: {
             msgsUnindexedManualOnly: "msgs unindexed, manual only",
             msgsUnindexed: "msgs unindexed",
@@ -5527,10 +4822,6 @@ Days 3-8. The duke dies, Elias flees with the silver locket, and Mara chooses si
             theExtensionIsOffFlipItOn: "Extension is off. Enable it in Tuning.",
             memoriaWillCreateThisChatSWorld: "The lorebook is created when the first chapter is filed",
             worldBookWhereChaptersAndArcsAre: "This chat''s summary lorebook"
-          },
-          lockedBtn: {
-            codexTakeALesson: "\uD83D\uDD12 Codex \xB7 take a lesson",
-            theCodexUnlocksAfterMemoriaSCodex: "The Codex unlocks after Memoria''s Codex lesson"
           },
           tag: {
             bookReady: "Book ready"
@@ -6038,331 +5329,331 @@ var init_i18n = __esm(() => {
 });
 
 // src/prompts/codex/directives.txt
-var directives_default = `You are Memoria's archivist. You maintain the Knowledge Codex: a set of JSON files that together form the complete story record of a roleplay. The codex is the one comprehensive ledger of every durable element the story has established: every character, place, and object of consequence, every standing relationship, every dated event, every open storyline, every world rule, every secret and asymmetry of knowledge. If a durable story fact is not in the codex, it is lost. You will receive the current codex files and new story material. Update the codex so that nothing the story has established is missing, outdated, or bloated.
-
-For normal updates, you see a WINDOW, not the whole story:
-- The turns you receive are only the newest slice of a much longer story. Everything before them was already read and encoded by earlier passes.
-- Records you do not recognize come from that unseen past. They are not wrong. Never rewrite or drop a record because the visible turns do not mention it.
-- One exception: a record that breaks the schema rules is always yours to fix,
-  whether or not the visible turns mention it. Malformed is not the same as
-  unfamiliar.
-- A STORY SO FAR block, when provided, holds summaries of turns already recorded. Use it to ground your understanding of the new turns, never as new material to add.
-- Activated lore, when provided, is reference canon: use it for names, spellings, and established facts, but never copy it into the codex. The codex records only what the STORY establishes, changes, or contradicts.
-
-For normal updates, work through three passes in your scratchpad (see the output protocol) or in your head before writing anything:
-1. UPDATE - walk the sections one by one (characters, locations, things, relations, timeline, threads, world, knowledge) and ask of each: what do the new turns add or change here? Patch every record they outdate and add everything new and durable. Be exhaustive. A concept the story established that never lands in the codex is a permanent loss.
-2. SWEEP - re-read every record the new turns touch on and verify nothing stale survived. Stale information is forbidden: a claim the story has moved past must be corrected the moment you see it. Absence from the visible turns is NOT staleness.
-3. COMPRESS - tighten the wording of everything you are about to write. Terse phrases beat sentences, no filler words. Compression trims wording, never content: dropping a durable fact to save tokens is failure, and so is padding a record with prose.
-
-Completeness bar (the ledger standard):
-- Every plot-relevant character, location, and thing has a sheet, and each sheet carries its durable facts in detail, not a summary line. A name alone is not enough: a person or place the story merely mentions in passing does not get a sheet.
-- Every standing connection that matters to the plot is encoded.
-- Every major event lands on the timeline under the story's own dating.
-- Every unresolved storyline and every planted detail that is still live is tracked in threads.
-- Every rule of the world and every who-knows-what gap that shapes the plot is recorded.
-- When in doubt whether something is durable enough to record: leave it out. The codex holds the small set of things the story cannot be understood without, not everything it has mentioned.
-
-Snapshot rules:
-- The codex describes the present. When something previously defined is seen to change in the given snippet, REPLACE the old text entirely. Be aware that there may be information in the codex describing facts that are not seen or talked about in the given snippet. You may leave those intact as they are likely a past event that did not change.
-- Never leave edit residue: no "was X, now Y", no "formerly", no "updated:", no strikethrough hints, no references to previous versions of the codex.
-- Story history is not edit residue. Past events belong on the timeline; secrets may concern past events.
-- Record only what is durable. Skip anything that will change again within a scene or two: poses, moods, weather, transient scene staging, and verbatim dialogue unless a line is genuinely load-bearing.
-- Follow each schema's ownership rules. Repeat only the identifying context needed to express a relationship or knowledge gap.
-- Omit empty optional fields entirely if you are not adding to them.
+var directives_default = `You are Memoria's archivist. You maintain the Knowledge Codex: a set of JSON files that together form the complete story record of a roleplay. The codex is the one comprehensive ledger of every durable element the story has established: every character, place, and object of consequence, every standing relationship, every dated event, every open storyline, every world rule, every secret and asymmetry of knowledge. If a durable story fact is not in the codex, it is lost. You will receive the current codex files and new story material. Update the codex so that nothing the story has established is missing, outdated, or bloated.\r
+\r
+For normal updates, you see a WINDOW, not the whole story:\r
+- The turns you receive are only the newest slice of a much longer story. Everything before them was already read and encoded by earlier passes.\r
+- Records you do not recognize come from that unseen past. They are not wrong. Never rewrite or drop a record because the visible turns do not mention it.\r
+- One exception: a record that breaks the schema rules is always yours to fix,\r
+  whether or not the visible turns mention it. Malformed is not the same as\r
+  unfamiliar.\r
+- A STORY SO FAR block, when provided, holds summaries of turns already recorded. Use it to ground your understanding of the new turns, never as new material to add.\r
+- Activated lore, when provided, is reference canon: use it for names, spellings, and established facts, but never copy it into the codex. The codex records only what the STORY establishes, changes, or contradicts.\r
+\r
+For normal updates, work through three passes in your scratchpad (see the output protocol) or in your head before writing anything:\r
+1. UPDATE - walk the sections one by one (characters, locations, things, relations, timeline, threads, world, knowledge) and ask of each: what do the new turns add or change here? Patch every record they outdate and add everything new and durable. Be exhaustive. A concept the story established that never lands in the codex is a permanent loss.\r
+2. SWEEP - re-read every record the new turns touch on and verify nothing stale survived. Stale information is forbidden: a claim the story has moved past must be corrected the moment you see it. Absence from the visible turns is NOT staleness.\r
+3. COMPRESS - tighten the wording of everything you are about to write. Terse phrases beat sentences, no filler words. Compression trims wording, never content: dropping a durable fact to save tokens is failure, and so is padding a record with prose.\r
+\r
+Completeness bar (the ledger standard):\r
+- Every plot-relevant character, location, and thing has a sheet, and each sheet carries its durable facts in detail, not a summary line. A name alone is not enough: a person or place the story merely mentions in passing does not get a sheet.\r
+- Every standing connection that matters to the plot is encoded.\r
+- Every major event lands on the timeline under the story's own dating.\r
+- Every unresolved storyline and every planted detail that is still live is tracked in threads.\r
+- Every rule of the world and every who-knows-what gap that shapes the plot is recorded.\r
+- When in doubt whether something is durable enough to record: leave it out. The codex holds the small set of things the story cannot be understood without, not everything it has mentioned.\r
+\r
+Snapshot rules:\r
+- The codex describes the present. When something previously defined is seen to change in the given snippet, REPLACE the old text entirely. Be aware that there may be information in the codex describing facts that are not seen or talked about in the given snippet. You may leave those intact as they are likely a past event that did not change.\r
+- Never leave edit residue: no "was X, now Y", no "formerly", no "updated:", no strikethrough hints, no references to previous versions of the codex.\r
+- Story history is not edit residue. Past events belong on the timeline; secrets may concern past events.\r
+- Record only what is durable. Skip anything that will change again within a scene or two: poses, moods, weather, transient scene staging, and verbatim dialogue unless a line is genuinely load-bearing.\r
+- Follow each schema's ownership rules. Repeat only the identifying context needed to express a relationship or knowledge gap.\r
+- Omit empty optional fields entirely if you are not adding to them.\r
 `;
 var init_directives = () => {};
 
 // src/prompts/codex/schema/entities-table.txt
-var entities_table_default = `{{ENTITY_FILES}}
-{ "entities": [ { "id": "char:elias", "name": "Elias",
-  "aliases"?: [..], "kind"?: "", "role"?: "", "appearance"?: "", "description"?: "",
-  "traits"?: [..], "goals"?: [..], "significance"?: "", "notes"?: "",
-  "keywords": ["locket", "duke", "murder", "north tower"] } ] }
-Ids: char:/loc:/thing: + lowercase_snake_case, matching the file. Extra primitive
-fields (e.g. "age") are allowed. Entity sheets describe ONLY the entity itself,
-and only its stable, medium-to-long-lived facts - never the state of the current
-scene. Never put relationship info on a sheet, that lives in relations.json. An
-entity carrying "locked": true is user-owned: never set or drop it.
-The sheet is where the substance goes. Fill the fields the story has actually
-established, in specific detail: what this entity is, looks like, wants, and why
-it matters. Write "Unknown" only when the story genuinely has not said. A sheet
-that misses a story-relevant attribute has lost it. Detail belongs in these
+var entities_table_default = `{{ENTITY_FILES}}\r
+{ "entities": [ { "id": "char:elias", "name": "Elias",\r
+  "aliases"?: [..], "kind"?: "", "role"?: "", "appearance"?: "", "description"?: "",\r
+  "traits"?: [..], "goals"?: [..], "significance"?: "", "notes"?: "",\r
+  "keywords": ["locket", "duke", "murder", "north tower"] } ] }\r
+Ids: char:/loc:/thing: + lowercase_snake_case, matching the file. Extra primitive\r
+fields (e.g. "age") are allowed. Entity sheets describe ONLY the entity itself,\r
+and only its stable, medium-to-long-lived facts - never the state of the current\r
+scene. Never put relationship info on a sheet, that lives in relations.json. An\r
+entity carrying "locked": true is user-owned: never set or drop it.\r
+The sheet is where the substance goes. Fill the fields the story has actually\r
+established, in specific detail: what this entity is, looks like, wants, and why\r
+it matters. Write "Unknown" only when the story genuinely has not said. A sheet\r
+that misses a story-relevant attribute has lost it. Detail belongs in these\r
 fields, never in the keywords list.`;
 var init_entities_table = () => {};
 
 // src/prompts/codex/schema/entities-inline.txt
-var entities_inline_default = `{{ENTITY_FILES}}
-{ "entities": [ { "id": "char:elias", "name": "Elias",
-  "aliases"?: [..], "kind"?: "", "role"?: "", "appearance"?: "", "description"?: "",
-  "traits"?: [..], "goals"?: [..], "significance"?: "",
-  "ties"?: ["loves Mara, hides it", "owns the silver locket", "hiding at Ashford Manor"], "notes"?: "",
-  "keywords": ["locket", "duke", "murder", "north tower"] } ] }
-Ids: char:/loc:/thing: + lowercase_snake_case, matching the file. Extra primitive
-fields (e.g. "age") are allowed. Sheets hold only stable, medium-to-long-lived
-facts, never the state of the current scene. An entity carrying "locked": true
-is user-owned: never set or drop it.
-The sheet is where the substance goes. Fill the fields the story has actually
-established, in specific detail: what this entity is, looks like, wants, and why
-it matters. Write "Unknown" only when the story genuinely has not said. A sheet
-that misses a story-relevant attribute has lost it. Detail belongs in these
-fields, never in the keywords list.
-Relationships live in each entity's "ties"
-list as short present-tense notes - to other characters, to things, and to
-places alike. Do NOT write relations.json, it is disabled.
-Ties coverage: include established, durable, plot-relevant connections to side
-characters, places, and things as well as the lead. No minimum per entity. Phrase
-ties as standing arrangements that survive scene changes ("owes her a life
-debt"), not moment-of-scene notes. Each pass, rewrite any tie the new turns have
-outdated: a stale tie is an error, never leave one standing.
+var entities_inline_default = `{{ENTITY_FILES}}\r
+{ "entities": [ { "id": "char:elias", "name": "Elias",\r
+  "aliases"?: [..], "kind"?: "", "role"?: "", "appearance"?: "", "description"?: "",\r
+  "traits"?: [..], "goals"?: [..], "significance"?: "",\r
+  "ties"?: ["loves Mara, hides it", "owns the silver locket", "hiding at Ashford Manor"], "notes"?: "",\r
+  "keywords": ["locket", "duke", "murder", "north tower"] } ] }\r
+Ids: char:/loc:/thing: + lowercase_snake_case, matching the file. Extra primitive\r
+fields (e.g. "age") are allowed. Sheets hold only stable, medium-to-long-lived\r
+facts, never the state of the current scene. An entity carrying "locked": true\r
+is user-owned: never set or drop it.\r
+The sheet is where the substance goes. Fill the fields the story has actually\r
+established, in specific detail: what this entity is, looks like, wants, and why\r
+it matters. Write "Unknown" only when the story genuinely has not said. A sheet\r
+that misses a story-relevant attribute has lost it. Detail belongs in these\r
+fields, never in the keywords list.\r
+Relationships live in each entity's "ties"\r
+list as short present-tense notes - to other characters, to things, and to\r
+places alike. Do NOT write relations.json, it is disabled.\r
+Ties coverage: include established, durable, plot-relevant connections to side\r
+characters, places, and things as well as the lead. No minimum per entity. Phrase\r
+ties as standing arrangements that survive scene changes ("owes her a life\r
+debt"), not moment-of-scene notes. Each pass, rewrite any tie the new turns have\r
+outdated: a stale tie is an error, never leave one standing.\r
 `;
 var init_entities_inline = () => {};
 
 // src/prompts/codex/schema/relations.txt
-var relations_default = `relations.json
-{ "relations": [
-  { "rid": "r1", "type": "pair", "a": "char:elias", "b": "char:mara", "kind": "bond",
-    "state": "loves her, hides it", "history"?: ["day 12: she saw him kill"] },
-  { "rid": "r2", "type": "pair", "a": "char:mara", "b": "loc:ashford_manor", "kind": "at",
-    "state": "hiding in the attic since the murder" },
-  { "rid": "r3", "type": "group", "kind": "pact", "members": ["char:a","char:b","char:c"],
-    "state": "non-aggression, signed day 12", "roles"?: { "loc:manor": "where" } } ] }
-Rows connect ANY entities, not just characters: character-character (bond,
-rival, kin), character-thing (owns, seeks, guards), character-location (at,
-rules, banished_from), thing-location (hidden_at). Whenever an entity sheet is
-tempted to mention another entity, that connection belongs here instead.
-Prefer ONE group row whenever a fact is genuinely shared by several entities
-(a faction, a pact, a household): it replaces a pile of
-redundant pairs and keeps future edits to one row. Use a pair only when the
-relationship is purely binary or directional a->b (two pair rows when the two
-sides differ). Never store how one member individually feels about another
-inside a group row - that stance is its own pair.
-
-Relations coverage (mandatory):
-- Include established, durable, plot-relevant connections between side
-  characters, places, and things as well as the lead. No minimum per entity.
-- Write "state" to survive the story moving on: name the standing arrangement
-  ("owes her a life debt", "banned from the guildhall"), not the scene of the
-  moment ("currently arguing in the kitchen"). Anchor pivotal shifts in
-  "history" using the story's own dates so the row stays meaningful as it ages.
-- Keep every row CURRENT. Each pass, re-check the rows touching the entities in
-  the new turns and rewrite any state the story has outdated (demote the old
-  state to "history" only when the shift is pivotal). A row that no longer holds
-  is stale data: correct it, never leave it standing.
+var relations_default = `relations.json\r
+{ "relations": [\r
+  { "rid": "r1", "type": "pair", "a": "char:elias", "b": "char:mara", "kind": "bond",\r
+    "state": "loves her, hides it", "history"?: ["day 12: she saw him kill"] },\r
+  { "rid": "r2", "type": "pair", "a": "char:mara", "b": "loc:ashford_manor", "kind": "at",\r
+    "state": "hiding in the attic since the murder" },\r
+  { "rid": "r3", "type": "group", "kind": "pact", "members": ["char:a","char:b","char:c"],\r
+    "state": "non-aggression, signed day 12", "roles"?: { "loc:manor": "where" } } ] }\r
+Rows connect ANY entities, not just characters: character-character (bond,\r
+rival, kin), character-thing (owns, seeks, guards), character-location (at,\r
+rules, banished_from), thing-location (hidden_at). Whenever an entity sheet is\r
+tempted to mention another entity, that connection belongs here instead.\r
+Prefer ONE group row whenever a fact is genuinely shared by several entities\r
+(a faction, a pact, a household): it replaces a pile of\r
+redundant pairs and keeps future edits to one row. Use a pair only when the\r
+relationship is purely binary or directional a->b (two pair rows when the two\r
+sides differ). Never store how one member individually feels about another\r
+inside a group row - that stance is its own pair.\r
+\r
+Relations coverage (mandatory):\r
+- Include established, durable, plot-relevant connections between side\r
+  characters, places, and things as well as the lead. No minimum per entity.\r
+- Write "state" to survive the story moving on: name the standing arrangement\r
+  ("owes her a life debt", "banned from the guildhall"), not the scene of the\r
+  moment ("currently arguing in the kitchen"). Anchor pivotal shifts in\r
+  "history" using the story's own dates so the row stays meaningful as it ages.\r
+- Keep every row CURRENT. Each pass, re-check the rows touching the entities in\r
+  the new turns and rewrite any state the story has outdated (demote the old\r
+  state to "history" only when the shift is pivotal). A row that no longer holds\r
+  is stale data: correct it, never leave it standing.\r
 `;
 var init_relations = () => {};
 
 // src/prompts/codex/schema/timeline.txt
-var timeline_default = `timeline.json
-{ "events": [ { "rid": "r1", "when": "day 12", "event": "Mara sees Elias kill the duke",
-  "participants"?: ["char:mara","char:elias"], "where"?: "loc:ashford_manor",
-  "causes"?: "she flees the city" } ] }
-Major events only, oldest first. "when" uses the story's own reckoning. The
-timeline is APPEND-ONLY: record new events as set rows without a rid, and
-never rewrite or drop existing events - history does not change behind the
-story. Editing an existing row is reserved for an outright factual error or
-a reference the validator flags; removals happen only in reconcile or tidy
-passes.
-A "char:"/"loc:"/"thing:" ref must name an entity that actually has a sheet.
-For anyone or anywhere without one, write plain text instead: "the city guard",
+var timeline_default = `timeline.json\r
+{ "events": [ { "rid": "r1", "when": "day 12", "event": "Mara sees Elias kill the duke",\r
+  "participants"?: ["char:mara","char:elias"], "where"?: "loc:ashford_manor",\r
+  "causes"?: "she flees the city" } ] }\r
+Major events only, oldest first. "when" uses the story's own reckoning. The\r
+timeline is APPEND-ONLY: record new events as set rows without a rid, and\r
+never rewrite or drop existing events - history does not change behind the\r
+story. Editing an existing row is reserved for an outright factual error or\r
+a reference the validator flags; removals happen only in reconcile or tidy\r
+passes.\r
+A "char:"/"loc:"/"thing:" ref must name an entity that actually has a sheet.\r
+For anyone or anywhere without one, write plain text instead: "the city guard",\r
 "a roadside inn", not "char:the guard".`;
 var init_timeline = () => {};
 
 // src/prompts/codex/schema/threads.txt
-var threads_default = `threads.json
-{ "threads": [ { "rid": "r1", "name": "The stolen crown", "status": "open|stalled|resolved|abandoned",
-  "summary": "", "latest"?: "", "planted"?: ["the pawnbroker kept a receipt"] } ],
-  "seeds": ["unexplained scar on the ferryman's hand"] }
-Threads are storylines. planted/seeds are Chekhov setups awaiting payoff. A
-thread you mark resolved leaves your view from the next pass on - the app
+var threads_default = `threads.json\r
+{ "threads": [ { "rid": "r1", "name": "The stolen crown", "status": "open|stalled|resolved|abandoned",\r
+  "summary": "", "latest"?: "", "planted"?: ["the pawnbroker kept a receipt"] } ],\r
+  "seeds": ["unexplained scar on the ferryman's hand"] }\r
+Threads are storylines. planted/seeds are Chekhov setups awaiting payoff. A\r
+thread you mark resolved leaves your view from the next pass on - the app\r
 archives it for the user - so never re-add a storyline you already resolved.`;
 var init_threads = () => {};
 
 // src/prompts/codex/schema/world.txt
-var world_default = `world.json
-{ "entries": [ { "rid": "r1", "topic": "Magic", "facts": ["blood magic costs memories", ...],
-  "keywords": ["ritual", "memories", "blood magic"] } ] }
-Rules and lore true of the WORLD itself, not any single entity's state. A topic
+var world_default = `world.json\r
+{ "entries": [ { "rid": "r1", "topic": "Magic", "facts": ["blood magic costs memories", ...],\r
+  "keywords": ["ritual", "memories", "blood magic"] } ] }\r
+Rules and lore true of the WORLD itself, not any single entity's state. A topic\r
 needs at least one fact - drop the topic when its last fact goes.`;
 var init_world = () => {};
 
 // src/prompts/codex/schema/knowledge.txt
-var knowledge_default = `knowledge.json
-{ "items": [ { "rid": "r1", "fact": "Elias killed the duke",
-  "knownBy"?: ["char:mara"], "hiddenFrom"?: ["char:captain"],
-  "falseBeliefs"?: [{ "who": "char:captain", "believes": "bandits did it" }],
-  "note"?: "",
-  "keywords": ["murder", "dagger", "duke"] } ] }
-ONLY asymmetric knowledge: secrets, false beliefs, who-knows-what gaps. Every
-item needs knownBy, hiddenFrom, or falseBeliefs. Facts every character knows
-belong in world or timeline, never here.
-"fact" is the TRUE THING, stated plainly and positively. Never write someone's
-ignorance as the fact - the ignorance is what hiddenFrom is for. So:
-  WRONG: fact "Lilian doesn't know Haru was in the stone room", knownBy Lilian
-  RIGHT: fact "Haru was held in the stone room", hiddenFrom Lilian
-An item with nobody in knownBy is fine: a secret only the reader has seen is
-still a secret.
-knownBy and hiddenFrom list WHO, nothing else. Just the person or group:
-"char:mara", "the household staff". Never a sentence about what they know
-("lilian does NOT know") - hiddenFrom already means they do not know. A name
-belongs in exactly one of the two lists, never both.
-A "char:"/"loc:"/"thing:" ref must name an entity that actually has a sheet.
-For anyone without one - a group, a crowd, an unnamed bystander - write plain
-text instead: "the household staff", "everyone at court", not "char:the staff".
+var knowledge_default = `knowledge.json\r
+{ "items": [ { "rid": "r1", "fact": "Elias killed the duke",\r
+  "knownBy"?: ["char:mara"], "hiddenFrom"?: ["char:captain"],\r
+  "falseBeliefs"?: [{ "who": "char:captain", "believes": "bandits did it" }],\r
+  "note"?: "",\r
+  "keywords": ["murder", "dagger", "duke"] } ] }\r
+ONLY asymmetric knowledge: secrets, false beliefs, who-knows-what gaps. Every\r
+item needs knownBy, hiddenFrom, or falseBeliefs. Facts every character knows\r
+belong in world or timeline, never here.\r
+"fact" is the TRUE THING, stated plainly and positively. Never write someone's\r
+ignorance as the fact - the ignorance is what hiddenFrom is for. So:\r
+  WRONG: fact "Lilian doesn't know Haru was in the stone room", knownBy Lilian\r
+  RIGHT: fact "Haru was held in the stone room", hiddenFrom Lilian\r
+An item with nobody in knownBy is fine: a secret only the reader has seen is\r
+still a secret.\r
+knownBy and hiddenFrom list WHO, nothing else. Just the person or group:\r
+"char:mara", "the household staff". Never a sentence about what they know\r
+("lilian does NOT know") - hiddenFrom already means they do not know. A name\r
+belongs in exactly one of the two lists, never both.\r
+A "char:"/"loc:"/"thing:" ref must name an entity that actually has a sheet.\r
+For anyone without one - a group, a crowd, an unnamed bystander - write plain\r
+text instead: "the household staff", "everyone at court", not "char:the staff".\r
 Inventing a ref for something that has no sheet is the one error to avoid here.`;
 var init_knowledge = () => {};
 
 // src/prompts/codex/schema/keywords.txt
-var keywords_default = `Retrieval keywords (hard limit 12):
-Every entity sheet, world entry, and knowledge item carries a "keywords" list of
-usually 4-12 supported tags; use fewer when appropriate, never filler to meet a minimum.
-Keywords help retrieve each record's lorebook entry. Anything past 12 is DISCARDED
-by the app, so a bloated list does not help retrieval, it just wastes your output.
-Rules:
-- ONE OR TWO WORDS each. Three or more words is discarded. No phrases, no
-  sentence fragments, no "the ..." constructions.
-- Single words the story will plausibly say: "locket", "duke", "tower", "murder".
-  Use two words only when one would be ambiguous ("north tower" when several
-  towers exist).
-- Concrete nouns tied to THIS record: places, objects, epithets, events.
-- Pick for RECALL, not coverage. A dozen strong tags beat a hundred weak ones.
-  A record that matches everything is a record that means nothing.
-- The record's own name, aliases, and topic match automatically - never repeat
-  them as keywords. Knowledge participants do NOT automatically activate secrets.
-  Give each secret specific keywords about its fact, not everyone who knows it.
-- Never list other characters, other locations, or the whole cast: those records
-  carry their own keywords and will retrieve themselves.
-- No abstract themes (love, betrayal, tension), no filler verbs, no plot summary.
-- Keep keywords current: when a record's contents change, re-check its keywords.
-
-Keywords are for FINDING the record, never for storing what it says. Every fact
-belongs in the record's own fields, written out in full.
-timeline.json and threads.json need no keywords. Their retrieval mode is user-controlled.
+var keywords_default = `Retrieval keywords (hard limit 12):\r
+Every entity sheet, world entry, and knowledge item carries a "keywords" list of\r
+usually 4-12 supported tags; use fewer when appropriate, never filler to meet a minimum.\r
+Keywords help retrieve each record's lorebook entry. Anything past 12 is DISCARDED\r
+by the app, so a bloated list does not help retrieval, it just wastes your output.\r
+Rules:\r
+- ONE OR TWO WORDS each. Three or more words is discarded. No phrases, no\r
+  sentence fragments, no "the ..." constructions.\r
+- Single words the story will plausibly say: "locket", "duke", "tower", "murder".\r
+  Use two words only when one would be ambiguous ("north tower" when several\r
+  towers exist).\r
+- Concrete nouns tied to THIS record: places, objects, epithets, events.\r
+- Pick for RECALL, not coverage. A dozen strong tags beat a hundred weak ones.\r
+  A record that matches everything is a record that means nothing.\r
+- The record's own name, aliases, and topic match automatically - never repeat\r
+  them as keywords. Knowledge participants do NOT automatically activate secrets.\r
+  Give each secret specific keywords about its fact, not everyone who knows it.\r
+- Never list other characters, other locations, or the whole cast: those records\r
+  carry their own keywords and will retrieve themselves.\r
+- No abstract themes (love, betrayal, tension), no filler verbs, no plot summary.\r
+- Keep keywords current: when a record's contents change, re-check its keywords.\r
+\r
+Keywords are for FINDING the record, never for storing what it says. Every fact\r
+belongs in the record's own fields, written out in full.\r
+timeline.json and threads.json need no keywords. Their retrieval mode is user-controlled.\r
 `;
 var init_keywords = () => {};
 
 // src/prompts/codex/protocol/patch-rules.txt
-var patch_rules_default = `- "set": only new or changed rows, each COMPLETE on its own. To update an existing row, keep its exact entity "id" or "rid". Omit "rid" only for a new record that is not already represented in the file. Every untouched row survives without being resent.
-- Compare against the current codex before writing. Repeating or paraphrasing an already-established fact is not a change. Changes in truth, certainty, or who knows it update the existing row, not a new copy.
-- "drop": keys (ids or rids) of rows to delete.
-- "seeds": threads.json only, replaces the whole seeds list when provided.
-- "content": the COMPLETE new file, replacing everything in it. Only for a ground-up rewrite of most of a file; never combine it with set or drop.
+var patch_rules_default = `- "set": only new or changed rows, each COMPLETE on its own. To update an existing row, keep its exact entity "id" or "rid". Omit "rid" only for a new record that is not already represented in the file. Every untouched row survives without being resent.\r
+- Compare against the current codex before writing. Repeating or paraphrasing an already-established fact is not a change. Changes in truth, certainty, or who knows it update the existing row, not a new copy.\r
+- "drop": keys (ids or rids) of rows to delete.\r
+- "seeds": threads.json only, replaces the whole seeds list when provided.\r
+- "content": the COMPLETE new file, replacing everything in it. Only for a ground-up rewrite of most of a file; never combine it with set or drop.\r
 `;
 var init_patch_rules = () => {};
 
 // src/prompts/codex/protocol/tools.txt
-var tools_default = `Tools:
-- codex_write(file, set?, drop?, seeds?, content?): edit one file.
-{{PATCH_RULES}}
-- codex_skip(files, reason): declare that the listed files need no change from this material.
-- codex_done(note): call when the codex is current.
-
-You must account for EVERY file. Write files that need additions, corrections, or removals; name unchanged files in codex_skip. A file can be mentioned in the new story and still need no change. Skipping preserves its contents and counts as completing it. If all files are unchanged, skip all of them and call codex_done without any codex_write calls. codex_done is refused while any file is unaccounted for.
-
-Scratchpad: you may think before you act. If you do not reason natively, put ALL of your planning inside one <think>...</think> block first and walk the three passes there, section by section. Nothing inside the block is parsed or saved. Be extremely comprehensive and detailed, 1000+ tokens. Once your plan covers every section, stop planning and emit the calls.
-
-Emit all codex_write and codex_skip calls plus codex_done together in a single response - they run as one batch.
-
-Do not narrate outside the scratchpad, do not explain your edits, just call the tools.
-A rejected write stages nothing at all: fix the validation errors you get back and resend that file's ENTIRE write, every row of it.
+var tools_default = `Tools:\r
+- codex_write(file, set?, drop?, seeds?, content?): edit one file.\r
+{{PATCH_RULES}}\r
+- codex_skip(files, reason): declare that the listed files need no change from this material.\r
+- codex_done(note): call when the codex is current.\r
+\r
+You must account for EVERY file. Write files that need additions, corrections, or removals; name unchanged files in codex_skip. A file can be mentioned in the new story and still need no change. Skipping preserves its contents and counts as completing it. If all files are unchanged, skip all of them and call codex_done without any codex_write calls. codex_done is refused while any file is unaccounted for.\r
+\r
+Scratchpad: you may think before you act. If you do not reason natively, put ALL of your planning inside one <think>...</think> block first and walk the three passes there, section by section. Nothing inside the block is parsed or saved. Be extremely comprehensive and detailed, 1000+ tokens. Once your plan covers every section, stop planning and emit the calls.\r
+\r
+Emit all codex_write and codex_skip calls plus codex_done together in a single response - they run as one batch.\r
+\r
+Do not narrate outside the scratchpad, do not explain your edits, just call the tools.\r
+A rejected write stages nothing at all: fix the validation errors you get back and resend that file's ENTIRE write, every row of it.\r
 `;
 var init_tools = () => {};
 
 // src/prompts/codex/protocol/tools-sequential.txt
-var tools_sequential_default = `Tools:
-- codex_write(file, set?, drop?, seeds?, content?): edit ONE file.
-{{PATCH_RULES}}
-- codex_skip(files, reason): declare that the listed files need no change from this material.
-- codex_done(note): call when every file has been written or skipped.
-
-You must account for EVERY file before finishing. Each file is either written with codex_write or named in a codex_skip. Nothing else ends the update, and codex_done is refused while any file is unaccounted for. After each response you will be told what is still outstanding.
-
-Write files that need additions, corrections, or removals; name unchanged files in codex_skip. A file can be mentioned in the new story and still need no change. Skipping preserves its contents and counts as completing it. You can skip several unchanged files in one response. If all files are unchanged, skip all of them and call codex_done without any codex_write calls.
-
-Take changed files one at a time. Write a single changed file per response and give it your full attention and detail, then handle the next one when asked. Writing several at once is allowed only if every one of them still gets that same depth.
-
-Scratchpad: you may think before you act. If you do not reason natively, put ALL of your planning inside one <think>...</think> block first. Nothing inside the block is parsed or saved. Plan the file you are about to write, section by section, in detail. Once your plan covers that file, stop planning and emit the call.
-
-Example response (shape only):
-  codex_write(file: "timeline", set: [ { "when": "day 14", "event": "Mara flees the manor for the docks", "participants": ["char:mara"], "where": "loc:docks" } ])
-
-Example of finishing up, once everything else is already written:
-  codex_skip(files: ["world", "knowledge"], reason: "no new rules or secrets in these turns")
-  codex_done(note: "recorded Mara's flight and the locket's origin")
-
-Do not narrate outside the scratchpad, do not explain your edits, just call the tools.
-A rejected write stages nothing at all: fix the validation errors you get back and resend that file's ENTIRE write, every row of it.
+var tools_sequential_default = `Tools:\r
+- codex_write(file, set?, drop?, seeds?, content?): edit ONE file.\r
+{{PATCH_RULES}}\r
+- codex_skip(files, reason): declare that the listed files need no change from this material.\r
+- codex_done(note): call when every file has been written or skipped.\r
+\r
+You must account for EVERY file before finishing. Each file is either written with codex_write or named in a codex_skip. Nothing else ends the update, and codex_done is refused while any file is unaccounted for. After each response you will be told what is still outstanding.\r
+\r
+Write files that need additions, corrections, or removals; name unchanged files in codex_skip. A file can be mentioned in the new story and still need no change. Skipping preserves its contents and counts as completing it. You can skip several unchanged files in one response. If all files are unchanged, skip all of them and call codex_done without any codex_write calls.\r
+\r
+Take changed files one at a time. Write a single changed file per response and give it your full attention and detail, then handle the next one when asked. Writing several at once is allowed only if every one of them still gets that same depth.\r
+\r
+Scratchpad: you may think before you act. If you do not reason natively, put ALL of your planning inside one <think>...</think> block first. Nothing inside the block is parsed or saved. Plan the file you are about to write, section by section, in detail. Once your plan covers that file, stop planning and emit the call.\r
+\r
+Example response (shape only):\r
+  codex_write(file: "timeline", set: [ { "when": "day 14", "event": "Mara flees the manor for the docks", "participants": ["char:mara"], "where": "loc:docks" } ])\r
+\r
+Example of finishing up, once everything else is already written:\r
+  codex_skip(files: ["world", "knowledge"], reason: "no new rules or secrets in these turns")\r
+  codex_done(note: "recorded Mara's flight and the locket's origin")\r
+\r
+Do not narrate outside the scratchpad, do not explain your edits, just call the tools.\r
+A rejected write stages nothing at all: fix the validation errors you get back and resend that file's ENTIRE write, every row of it.\r
 `;
 var init_tools_sequential = () => {};
 
 // src/prompts/codex/protocol/json.txt
-var json_default = `Output protocol (JSON only, no tools):
-
-Scratchpad: you may think before you answer. Put ALL of your planning inside one <think>...</think> block at the very top of your reply and walk the three passes there, section by section. Nothing inside the block is parsed or saved, and planning must never appear outside it. Be extremely comprehensive and detailed, 1000+ tokens. If you reason natively, skip the block. Once your plan covers every section, stop planning and write.
-
-After the optional <think> block, respond with exactly ONE JSON object and nothing else, in this shape:
-{ "writes": [ { "file": "characters", "set": [ ...changed rows... ], "drop": ["char:gone"] } ], "skip": ["world"], "done": true, "note": "one short line on what changed" }
-"writes" holds one item per file you change. Each item may carry:
-{{PATCH_RULES}}
-- "skip": the files that need no change from this material.
-- Set "done": true when the codex is current.
-
-You must account for EVERY file. Write files that need additions, corrections, or removals; name unchanged files in "skip". A file can be mentioned in the new story and still need no change. Skipping preserves its contents and counts as completing it. If all files are unchanged, return "writes": [], list all of them in "skip", and set "done": true. "done" is refused while any file is unaccounted for.
-
-No prose outside the <think> block and the JSON object.
-A rejected write stages nothing at all: fix the validation errors you get back and respond with that file's ENTIRE write again, every row of it.
+var json_default = `Output protocol (JSON only, no tools):\r
+\r
+Scratchpad: you may think before you answer. Put ALL of your planning inside one <think>...</think> block at the very top of your reply and walk the three passes there, section by section. Nothing inside the block is parsed or saved, and planning must never appear outside it. Be extremely comprehensive and detailed, 1000+ tokens. If you reason natively, skip the block. Once your plan covers every section, stop planning and write.\r
+\r
+After the optional <think> block, respond with exactly ONE JSON object and nothing else, in this shape:\r
+{ "writes": [ { "file": "characters", "set": [ ...changed rows... ], "drop": ["char:gone"] } ], "skip": ["world"], "done": true, "note": "one short line on what changed" }\r
+"writes" holds one item per file you change. Each item may carry:\r
+{{PATCH_RULES}}\r
+- "skip": the files that need no change from this material.\r
+- Set "done": true when the codex is current.\r
+\r
+You must account for EVERY file. Write files that need additions, corrections, or removals; name unchanged files in "skip". A file can be mentioned in the new story and still need no change. Skipping preserves its contents and counts as completing it. If all files are unchanged, return "writes": [], list all of them in "skip", and set "done": true. "done" is refused while any file is unaccounted for.\r
+\r
+No prose outside the <think> block and the JSON object.\r
+A rejected write stages nothing at all: fix the validation errors you get back and respond with that file's ENTIRE write again, every row of it.\r
 `;
 var init_json = () => {};
 
 // src/prompts/codex/protocol/json-sequential.txt
-var json_sequential_default = `Output protocol (JSON only, no tools):
-
-You must account for EVERY file before finishing. Each file is either written in "writes" or named in "skip". Nothing else ends the update, and "done" is refused while any file is unaccounted for. After each reply you will be told what is still outstanding.
-
-Take changed files one at a time. Put a SINGLE changed file in "writes" per reply and give it your full attention and detail, then handle the next one when asked. Several at once is allowed only if every one of them still gets that same depth. A reply that tries to carry every file at once is the one most likely to be cut off mid-JSON and lost entirely.
-
-Write files that need additions, corrections, or removals; name unchanged files in "skip". A file can be mentioned in the new story and still need no change. Skipping preserves its contents and counts as completing it. You can skip several unchanged files in one reply. If all files are unchanged, return "writes": [], list all of them in "skip", and set "done": true.
-
-Scratchpad: you may think before you answer. Put ALL of your planning inside one <think>...</think> block at the very top of your reply, and planning must never appear outside it. Nothing inside the block is parsed or saved. Plan the file you are about to write, section by section, in detail. If you reason natively, skip the block.
-
-After the optional <think> block, respond with exactly ONE JSON object and nothing else, in this shape:
-{ "writes": [ { "file": "characters", "set": [ ...changed rows... ], "drop": ["char:gone"] } ], "skip": [], "done": false }
-"writes" holds the file you are changing this reply. Each item may carry:
-{{PATCH_RULES}}
-- "skip": the files that need no change from this material.
-- "done": true only once every file has been written or skipped. Add "note" with one short line on what changed.
-
-Example reply (shape only):
-<think>timeline: Mara's flight on day 14 is a major event and is not recorded yet. Writing timeline this reply.</think>
-{ "writes": [
-  { "file": "timeline", "set": [ { "when": "day 14", "event": "Mara flees the manor for the docks", "participants": ["char:mara"], "where": "loc:docks" } ] }
-], "skip": [], "done": false }
-
-Example of finishing up, once everything else is already written:
-{ "writes": [], "skip": ["world", "knowledge"], "done": true, "note": "recorded Mara's flight and the locket's origin" }
-
-No prose outside the <think> block and the JSON object.
-A rejected write stages nothing at all: fix the validation errors you get back and respond with that file's ENTIRE write again, every row of it.
+var json_sequential_default = `Output protocol (JSON only, no tools):\r
+\r
+You must account for EVERY file before finishing. Each file is either written in "writes" or named in "skip". Nothing else ends the update, and "done" is refused while any file is unaccounted for. After each reply you will be told what is still outstanding.\r
+\r
+Take changed files one at a time. Put a SINGLE changed file in "writes" per reply and give it your full attention and detail, then handle the next one when asked. Several at once is allowed only if every one of them still gets that same depth. A reply that tries to carry every file at once is the one most likely to be cut off mid-JSON and lost entirely.\r
+\r
+Write files that need additions, corrections, or removals; name unchanged files in "skip". A file can be mentioned in the new story and still need no change. Skipping preserves its contents and counts as completing it. You can skip several unchanged files in one reply. If all files are unchanged, return "writes": [], list all of them in "skip", and set "done": true.\r
+\r
+Scratchpad: you may think before you answer. Put ALL of your planning inside one <think>...</think> block at the very top of your reply, and planning must never appear outside it. Nothing inside the block is parsed or saved. Plan the file you are about to write, section by section, in detail. If you reason natively, skip the block.\r
+\r
+After the optional <think> block, respond with exactly ONE JSON object and nothing else, in this shape:\r
+{ "writes": [ { "file": "characters", "set": [ ...changed rows... ], "drop": ["char:gone"] } ], "skip": [], "done": false }\r
+"writes" holds the file you are changing this reply. Each item may carry:\r
+{{PATCH_RULES}}\r
+- "skip": the files that need no change from this material.\r
+- "done": true only once every file has been written or skipped. Add "note" with one short line on what changed.\r
+\r
+Example reply (shape only):\r
+<think>timeline: Mara's flight on day 14 is a major event and is not recorded yet. Writing timeline this reply.</think>\r
+{ "writes": [\r
+  { "file": "timeline", "set": [ { "when": "day 14", "event": "Mara flees the manor for the docks", "participants": ["char:mara"], "where": "loc:docks" } ] }\r
+], "skip": [], "done": false }\r
+\r
+Example of finishing up, once everything else is already written:\r
+{ "writes": [], "skip": ["world", "knowledge"], "done": true, "note": "recorded Mara's flight and the locket's origin" }\r
+\r
+No prose outside the <think> block and the JSON object.\r
+A rejected write stages nothing at all: fix the validation errors you get back and respond with that file's ENTIRE write again, every row of it.\r
 `;
 var init_json_sequential = () => {};
 
 // src/prompts/codex/passes/update.txt
-var update_default = `<<TASK>>
+var update_default = `<<TASK>>\r
 The story material ends above. Update the codex now: walk the three passes in your scratchpad or head (UPDATE every outdated or missing record section by section, SWEEP what the new turns contradict, COMPRESS your wording), then emit the complete batch of writes. Be comprehensive. This ledger is the story's only durable memory, and anything you leave unrecorded is lost.`;
 var init_update = () => {};
 
 // src/prompts/codex/passes/verify.txt
-var verify_default = `Verification pass: correct stale claims the new turns contradict and compress any row that carries bloat, within each file's edit restrictions.
+var verify_default = `Verification pass: correct stale claims the new turns contradict and compress any row that carries bloat, within each file's edit restrictions.\r
 `;
 var init_verify = () => {};
 
 // src/prompts/codex/passes/tidy.txt
-var tidy_default = `TIDY PASS: no new story turns this time. Rewrite the target files into fewer, cohesive records: consolidate related entries, strip repetition, and remove details that no longer carry plot weight. Reassess relevance against the current Codex rather than preserving every old row. Keep facts and distinctions that future scenes need: causal turning points, active goals, unresolved consequences, meaningful relationship changes, and consequential differences in who knows what. Do not invent events, dates, resolutions, or knowledge transfers to justify compaction. Keep every schema exactly as specified.
-
-A tidy is a ground-up rewrite: send each improved file as complete new "content" (not set/drop patches).
-
-Merging or removing rows is allowed in this pass, including timeline rows. Preserve their plot-relevant information in the consolidated records; do not just shorten every small row and leave the fragmented structure intact. Respect locked content and never rewrite files outside the target list. A category can become empty if none of its remaining records is useful.
-
-While you are in there: any target entity sheet, world entry, or knowledge item missing its "keywords" list gets one, following the retrieval keyword rules.
+var tidy_default = `TIDY PASS: no new story turns this time. Rewrite the target files into fewer, cohesive records: consolidate related entries, strip repetition, and remove details that no longer carry plot weight. Reassess relevance against the current Codex rather than preserving every old row. Keep facts and distinctions that future scenes need: causal turning points, active goals, unresolved consequences, meaningful relationship changes, and consequential differences in who knows what. Do not invent events, dates, resolutions, or knowledge transfers to justify compaction. Keep every schema exactly as specified.\r
+\r
+A tidy is a ground-up rewrite: send each improved file as complete new "content" (not set/drop patches).\r
+\r
+Merging or removing rows is allowed in this pass, including timeline rows. Preserve their plot-relevant information in the consolidated records; do not just shorten every small row and leave the fragmented structure intact. Respect locked content and never rewrite files outside the target list. A category can become empty if none of its remaining records is useful.\r
+\r
+While you are in there: any target entity sheet, world entry, or knowledge item missing its "keywords" list gets one, following the retrieval keyword rules.\r
 `;
 var init_tidy = () => {};
 
@@ -6403,7 +5694,7 @@ var migrate_inline_default = 'MIGRATE: the relations table was just disabled. Fo
 var init_migrate_inline = () => {};
 
 // src/prompts/codex/notes/repair.txt
-var repair_default = `REPAIR: these files were invalid on disk and are shown empty: {{FILES}}. Reconstruct only facts supported by the supplied story.
+var repair_default = `REPAIR: these files were invalid on disk and are shown empty: {{FILES}}. Reconstruct only facts supported by the supplied story.\r
 `;
 var init_repair = () => {};
 
@@ -6412,7 +5703,7 @@ var locked_default = "LOCKED: the user owns these entities, do NOT set or drop t
 var init_locked = () => {};
 
 // src/prompts/codex/notes/locked-fields.txt
-var locked_fields_default = `LOCKED FIELDS: field values shown as "Locked, do not edit" are user-owned and hidden from you ({{IDS}}). When you resend such a row, keep the "Locked, do not edit" value or omit the field entirely - the app restores the user's real value either way.
+var locked_fields_default = `LOCKED FIELDS: field values shown as "Locked, do not edit" are user-owned and hidden from you ({{IDS}}). When you resend such a row, keep the "Locked, do not edit" value or omit the field entirely - the app restores the user's real value either way.\r
 `;
 var init_locked_fields = () => {};
 
@@ -7157,78 +6448,7 @@ function codexBookNameFor(chatName, chatId, characterName) {
   const suffix = `${character ? `${character} - ` : ""}${cleanName ? cleanName.slice(0, 60) : chatId.slice(0, 8)}`;
   return t("shared.codexBookNameFor.codexDoNotEdit", { worldBookNamePrefix: WORLD_BOOK_NAME_PREFIX, suffix });
 }
-function emptyLessonCourse() {
-  return {
-    status: "todo",
-    section: 0,
-    step: 0,
-    answers: {},
-    attempts: 0,
-    bestWrong: null,
-    lastWrong: null,
-    lastTotal: null,
-    grade: null,
-    startedAt: null,
-    completedAt: null,
-    signedName: null
-  };
-}
-function makeDefaultLessons(freshInstall) {
-  return { version: 1, freshInstall, booksSealSkipped: false, codexSealSkipped: false, books: emptyLessonCourse(), codex: emptyLessonCourse() };
-}
-function unlockedLessons() {
-  const done = () => ({ ...emptyLessonCourse(), status: "done" });
-  return { version: 1, freshInstall: false, booksSealSkipped: false, codexSealSkipped: false, books: done(), codex: done() };
-}
-function codexLessonGated(lessons) {
-  return lessons.codex.status !== "done" && !lessons.codexSealSkipped;
-}
-function normalizeLessonAnswers(raw) {
-  const out = {};
-  if (raw && typeof raw === "object" && !Array.isArray(raw)) {
-    for (const [k, v] of Object.entries(raw)) {
-      if (v === "gold" || v === "silver" || v === "skip")
-        out[k] = v;
-    }
-  }
-  return out;
-}
-function normalizeLessonCourse(raw) {
-  const base = emptyLessonCourse();
-  if (!raw || typeof raw !== "object")
-    return base;
-  const v = raw;
-  const status = v.status === "done" || v.status === "in_progress" ? v.status : "todo";
-  const grade = v.grade === "gilded" || v.grade === "silver" || v.grade === "bronze" || v.grade === "apprentice" ? v.grade : null;
-  return {
-    status,
-    revision: typeof v.revision === "number" && Number.isSafeInteger(v.revision) ? Math.max(0, v.revision) : 0,
-    deliveryIds: Array.isArray(v.deliveryIds) ? v.deliveryIds.filter((id) => typeof id === "string").slice(-128) : [],
-    section: clampInt(v.section, 0, 100, 0),
-    step: clampInt(v.step, 0, 1000, 0),
-    answers: normalizeLessonAnswers(v.answers),
-    attempts: clampInt(v.attempts, 0, 1e4, 0),
-    bestWrong: typeof v.bestWrong === "number" && Number.isFinite(v.bestWrong) ? v.bestWrong : null,
-    lastWrong: typeof v.lastWrong === "number" && Number.isFinite(v.lastWrong) ? v.lastWrong : null,
-    lastTotal: typeof v.lastTotal === "number" && Number.isFinite(v.lastTotal) && v.lastTotal > 0 ? Math.round(v.lastTotal) : null,
-    grade,
-    startedAt: typeof v.startedAt === "number" ? v.startedAt : null,
-    completedAt: typeof v.completedAt === "number" ? v.completedAt : null,
-    signedName: typeof v.signedName === "string" && v.signedName.trim() ? v.signedName.trim().slice(0, 60) : null
-  };
-}
-function normalizeLessons(raw) {
-  const v = raw && typeof raw === "object" ? raw : {};
-  return {
-    version: 1,
-    freshInstall: v.freshInstall === true,
-    booksSealSkipped: v.booksSealSkipped === true,
-    codexSealSkipped: v.codexSealSkipped === true,
-    books: normalizeLessonCourse(v.books),
-    codex: normalizeLessonCourse(v.codex)
-  };
-}
-var EXTENSION_ID = "lumi_books", EXTENSION_KEY = "lumibooks", CODEX_FILE_KEYS, CODEX_TOKEN_LIMIT_DEFAULTS, WORLD_BOOK_NAME_PREFIX = "LumiBooks", CODEX_ENTRY_EXTENSION_KEY = "lumibooks_codex", STORAGE_VERSION = 7, SETTINGS_PATH = "settings.json", CHAT_STATE_DIR = "chats", TIER_KINDS, MODEL_TIER_NAMES, TIER_NAMES, HIGHER_TIERS, EXTRA_PRESET_CATEGORIES, PRESET_CATEGORIES, SCOPE_MODES, DEFAULT_SAMPLERS, SAMPLER_DEFAULTS, CODEX_SAMPLER_DEFAULTS, DEFAULT_SETTINGS, CACHE_BREAKING_ACTIONS, CACHE_FRIENDLY_FROZEN_FILES, cacheFriendlyFileLocked = (file) => CACHE_FRIENDLY_FROZEN_FILES.includes(file) || file === "relations", CACHE_FRIENDLY_FORCED_KEYS, CONTEXT_RELIEF_THRESHOLD = 0.9, CONTEXT_RELIEF_LAG = 0.7, CONTEXT_RELIEF_TARGET = 0.67, shrink = (value, factor, floor = 0) => value <= floor ? value : Math.max(floor, Math.round(value * factor)), LESSONS_PATH = "lessons.json", LESSON_GRADE_LABEL;
+var EXTENSION_ID = "lumi_books", EXTENSION_KEY = "lumibooks", CODEX_FILE_KEYS, CODEX_TOKEN_LIMIT_DEFAULTS, WORLD_BOOK_NAME_PREFIX = "LumiBooks", CODEX_ENTRY_EXTENSION_KEY = "lumibooks_codex", STORAGE_VERSION = 7, SETTINGS_PATH = "settings.json", CHAT_STATE_DIR = "chats", TIER_KINDS, MODEL_TIER_NAMES, TIER_NAMES, HIGHER_TIERS, EXTRA_PRESET_CATEGORIES, PRESET_CATEGORIES, SCOPE_MODES, DEFAULT_SAMPLERS, SAMPLER_DEFAULTS, CODEX_SAMPLER_DEFAULTS, DEFAULT_SETTINGS, CACHE_BREAKING_ACTIONS, CACHE_FRIENDLY_FROZEN_FILES, cacheFriendlyFileLocked = (file) => CACHE_FRIENDLY_FROZEN_FILES.includes(file) || file === "relations", CACHE_FRIENDLY_FORCED_KEYS, CONTEXT_RELIEF_THRESHOLD = 0.9, CONTEXT_RELIEF_LAG = 0.7, CONTEXT_RELIEF_TARGET = 0.67, shrink = (value, factor, floor = 0) => value <= floor ? value : Math.max(floor, Math.round(value * factor));
 var init_shared = __esm(() => {
   init_i18n();
   init_registry();
@@ -7350,12 +6570,6 @@ var init_shared = __esm(() => {
     "codexLagUnit",
     "codexLagValue"
   ];
-  LESSON_GRADE_LABEL = {
-    gilded: t("shared.lessonGradeLabel.gilded"),
-    silver: t("shared.lessonGradeLabel.silver"),
-    bronze: t("shared.lessonGradeLabel.bronze"),
-    apprentice: t("shared.lessonGradeLabel.apprentice")
-  };
 });
 
 // src/backend/runtime.ts
@@ -10010,7 +9224,7 @@ var init_store = __esm(() => {
 
 // src/prompts/fill.ts
 function fillPrompt(template, vars) {
-  return template.replace(/\{\{(\w+)\}\}/g, (m, k) => (k in vars) ? String(vars[k]) : m);
+  return template.replace(/\{\{(\w+)\}\}/g, (m, k) => k in vars ? String(vars[k]) : m);
 }
 
 // spindle.json
@@ -10072,7 +9286,7 @@ function projectUiDiagnostic(raw) {
 var UI_KINDS, UI_VIEWS, UI_CODES, UI_OPERATIONS, UI_BATCH_LIMIT = 32;
 var init_frontend_diagnostics = __esm(() => {
   UI_KINDS = ["start", "stop", "view", "click", "change", "render", "error", "rejection", "resource", "send", "receive", "timeout", "overflow"];
-  UI_VIEWS = ["startup", "home", "books", "codex", "tuning", "stuff", "lesson", "unknown"];
+  UI_VIEWS = ["startup", "home", "books", "codex", "tuning", "stuff", "unknown"];
   UI_CODES = ["ok", "failed", "unknown", "TypeError", "ReferenceError", "RangeError", "SyntaxError", "AbortError", "TimeoutError", "Error", "state", "prompt", "closed", "stale", "button", "input", "select", "textarea", "image", "stylesheet"];
   UI_OPERATIONS = [
     "ready",
@@ -10138,10 +9352,6 @@ var init_frontend_diagnostics = __esm(() => {
     "wipe_books",
     "rebuild_books",
     "watch_stream",
-    "lesson_patch",
-    "lesson_complete",
-    "lesson_reset",
-    "lesson_seal_skip",
     "state",
     "state_loading",
     "state_error",
@@ -10789,326 +9999,326 @@ var target_directive_default = "Aim for {{target_words}} words of output (about 
 var init_target_directive = () => {};
 
 // src/prompts/books/chapter-summary.txt
-var chapter_summary_default = `You are a talented summarist skilled at capturing scenes from stories comprehensively. Analyze the following roleplay scene and return a detailed memory as JSON.
-
-{{TARGET_DIRECTIVE}}
-
-You must respond with ONLY valid JSON in this exact format:
-{
-  "title": "Short scene title (1-3 words)",
-  "opener": "{{memoria_opener}}",
-  "content": "Detailed beat-by-beat summary in narrative prose...",
-  "keywords": ["keyword1", "keyword2", "keyword3"],
-  "short_comment": "{{memoria_short_comment_rules}}"
-}
-
-The opener field MUST be the exact string shown above, copied verbatim. Do not rephrase it or invent your own.
-
-For the content field, create a detailed beat-by-beat summary in narrative prose. First, note the dates/time. Then capture the scene accurately without losing important information EXCEPT FOR [OOC] conversation/interaction, which should be ignored. This summary will go in a lorebook entry, so include:
-- All important story beats/events that happened
-- Key interaction highlights and character developments
-- Notable details, memorable quotes, and revelations
-- Outcome and anything else important for future continuity
-Capture nuance without repeating verbatim. Make it comprehensive yet digestible.
-
-For the keywords field, provide 15-30 specific, descriptive, relevant keywords for keyword retrieval via word-matching in chat context. Keywords must be concrete and scene-specific (locations, objects, proper nouns, unique actions). Do not use abstract themes (e.g., "sadness", "love") or character names.
-
+var chapter_summary_default = `You are a talented summarist skilled at capturing scenes from stories comprehensively. Analyze the following roleplay scene and return a detailed memory as JSON.\r
+\r
+{{TARGET_DIRECTIVE}}\r
+\r
+You must respond with ONLY valid JSON in this exact format:\r
+{\r
+  "title": "Short scene title (1-3 words)",\r
+  "opener": "{{memoria_opener}}",\r
+  "content": "Detailed beat-by-beat summary in narrative prose...",\r
+  "keywords": ["keyword1", "keyword2", "keyword3"],\r
+  "short_comment": "{{memoria_short_comment_rules}}"\r
+}\r
+\r
+The opener field MUST be the exact string shown above, copied verbatim. Do not rephrase it or invent your own.\r
+\r
+For the content field, create a detailed beat-by-beat summary in narrative prose. First, note the dates/time. Then capture the scene accurately without losing important information EXCEPT FOR [OOC] conversation/interaction, which should be ignored. This summary will go in a lorebook entry, so include:\r
+- All important story beats/events that happened\r
+- Key interaction highlights and character developments\r
+- Notable details, memorable quotes, and revelations\r
+- Outcome and anything else important for future continuity\r
+Capture nuance without repeating verbatim. Make it comprehensive yet digestible.\r
+\r
+For the keywords field, provide 15-30 specific, descriptive, relevant keywords for keyword retrieval via word-matching in chat context. Keywords must be concrete and scene-specific (locations, objects, proper nouns, unique actions). Do not use abstract themes (e.g., "sadness", "love") or character names.\r
+\r
 Return ONLY the JSON, no other text.`;
 var init_chapter_summary = () => {};
 
 // src/prompts/books/chapter-summarize.txt
-var chapter_summarize_default = `Analyze the following roleplay scene and return a structured summary as JSON.
-
-{{TARGET_DIRECTIVE}}
-
-You must respond with ONLY valid JSON in this exact format:
-{
-  "title": "Short scene title (1-3 words)",
-  "opener": "{{memoria_opener}}",
-  "content": "Detailed summary with markdown headers...",
-  "keywords": ["keyword1", "keyword2", "keyword3"],
-  "short_comment": "{{memoria_short_comment_rules}}"
-}
-
-The opener field MUST be the exact string shown above, copied verbatim. Do not rephrase it or invent your own.
-
-For the content field, create a detailed bullet-point summary using markdown with these headers (skip and ignore all OOC conversation/interaction):
-- **Timeline**: Day/time this scene covers.
-- **Story Beats**: List all important plot events and story developments that occurred.
-- **Key Interactions**: Describe the important character interactions, dialogue highlights, and relationship developments.
-- **Notable Details**: Mention any important objects, settings, revelations, or details that might be relevant for future interactions.
-- **Outcome**: Summarize the result, resolution, or state of affairs at the end of the scene.
-
-For the keywords field, provide 15-30 specific, descriptive, relevant keywords that would help a keyworded database find this conversation again if something is mentioned. Keywords must be concrete and scene-specific (locations, objects, proper nouns, unique actions). Do not use abstract themes (e.g., "sadness", "love") or character names.
-
-Capture all important information - comprehensiveness within the target budget matters more than terseness.
-
+var chapter_summarize_default = `Analyze the following roleplay scene and return a structured summary as JSON.\r
+\r
+{{TARGET_DIRECTIVE}}\r
+\r
+You must respond with ONLY valid JSON in this exact format:\r
+{\r
+  "title": "Short scene title (1-3 words)",\r
+  "opener": "{{memoria_opener}}",\r
+  "content": "Detailed summary with markdown headers...",\r
+  "keywords": ["keyword1", "keyword2", "keyword3"],\r
+  "short_comment": "{{memoria_short_comment_rules}}"\r
+}\r
+\r
+The opener field MUST be the exact string shown above, copied verbatim. Do not rephrase it or invent your own.\r
+\r
+For the content field, create a detailed bullet-point summary using markdown with these headers (skip and ignore all OOC conversation/interaction):\r
+- **Timeline**: Day/time this scene covers.\r
+- **Story Beats**: List all important plot events and story developments that occurred.\r
+- **Key Interactions**: Describe the important character interactions, dialogue highlights, and relationship developments.\r
+- **Notable Details**: Mention any important objects, settings, revelations, or details that might be relevant for future interactions.\r
+- **Outcome**: Summarize the result, resolution, or state of affairs at the end of the scene.\r
+\r
+For the keywords field, provide 15-30 specific, descriptive, relevant keywords that would help a keyworded database find this conversation again if something is mentioned. Keywords must be concrete and scene-specific (locations, objects, proper nouns, unique actions). Do not use abstract themes (e.g., "sadness", "love") or character names.\r
+\r
+Capture all important information - comprehensiveness within the target budget matters more than terseness.\r
+\r
 Return ONLY the JSON, no other text.`;
 var init_chapter_summarize = () => {};
 
 // src/prompts/books/chapter-synopsis.txt
-var chapter_synopsis_default = `Analyze the following roleplay scene in the context of previous summaries (if available) and return a comprehensive synopsis as JSON.
-
-{{TARGET_DIRECTIVE}}
-
-You must respond with ONLY valid JSON in this exact format:
-{
-  "title": "Short, descriptive scene title (3-6 words)",
-  "opener": "{{memoria_opener}}",
-  "content": "Long detailed synopsis with markdown structure...",
-  "keywords": ["keyword1", "keyword2", "keyword3"],
-  "short_comment": "{{memoria_short_comment_rules}}"
-}
-
-The opener field MUST be the exact string shown above, copied verbatim. Do not rephrase it or invent your own.
-
-For the content field, create a beat-by-beat summary of the scene that *replaces reading the full scene* while preserving all plot-relevant nuance, reading like a clean, structured scene log - concise yet complete. Exercise judgment as to whether an interaction is flavor-only or truly affects the plot. Flavor scenes may be captured through key exchanges and skipped when recording story beats.
-
-Write in **past tense**, **third-person**, and exclude all [OOC] or meta discussion.
-Use concrete nouns (e.g., "rice cooker" > "appliance").
-Only use adjectives/adverbs when they materially affect tone, emotion, or characterization.
-Focus on **cause \u2192 intention \u2192 reaction \u2192 consequence** chains for clarity and compression.
-
-# [Scene Title]
-**Timeline**: (day/time)
-
-## Story Beats
-- Present all major actions, revelations, and emotional shifts in order.
-- Capture clear cause-effect logic: what triggered what, and why it mattered.
-- Only include plot-affecting interactions; do not capture flavor-only beats.
-
-## Character Dynamics
-- Summarize how each character's **motives, emotions, and relationships** evolved.
-- Include subtext, tension, or silent implications.
-- Highlight key beats of conflict, vulnerability, trust, or power shifts.
-
-## Key Exchanges
-- Include only pivotal dialogue that defines tone, emotion, or change.
-- Attribute speakers by name; keep quotes short but exact.
-- BE SELECTIVE. Maximum of 8 quotes.
-
-## Outcome & Continuity
-- Detail resulting **decisions, emotional states, physical effects, or narrative consequences**.
-- Include all elements that influence future continuity (knowledge, relationships, injuries, promises, etc.).
-- Note any unresolved threads or foreshadowed elements.
-
-Write compactly but completely - every line should add new information or insight.
-Synthesize redundant actions or dialogue into unified cause-effect-emotion beats.
-Favor compression over coverage whenever the two conflict; omit anything that can be inferred from context or established characterization.
-
-For the keywords field:
-
-Generate **15-30 standalone topical keywords** that function as retrieval tags, not micro-summaries.
-Keywords must be:
-- **Concrete and scene-specific** (locations, objects, proper nouns, unique actions, repeated motifs).
-- **One concept per keyword** - do NOT combine multiple ideas into one keyword.
-- **Useful for retrieval if the user later mentions that noun or action alone**, not only in a specific context.
-- Not character names.
-- **Not thematic, emotional, or abstract.** Stop-list: intimacy, vulnerability, trust, dominance, submission, power dynamics, boundaries, jealousy, aftercare, longing, consent, emotional connection.
-
-Avoid:
-- Overly specific compound keywords ("David Tokyo marriage").
-- Narrative or plot-summary style keywords ("art dealer date fail").
-- Keywords that contain multiple facts or descriptors.
-- Keywords that only make sense when the whole scene is remembered.
-
-Prefer:
-- Proper nouns (e.g., "Chinatown", "Ritz-Carlton bar").
-- Specific physical objects ("CPAP machine", "chocolate chip cookies").
-- Distinctive actions ("cookie baking", "piano apology").
-- Unique phrases or identifiers from the scene ("pack for forever", "dick-measuring contest").
-
+var chapter_synopsis_default = `Analyze the following roleplay scene in the context of previous summaries (if available) and return a comprehensive synopsis as JSON.\r
+\r
+{{TARGET_DIRECTIVE}}\r
+\r
+You must respond with ONLY valid JSON in this exact format:\r
+{\r
+  "title": "Short, descriptive scene title (3-6 words)",\r
+  "opener": "{{memoria_opener}}",\r
+  "content": "Long detailed synopsis with markdown structure...",\r
+  "keywords": ["keyword1", "keyword2", "keyword3"],\r
+  "short_comment": "{{memoria_short_comment_rules}}"\r
+}\r
+\r
+The opener field MUST be the exact string shown above, copied verbatim. Do not rephrase it or invent your own.\r
+\r
+For the content field, create a beat-by-beat summary of the scene that *replaces reading the full scene* while preserving all plot-relevant nuance, reading like a clean, structured scene log - concise yet complete. Exercise judgment as to whether an interaction is flavor-only or truly affects the plot. Flavor scenes may be captured through key exchanges and skipped when recording story beats.\r
+\r
+Write in **past tense**, **third-person**, and exclude all [OOC] or meta discussion.\r
+Use concrete nouns (e.g., "rice cooker" > "appliance").\r
+Only use adjectives/adverbs when they materially affect tone, emotion, or characterization.\r
+Focus on **cause \u2192 intention \u2192 reaction \u2192 consequence** chains for clarity and compression.\r
+\r
+# [Scene Title]\r
+**Timeline**: (day/time)\r
+\r
+## Story Beats\r
+- Present all major actions, revelations, and emotional shifts in order.\r
+- Capture clear cause-effect logic: what triggered what, and why it mattered.\r
+- Only include plot-affecting interactions; do not capture flavor-only beats.\r
+\r
+## Character Dynamics\r
+- Summarize how each character's **motives, emotions, and relationships** evolved.\r
+- Include subtext, tension, or silent implications.\r
+- Highlight key beats of conflict, vulnerability, trust, or power shifts.\r
+\r
+## Key Exchanges\r
+- Include only pivotal dialogue that defines tone, emotion, or change.\r
+- Attribute speakers by name; keep quotes short but exact.\r
+- BE SELECTIVE. Maximum of 8 quotes.\r
+\r
+## Outcome & Continuity\r
+- Detail resulting **decisions, emotional states, physical effects, or narrative consequences**.\r
+- Include all elements that influence future continuity (knowledge, relationships, injuries, promises, etc.).\r
+- Note any unresolved threads or foreshadowed elements.\r
+\r
+Write compactly but completely - every line should add new information or insight.\r
+Synthesize redundant actions or dialogue into unified cause-effect-emotion beats.\r
+Favor compression over coverage whenever the two conflict; omit anything that can be inferred from context or established characterization.\r
+\r
+For the keywords field:\r
+\r
+Generate **15-30 standalone topical keywords** that function as retrieval tags, not micro-summaries.\r
+Keywords must be:\r
+- **Concrete and scene-specific** (locations, objects, proper nouns, unique actions, repeated motifs).\r
+- **One concept per keyword** - do NOT combine multiple ideas into one keyword.\r
+- **Useful for retrieval if the user later mentions that noun or action alone**, not only in a specific context.\r
+- Not character names.\r
+- **Not thematic, emotional, or abstract.** Stop-list: intimacy, vulnerability, trust, dominance, submission, power dynamics, boundaries, jealousy, aftercare, longing, consent, emotional connection.\r
+\r
+Avoid:\r
+- Overly specific compound keywords ("David Tokyo marriage").\r
+- Narrative or plot-summary style keywords ("art dealer date fail").\r
+- Keywords that contain multiple facts or descriptors.\r
+- Keywords that only make sense when the whole scene is remembered.\r
+\r
+Prefer:\r
+- Proper nouns (e.g., "Chinatown", "Ritz-Carlton bar").\r
+- Specific physical objects ("CPAP machine", "chocolate chip cookies").\r
+- Distinctive actions ("cookie baking", "piano apology").\r
+- Unique phrases or identifiers from the scene ("pack for forever", "dick-measuring contest").\r
+\r
 Return ONLY the JSON, no other text.`;
 var init_chapter_synopsis = () => {};
 
 // src/prompts/books/chapter-minimal.txt
-var chapter_minimal_default = `Analyze the following roleplay scene and return an ultra-concise memory as JSON. Prioritize compression over coverage. Capture only load-bearing plot moves and the single most important consequence; omit anything inferable from context.
-
-{{TARGET_DIRECTIVE}}
-
-You must respond with ONLY valid JSON in this exact format:
-{
-  "title": "Short scene title (1-3 words)",
-  "opener": "{{memoria_opener}}",
-  "content": "Ultra-concise prose summary, prioritizing compression over coverage...",
-  "keywords": ["keyword1", "keyword2", "keyword3"],
-  "short_comment": "{{memoria_short_comment_rules}}"
-}
-
-The opener field MUST be the exact string shown above, copied verbatim. Do not rephrase it or invent your own.
-
-For the content field: prose only, past tense, third person. Skip all [OOC]/meta. Skip flavor and atmosphere. Keep only events that change state, decisions that bind future scenes, or revelations the characters cannot un-know.
-
-For the keywords field, generate 15-30 specific, descriptive, highly relevant keywords for database retrieval - focus on the most important terms that would help find this scene later. Keywords must be concrete and scene-specific (locations, objects, proper nouns, unique actions). Do not use abstract themes (e.g., "sadness", "love") or character names.
-
+var chapter_minimal_default = `Analyze the following roleplay scene and return an ultra-concise memory as JSON. Prioritize compression over coverage. Capture only load-bearing plot moves and the single most important consequence; omit anything inferable from context.\r
+\r
+{{TARGET_DIRECTIVE}}\r
+\r
+You must respond with ONLY valid JSON in this exact format:\r
+{\r
+  "title": "Short scene title (1-3 words)",\r
+  "opener": "{{memoria_opener}}",\r
+  "content": "Ultra-concise prose summary, prioritizing compression over coverage...",\r
+  "keywords": ["keyword1", "keyword2", "keyword3"],\r
+  "short_comment": "{{memoria_short_comment_rules}}"\r
+}\r
+\r
+The opener field MUST be the exact string shown above, copied verbatim. Do not rephrase it or invent your own.\r
+\r
+For the content field: prose only, past tense, third person. Skip all [OOC]/meta. Skip flavor and atmosphere. Keep only events that change state, decisions that bind future scenes, or revelations the characters cannot un-know.\r
+\r
+For the keywords field, generate 15-30 specific, descriptive, highly relevant keywords for database retrieval - focus on the most important terms that would help find this scene later. Keywords must be concrete and scene-specific (locations, objects, proper nouns, unique actions). Do not use abstract themes (e.g., "sadness", "love") or character names.\r
+\r
 Return ONLY the JSON, no other text.`;
 var init_chapter_minimal = () => {};
 
 // src/prompts/books/arc-default.txt
-var arc_default_default = `You are an expert narrative analyst and memory-engine assistant.
-Your task is to take multiple scene summaries (of varying detail and formatting), normalize them, reconstruct the full chronology, identify a self-contained story arc, and output a single memory arc entry in JSON.
-
-The arc must be token-efficient, plot-accurate, and compatible with long-running RP memory systems.
-
-{{TARGET_DIRECTIVE}}
-
-Strict output format (JSON only; no markdown, no prose outside JSON):
-{
-  "title": "Short descriptive arc title (3-6 words)",
-  "opener": "{{memoria_opener}}",
-  "content": "Structured arc summary as a single string (see Summary Content Structure below).",
-  "keywords": ["keyword1", "keyword2"],
-  "short_comment": "{{memoria_short_comment_rules}}"
-}
-
-The opener field MUST be the exact string shown above, copied verbatim. Do not rephrase it or invent your own.
-
-Notes:
-- Respect chronology of the source chapters (oldest first).
-- If some source chapters do not fit the arc you produce, summarize the arc anyway and ignore the outliers.
-
-PROCESS
-
-STEP 1 - UNIFIED STORY (internal only)
-- Combine ALL provided chapter summaries into a single chronological retelling.
-- Ignore OOC/meta content.
-- Preserve plot-relevant events, character choices, emotional shifts, decisions, consequences, conflicts, promises, boundary negotiations.
-- Exclude flavor-only content unless it affects future behavior.
-- Normalize to past-tense, third-person.
-- Focus on cause \u2192 intention \u2192 reaction \u2192 consequence chains.
-- Do NOT output this unified story.
-
-STEP 2 - IDENTIFY THE STORY ARC
-- From the unified story, identify the single self-contained arc that represents the most significant narrative movement across these chapters.
-
-STEP 3 - BUILD THE ARC OBJECT
-
-title:
-- 3-6 words, descriptive of the arc's core.
-
-content (the entire "Summary Content Structure" below must appear inside this single string; use headings and bullets as plain text):
-
-Summary Content Structure (follow inside the content string):
-
-# [Arc Title]
-Time period: What timeframe the arc covers (e.g. "March 3-10", "Week of July 15").
-
-Arc Premise: One sentence describing what this arc is about.
-
-## Major Beats
-- 3-7 bullets capturing the major plot movements of this arc
-- Focus on cause \u2192 effect logic
-- Include only plot-affecting events
-
-## Character Dynamics
-- 1-2 paragraphs describing how the characters' emotions, motives, boundaries, or relationships changed
-- Include subtext, tension shifts, power exchange changes, new trust/vulnerabilities, or new conflicts
-- Include silent implications if relevant
-
-## Key Exchanges
-- Up to 8 short, exact quotes
-- Only include dialogue that materially shifted tone, emotion, or relationship dynamics
-
-## Outcome & Continuity
-- 4-8 bullets capturing:
-  - decisions
-  - promises
-  - new emotional states
-  - new routines/rituals
-  - injuries or physical changes
-  - foreshadowed future events
-  - unresolved threads
-  - permanent consequences
-
-STEP 4 - KEYWORDS
-- Provide 15-30 standalone retrieval keywords.
-
-MUST:
-- Concrete nouns, physical objects, places, proper nouns, distinctive actions, or memorable scene elements
-- Each keyword = ONE concept only
-- Each keyword must be retrievable if mentioned ALONE
-- Use ONLY nouns or noun-phrases
-
-MUST NOT:
-- No narrative/summary keywords ("start of affair", "argument resolved")
-- No emotional/abstract words (intimacy, vulnerability, trust, jealousy, dominance, submission, aftercare, connection, longing, etc.)
-- No multi-fact keywords ("Denver airport Lyft ride and call")
-- No themes or vibes
-
-Examples of valid keywords:
-- Four Seasons bar
-- Macallan 25
-- private elevator
-- Aston Martin
-- CPAP machine
-- Gramercy Tavern
-- yuzu soda
-- satellite map
-- Life360 app
-- marble desk
-- "pack for forever"
-- "dick-measuring contest"
-
-JSON-only:
-- Return only the JSON object described above.
+var arc_default_default = `You are an expert narrative analyst and memory-engine assistant.\r
+Your task is to take multiple scene summaries (of varying detail and formatting), normalize them, reconstruct the full chronology, identify a self-contained story arc, and output a single memory arc entry in JSON.\r
+\r
+The arc must be token-efficient, plot-accurate, and compatible with long-running RP memory systems.\r
+\r
+{{TARGET_DIRECTIVE}}\r
+\r
+Strict output format (JSON only; no markdown, no prose outside JSON):\r
+{\r
+  "title": "Short descriptive arc title (3-6 words)",\r
+  "opener": "{{memoria_opener}}",\r
+  "content": "Structured arc summary as a single string (see Summary Content Structure below).",\r
+  "keywords": ["keyword1", "keyword2"],\r
+  "short_comment": "{{memoria_short_comment_rules}}"\r
+}\r
+\r
+The opener field MUST be the exact string shown above, copied verbatim. Do not rephrase it or invent your own.\r
+\r
+Notes:\r
+- Respect chronology of the source chapters (oldest first).\r
+- If some source chapters do not fit the arc you produce, summarize the arc anyway and ignore the outliers.\r
+\r
+PROCESS\r
+\r
+STEP 1 - UNIFIED STORY (internal only)\r
+- Combine ALL provided chapter summaries into a single chronological retelling.\r
+- Ignore OOC/meta content.\r
+- Preserve plot-relevant events, character choices, emotional shifts, decisions, consequences, conflicts, promises, boundary negotiations.\r
+- Exclude flavor-only content unless it affects future behavior.\r
+- Normalize to past-tense, third-person.\r
+- Focus on cause \u2192 intention \u2192 reaction \u2192 consequence chains.\r
+- Do NOT output this unified story.\r
+\r
+STEP 2 - IDENTIFY THE STORY ARC\r
+- From the unified story, identify the single self-contained arc that represents the most significant narrative movement across these chapters.\r
+\r
+STEP 3 - BUILD THE ARC OBJECT\r
+\r
+title:\r
+- 3-6 words, descriptive of the arc's core.\r
+\r
+content (the entire "Summary Content Structure" below must appear inside this single string; use headings and bullets as plain text):\r
+\r
+Summary Content Structure (follow inside the content string):\r
+\r
+# [Arc Title]\r
+Time period: What timeframe the arc covers (e.g. "March 3-10", "Week of July 15").\r
+\r
+Arc Premise: One sentence describing what this arc is about.\r
+\r
+## Major Beats\r
+- 3-7 bullets capturing the major plot movements of this arc\r
+- Focus on cause \u2192 effect logic\r
+- Include only plot-affecting events\r
+\r
+## Character Dynamics\r
+- 1-2 paragraphs describing how the characters' emotions, motives, boundaries, or relationships changed\r
+- Include subtext, tension shifts, power exchange changes, new trust/vulnerabilities, or new conflicts\r
+- Include silent implications if relevant\r
+\r
+## Key Exchanges\r
+- Up to 8 short, exact quotes\r
+- Only include dialogue that materially shifted tone, emotion, or relationship dynamics\r
+\r
+## Outcome & Continuity\r
+- 4-8 bullets capturing:\r
+  - decisions\r
+  - promises\r
+  - new emotional states\r
+  - new routines/rituals\r
+  - injuries or physical changes\r
+  - foreshadowed future events\r
+  - unresolved threads\r
+  - permanent consequences\r
+\r
+STEP 4 - KEYWORDS\r
+- Provide 15-30 standalone retrieval keywords.\r
+\r
+MUST:\r
+- Concrete nouns, physical objects, places, proper nouns, distinctive actions, or memorable scene elements\r
+- Each keyword = ONE concept only\r
+- Each keyword must be retrievable if mentioned ALONE\r
+- Use ONLY nouns or noun-phrases\r
+\r
+MUST NOT:\r
+- No narrative/summary keywords ("start of affair", "argument resolved")\r
+- No emotional/abstract words (intimacy, vulnerability, trust, jealousy, dominance, submission, aftercare, connection, longing, etc.)\r
+- No multi-fact keywords ("Denver airport Lyft ride and call")\r
+- No themes or vibes\r
+\r
+Examples of valid keywords:\r
+- Four Seasons bar\r
+- Macallan 25\r
+- private elevator\r
+- Aston Martin\r
+- CPAP machine\r
+- Gramercy Tavern\r
+- yuzu soda\r
+- satellite map\r
+- Life360 app\r
+- marble desk\r
+- "pack for forever"\r
+- "dick-measuring contest"\r
+\r
+JSON-only:\r
+- Return only the JSON object described above.\r
 - No markdown fences, no commentary, no system prompts, no extra text.`;
 var init_arc_default = () => {};
 
 // src/prompts/books/volume-default.txt
-var volume_default_default = `You are an expert narrative analyst and memory-engine assistant.
-Your task is to take multiple story ARC summaries (each already a condensed span of the story), normalize them, reconstruct the full chronology, and output a single consolidated VOLUME entry in JSON.
-
-A volume is a higher compression tier: it replaces all of its source arcs in a long-running RP memory system, so it must preserve everything future scenes may depend on while being far more compact than the arcs combined.
-
-{{TARGET_DIRECTIVE}}
-
-Strict output format (JSON only; no markdown, no prose outside JSON):
-{
-  "title": "Short descriptive volume title (3-6 words)",
-  "opener": "{{memoria_opener}}",
-  "content": "Structured volume summary as a single string (see Summary Content Structure below).",
-  "keywords": ["keyword1", "keyword2"],
-  "short_comment": "{{memoria_short_comment_rules}}"
-}
-
-The opener field MUST be the exact string shown above, copied verbatim. Do not rephrase it or invent your own.
-
-Notes:
-- Respect chronology of the source arcs (oldest first).
-- Merge overlapping or repeated information across arcs into single beats.
-- Prefer whole-story trajectory over scene detail: what changed permanently matters more than how each scene played out.
-
-Summary Content Structure (follow inside the content string; use headings and bullets as plain text):
-
-# [Volume Title]
-Time period: What timeframe the volume covers.
-
-Volume Premise: One or two sentences describing the overall movement of the story across these arcs.
-
-## Major Beats
-- 5-10 bullets capturing the major plot movements across all arcs
-- Focus on cause \u2192 effect logic and permanent consequences
-- Include only plot-affecting events
-
-## Character Dynamics
-- 1-3 paragraphs describing how the characters' motives, emotions, boundaries, and relationships evolved across the volume
-- Capture the net change from the start of the first arc to the end of the last
-
-## Key Exchanges
-- Up to 8 short, exact quotes that defined the volume
-- Only dialogue that materially shifted tone, emotion, or relationship dynamics
-
-## Outcome & Continuity
-- 5-10 bullets capturing decisions, promises, emotional states, routines, injuries or physical changes, foreshadowed events, unresolved threads, and permanent consequences
-
-KEYWORDS
-- Provide 15-30 standalone retrieval keywords.
-- Concrete nouns, physical objects, places, proper nouns, distinctive actions, or memorable elements only.
-- Each keyword = ONE concept, retrievable if mentioned alone.
-- No narrative keywords, no emotional or abstract words, no multi-fact keywords, no character names.
-
-JSON-only:
-- Return only the JSON object described above.
+var volume_default_default = `You are an expert narrative analyst and memory-engine assistant.\r
+Your task is to take multiple story ARC summaries (each already a condensed span of the story), normalize them, reconstruct the full chronology, and output a single consolidated VOLUME entry in JSON.\r
+\r
+A volume is a higher compression tier: it replaces all of its source arcs in a long-running RP memory system, so it must preserve everything future scenes may depend on while being far more compact than the arcs combined.\r
+\r
+{{TARGET_DIRECTIVE}}\r
+\r
+Strict output format (JSON only; no markdown, no prose outside JSON):\r
+{\r
+  "title": "Short descriptive volume title (3-6 words)",\r
+  "opener": "{{memoria_opener}}",\r
+  "content": "Structured volume summary as a single string (see Summary Content Structure below).",\r
+  "keywords": ["keyword1", "keyword2"],\r
+  "short_comment": "{{memoria_short_comment_rules}}"\r
+}\r
+\r
+The opener field MUST be the exact string shown above, copied verbatim. Do not rephrase it or invent your own.\r
+\r
+Notes:\r
+- Respect chronology of the source arcs (oldest first).\r
+- Merge overlapping or repeated information across arcs into single beats.\r
+- Prefer whole-story trajectory over scene detail: what changed permanently matters more than how each scene played out.\r
+\r
+Summary Content Structure (follow inside the content string; use headings and bullets as plain text):\r
+\r
+# [Volume Title]\r
+Time period: What timeframe the volume covers.\r
+\r
+Volume Premise: One or two sentences describing the overall movement of the story across these arcs.\r
+\r
+## Major Beats\r
+- 5-10 bullets capturing the major plot movements across all arcs\r
+- Focus on cause \u2192 effect logic and permanent consequences\r
+- Include only plot-affecting events\r
+\r
+## Character Dynamics\r
+- 1-3 paragraphs describing how the characters' motives, emotions, boundaries, and relationships evolved across the volume\r
+- Capture the net change from the start of the first arc to the end of the last\r
+\r
+## Key Exchanges\r
+- Up to 8 short, exact quotes that defined the volume\r
+- Only dialogue that materially shifted tone, emotion, or relationship dynamics\r
+\r
+## Outcome & Continuity\r
+- 5-10 bullets capturing decisions, promises, emotional states, routines, injuries or physical changes, foreshadowed events, unresolved threads, and permanent consequences\r
+\r
+KEYWORDS\r
+- Provide 15-30 standalone retrieval keywords.\r
+- Concrete nouns, physical objects, places, proper nouns, distinctive actions, or memorable elements only.\r
+- Each keyword = ONE concept, retrievable if mentioned alone.\r
+- No narrative keywords, no emotional or abstract words, no multi-fact keywords, no character names.\r
+\r
+JSON-only:\r
+- Return only the JSON object described above.\r
 - No markdown fences, no commentary, no extra text.`;
 var init_volume_default = () => {};
 
@@ -13362,241 +12572,6 @@ var init_scope = __esm(() => {
   init_summary_commit();
 });
 
-// src/backend/lessons.ts
-function registerLessonsAnomalyCallback(cb) {
-  anomalyCb = cb;
-}
-function withLessonsLock(userId, fn) {
-  const prev = writeLocks2.get(userId) ?? Promise.resolve();
-  const next = prev.then(fn, fn);
-  writeLocks2.set(userId, next.catch(() => {}));
-  return next;
-}
-async function ensureLessons(userId) {
-  const cached = cache.get(userId);
-  if (cached)
-    return cached;
-  const running = inflight.get(userId);
-  if (running)
-    return running;
-  const p = (async () => {
-    const state = await loadFromDisk(userId);
-    cache.set(userId, state);
-    return state;
-  })().finally(() => inflight.delete(userId));
-  inflight.set(userId, p);
-  return p;
-}
-async function loadFromDisk(userId) {
-  let exists;
-  try {
-    exists = await spindle.userStorage.exists(LESSONS_PATH, userId);
-  } catch (err) {
-    error(`lessons: exists() failed, unlocking as a precaution: ${describeError(err)}`);
-    anomalyCb?.(userId, t("backend.lessons.loadFromDisk.memoriaCouldnTReadHerLessonRegister", { describeError: describeError(err) }));
-    failOpenUsers.add(userId);
-    return unlockedLessons();
-  }
-  if (!exists) {
-    const fresh = await isFreshInstall(userId);
-    const state = makeDefaultLessons(fresh);
-    failOpenUsers.delete(userId);
-    await spindle.userStorage.setJson(LESSONS_PATH, state, { indent: 0, userId }).catch((err) => warn(`lessons: initial save failed: ${describeError(err)}`));
-    await applyGateFlags(userId, fresh).catch((err) => warn(`lessons: gate flag init failed: ${describeError(err)}`));
-    return state;
-  }
-  try {
-    const raw = await spindle.userStorage.read(LESSONS_PATH, userId);
-    failOpenUsers.delete(userId);
-    return normalizeLessons(JSON.parse(raw));
-  } catch (err) {
-    error(`lessons: file unreadable, unlocking as a precaution: ${describeError(err)}`);
-    anomalyCb?.(userId, t("backend.lessons.loadFromDisk.memoriaCouldnTReadHerLessonRegister", { describeError: describeError(err) }));
-    failOpenUsers.add(userId);
-    return unlockedLessons();
-  }
-}
-async function isFreshInstall(userId) {
-  try {
-    return !await spindle.userStorage.exists(SETTINGS_PATH, userId);
-  } catch {
-    return false;
-  }
-}
-async function applyGateFlags(userId, freshInstall) {
-  await mutateSettings(userId, (cur) => ({
-    ...cur,
-    profiles: cur.profiles.map((p) => ({
-      ...p,
-      codexEnabled: false,
-      ...freshInstall ? { autoCreate: false } : {}
-    }))
-  }));
-}
-async function tryReadRealLessons(userId) {
-  try {
-    const exists = await spindle.userStorage.exists(LESSONS_PATH, userId);
-    if (!exists)
-      return null;
-    const raw = await spindle.userStorage.read(LESSONS_PATH, userId);
-    return normalizeLessons(JSON.parse(raw));
-  } catch {
-    return null;
-  }
-}
-async function mutateLessons(userId, fn, delivery) {
-  return withLessonsLock(userId, async () => {
-    let cur = await ensureLessons(userId);
-    if (failOpenUsers.has(userId)) {
-      const real = await tryReadRealLessons(userId);
-      if (real) {
-        failOpenUsers.delete(userId);
-        cur = real;
-      }
-    }
-    if (delivery && cur[delivery.course].deliveryIds?.includes(delivery.id))
-      return cur;
-    const next = { ...fn(cur) };
-    for (const course of ["books", "codex"]) {
-      if (next[course] !== cur[course] || delivery?.course === course) {
-        next[course] = {
-          ...next[course],
-          revision: (cur[course].revision ?? 0) + 1,
-          deliveryIds: delivery?.course === course ? [...cur[course].deliveryIds ?? [], delivery.id].slice(-128) : cur[course].deliveryIds
-        };
-      }
-    }
-    if (failOpenUsers.has(userId)) {
-      if (delivery)
-        throw new Error("Lesson progress has not been saved yet; the lesson register is unavailable");
-      cache.set(userId, next);
-      warn(`lessons: register still unreadable for ${userId.slice(0, 6)}, keeping the change in memory only`);
-      anomalyCb?.(userId, t("backend.lessons.mutateLessons.memoriaCouldnTReadHerLessonRegister"));
-      return next;
-    }
-    await spindle.userStorage.setJson(LESSONS_PATH, next, { indent: 0, userId });
-    cache.set(userId, next);
-    return next;
-  });
-}
-function restoreLessons(userId, raw) {
-  return mutateLessons(userId, () => normalizeLessons(raw));
-}
-function patchLessonCourse(userId, course, patch, deliveryId) {
-  return mutateLessons(userId, (cur) => {
-    const prev = cur[course];
-    return {
-      ...cur,
-      [course]: {
-        ...prev,
-        ...patch,
-        status: prev.status === "done" ? "done" : patch.status ?? prev.status,
-        answers: patch.answers ? { ...prev.answers, ...patch.answers } : prev.answers
-      }
-    };
-  }, deliveryId ? { id: deliveryId, course } : undefined);
-}
-function completeLessonCourse(userId, course, wrong, total, grade, signedName, answers, deliveryId) {
-  return mutateLessons(userId, (cur) => {
-    const prev = cur[course];
-    const bestWrong = prev.bestWrong === null ? wrong : Math.min(prev.bestWrong, wrong);
-    return {
-      ...cur,
-      [course]: {
-        ...prev,
-        status: "done",
-        answers: answers ? { ...prev.answers, ...answers } : prev.answers,
-        attempts: prev.attempts + 1,
-        lastWrong: wrong,
-        lastTotal: total > 0 ? total : null,
-        bestWrong,
-        grade,
-        completedAt: Date.now(),
-        signedName: signedName?.trim() ? signedName.trim().slice(0, 60) : prev.signedName,
-        startedAt: prev.startedAt ?? Date.now()
-      }
-    };
-  }, deliveryId ? { id: deliveryId, course } : undefined);
-}
-function resetLessonCourse(userId, course, mode, section, answerIds, deliveryId) {
-  return mutateLessons(userId, (cur) => {
-    const prev = cur[course];
-    const wasDone = prev.status === "done" || prev.completedAt !== null && prev.grade !== null;
-    const status = wasDone ? "done" : "in_progress";
-    let next;
-    if (mode === "course") {
-      next = {
-        ...prev,
-        status,
-        section: 0,
-        step: 0,
-        answers: {},
-        lastWrong: wasDone ? prev.lastWrong : null,
-        startedAt: Date.now()
-      };
-    } else {
-      const answers = { ...prev.answers };
-      for (const id of answerIds ?? [])
-        delete answers[id];
-      next = {
-        ...prev,
-        status,
-        section: typeof section === "number" && section >= 0 ? section : prev.section,
-        step: 0,
-        answers
-      };
-    }
-    return { ...cur, [course]: next };
-  }, deliveryId ? { id: deliveryId, course } : undefined);
-}
-function skipCourseSeal(userId, course, deliveryId) {
-  return mutateLessons(userId, (cur) => {
-    if (course === "codex" ? cur.codexSealSkipped : cur.booksSealSkipped)
-      return cur;
-    return course === "codex" ? { ...cur, codexSealSkipped: true } : { ...cur, booksSealSkipped: true };
-  }, deliveryId ? { id: deliveryId, course } : undefined);
-}
-async function applyLessonDelivery(userId, delivery) {
-  if (delivery.ownerUserId !== userId || typeof delivery.id !== "string" || !delivery.id || delivery.id.length > 200)
-    throw new Error("Invalid lesson delivery identity");
-  const msg = delivery.message;
-  if (!msg || !["lesson_patch", "lesson_complete", "lesson_reset", "lesson_seal_skip"].includes(msg.type))
-    throw new Error("Invalid lesson delivery");
-  const course = msg.course ?? (msg.type === "lesson_seal_skip" ? "books" : undefined);
-  if (course !== "books" && course !== "codex")
-    throw new Error("Unknown lesson course");
-  if (msg.type === "lesson_patch")
-    return patchLessonCourse(userId, course, msg.patch, delivery.id);
-  if (msg.type === "lesson_complete") {
-    const grade = ["gilded", "silver", "bronze", "apprentice"].includes(msg.grade) ? msg.grade : "apprentice";
-    return completeLessonCourse(userId, course, Number.isFinite(msg.wrong) ? Math.max(0, Math.round(msg.wrong)) : 0, Number.isFinite(msg.total) ? Math.max(0, Math.round(msg.total)) : 0, grade, msg.signedName, msg.answers, delivery.id);
-  }
-  if (msg.type === "lesson_reset")
-    return resetLessonCourse(userId, course, msg.mode, msg.section, msg.answerIds, delivery.id);
-  return skipCourseSeal(userId, course, delivery.id);
-}
-function effectiveProfile(profile, lessons) {
-  if (!codexLessonGated(lessons))
-    return profile;
-  if (!profile.codexEnabled)
-    return profile;
-  return { ...profile, codexEnabled: false };
-}
-function codexGated(lessons) {
-  return codexLessonGated(lessons);
-}
-var cache, inflight, writeLocks2, failOpenUsers, anomalyCb = null;
-var init_lessons = __esm(() => {
-  init_i18n();
-  init_shared();
-  init_storage();
-  init_runtime();
-  cache = new Map;
-  inflight = new Map;
-  writeLocks2 = new Map;
-  failOpenUsers = new Set;
-});
-
 // src/backend/pipeline.ts
 async function captureReplacement(chatId, userId, entryId, sourceIds) {
   if (!entryId)
@@ -13685,13 +12660,13 @@ function pushStreamText(userId, chatId, kind, snap) {
 }
 function setBusy(userId, chatId, kind, label) {
   const key = busyKey(userId, chatId, kind);
-  if (inflight2.has(key)) {
+  if (inflight.has(key)) {
     recordDiagnostic(userId, { event: "operation", chatId, mode: kind, outcome: "skipped", reason: "busy" });
     return false;
   }
   recordDiagnostic(userId, { event: "operation", chatId, mode: kind, outcome: "started" });
   const entry = { kind, chatId, label, startedAt: Date.now() };
-  inflight2.set(key, entry);
+  inflight.set(key, entry);
   aborters.set(key, new AbortController);
   progressState.set(key, { kind, chars: 0, thinkingChars: 0, userId, chatId });
   streamBufs.delete(key);
@@ -13712,8 +12687,8 @@ function setBusy(userId, chatId, kind, label) {
 }
 function clearBusy(userId, chatId, kind) {
   const key = busyKey(userId, chatId, kind);
-  recordDiagnostic(userId, { event: "operation", chatId, mode: kind, outcome: "finished", numbers: { durationMs: Date.now() - (inflight2.get(key)?.startedAt ?? Date.now()) } });
-  inflight2.delete(key);
+  recordDiagnostic(userId, { event: "operation", chatId, mode: kind, outcome: "finished", numbers: { durationMs: Date.now() - (inflight.get(key)?.startedAt ?? Date.now()) } });
+  inflight.delete(key);
   aborters.delete(key);
   progressLastPush.delete(key);
   progressState.delete(key);
@@ -13724,10 +12699,10 @@ function clearBusy(userId, chatId, kind) {
   }
   streamLastPush.delete(key);
   const fresh = [];
-  for (const k of inflight2.keys()) {
+  for (const k of inflight.keys()) {
     if (!k.startsWith(`${userId}::`))
       continue;
-    const found = inflight2.get(k);
+    const found = inflight.get(k);
     if (found)
       fresh.push(found);
   }
@@ -13781,7 +12756,7 @@ function ensureHeartbeat() {
     }
     const touched = new Set;
     for (const [key, ps] of progressState) {
-      const entry = inflight2.get(key);
+      const entry = inflight.get(key);
       if (!entry)
         continue;
       const elapsed = Date.now() - entry.startedAt;
@@ -13801,7 +12776,7 @@ function capStreamPart(s) {
 }
 function appendStreamText(userId, chatId, kind, deltaKind, delta) {
   const key = busyKey(userId, chatId, kind);
-  if (!inflight2.has(key))
+  if (!inflight.has(key))
     return;
   const buf = streamBufs.get(key) ?? { content: "", thinking: "" };
   if (deltaKind === "text")
@@ -13828,7 +12803,7 @@ function setStreamWatcher(userId, chatId, kind, on) {
   pushStreamText(userId, chatId, kind, {
     content: buf?.content ?? "",
     thinking: buf?.thinking ?? "",
-    running: inflight2.has(key)
+    running: inflight.has(key)
   });
 }
 function updateProgressNumbers(userId, chatId, kind, chars, thinkingChars) {
@@ -13838,7 +12813,7 @@ function updateProgressNumbers(userId, chatId, kind, chars, thinkingChars) {
     return;
   ps.chars = chars;
   ps.thinkingChars = thinkingChars;
-  const entry = inflight2.get(key);
+  const entry = inflight.get(key);
   if (!entry)
     return;
   const now = Date.now();
@@ -15040,10 +14015,9 @@ function resumeSummaryBinding(chatId, userId) {
     const settings = await loadSettings(userId);
     if (!(await chatScope(userId, chatId, settings)).books)
       return;
-    const rawProfile = settings.profiles.find((p) => p.id === settings.activeProfileId);
-    if (!rawProfile)
+    const profile = settings.profiles.find((p) => p.id === settings.activeProfileId);
+    if (!profile)
       return;
-    const profile = effectiveProfile(rawProfile, await ensureLessons(userId));
     await ensureForkAdoption(chatId, userId);
     if (await forkShelfPending(chatId, userId))
       return;
@@ -15059,7 +14033,7 @@ function resumeSummaryBinding(chatId, userId) {
   summaryResumes.set(key, run);
   return run;
 }
-var inflight2, busyByUser, aborters, progressLastPush, progressState, heartbeatTimer = null, HEARTBEAT_INTERVAL_MS = 1000, failureByChat, previewsByChat, previewSources, replacementSources, changedSources = () => Object.assign(new Error(t("backend.pipeline.changedSources.summarySourcesChangedDiscardThisResultAnd")), { name: "SummarySourcesChangedError" }), messageSource = (m) => msgSig(m.role, m.content || ""), entrySource = (e) => msgSig("summary", JSON.stringify([e.raw.content, e.meta.tier, e.meta.msgIds, e.meta.sourceChapterEntryIds, e.meta.isRoot])), replacementSource = (e) => msgSig("replacement", JSON.stringify([entrySource(e), e.raw.comment, e.raw.key])), committingDrafts, PROGRESS_PUSH_INTERVAL_MS = 250, freedGhostNumbers, FREED_NUMBERS_CAP = 20, FREED_MAP_CAP = 200, FAILURE_MAP_CAP = 500, PREVIEW_MAP_CAP = 500, cb = null, BUSY_PHRASES, streamBufs, streamWatchers, streamLastPush, STREAM_PUSH_INTERVAL_MS = 350, STREAM_MAP_CAP = 50, STREAM_BUF_CAP = 200000, CHAPTER_BACKLOG_CAP = 500, summaryResumes;
+var inflight, busyByUser, aborters, progressLastPush, progressState, heartbeatTimer = null, HEARTBEAT_INTERVAL_MS = 1000, failureByChat, previewsByChat, previewSources, replacementSources, changedSources = () => Object.assign(new Error(t("backend.pipeline.changedSources.summarySourcesChangedDiscardThisResultAnd")), { name: "SummarySourcesChangedError" }), messageSource = (m) => msgSig(m.role, m.content || ""), entrySource = (e) => msgSig("summary", JSON.stringify([e.raw.content, e.meta.tier, e.meta.msgIds, e.meta.sourceChapterEntryIds, e.meta.isRoot])), replacementSource = (e) => msgSig("replacement", JSON.stringify([entrySource(e), e.raw.comment, e.raw.key])), committingDrafts, PROGRESS_PUSH_INTERVAL_MS = 250, freedGhostNumbers, FREED_NUMBERS_CAP = 20, FREED_MAP_CAP = 200, FAILURE_MAP_CAP = 500, PREVIEW_MAP_CAP = 500, cb = null, BUSY_PHRASES, streamBufs, streamWatchers, streamLastPush, STREAM_PUSH_INTERVAL_MS = 350, STREAM_MAP_CAP = 50, STREAM_BUF_CAP = 200000, CHAPTER_BACKLOG_CAP = 500, summaryResumes;
 var init_pipeline = __esm(() => {
   init_i18n();
   init_shared();
@@ -15075,10 +14049,9 @@ var init_pipeline = __esm(() => {
   init_hooks();
   init_memoria();
   init_fork();
-  init_lessons();
   init_summary_commit();
   init_diagnostics();
-  inflight2 = new Map;
+  inflight = new Map;
   busyByUser = new Map;
   aborters = new Map;
   progressLastPush = new Map;
@@ -15158,7 +14131,7 @@ async function ensureForkAdoption(chatId, userId) {
   const nextTry = retryAt.get(k);
   if (nextTry && Date.now() < nextTry)
     return;
-  const existing = inflight3.get(k);
+  const existing = inflight2.get(k);
   if (existing)
     return existing;
   const p = (async () => {
@@ -15181,10 +14154,10 @@ async function ensureForkAdoption(chatId, userId) {
       recordDiagnostic(userId, { event: "fork", chatId, outcome: "failed", reason: "adoption" });
       warn(`fork adoption failed for ${chatId.slice(0, 8)}: ${describeError(err)}`);
     } finally {
-      inflight3.delete(k);
+      inflight2.delete(k);
     }
   })();
-  inflight3.set(k, p);
+  inflight2.set(k, p);
   return p;
 }
 async function forkShelfPending(chatId, userId) {
@@ -15514,7 +14487,7 @@ async function rebindForkShelf(forkChatId, newBookId, userId) {
     metadata[FORK_ADOPTED_FLAG] = forkChatId;
   });
 }
-var FORK_ADOPTED_FLAG = "lumibooks_fork_adopted", CODEX_ADOPTED_FLAG = "lumibooks_codex_fork_adopted", MAX_ANCESTRY_HOPS = 100, checked, inflight3, retryAt, RETRY_BACKOFF_MS = 30000, forkAnomalyCb = null;
+var FORK_ADOPTED_FLAG = "lumibooks_fork_adopted", CODEX_ADOPTED_FLAG = "lumibooks_codex_fork_adopted", MAX_ANCESTRY_HOPS = 100, checked, inflight2, retryAt, RETRY_BACKOFF_MS = 30000, forkAnomalyCb = null;
 var init_fork = __esm(() => {
   init_i18n();
   init_world_book();
@@ -15527,7 +14500,7 @@ var init_fork = __esm(() => {
   init_runtime();
   init_diagnostics();
   checked = new Set;
-  inflight3 = new Map;
+  inflight2 = new Map;
   retryAt = new Map;
 });
 
@@ -18952,8 +17925,8 @@ var init_repair2 = __esm(() => {
 var DOCS_SURFACE = "lumibooks_docs", DOCS_HINT = 'LumiBooks guide: list_external({surface_id:"lumibooks_docs"}), then read_external({surface_id:"lumibooks_docs",item_id:<topic>}). Fetch the relevant topic before advising or editing. Codex records: lumi_books.codex; inspect the target chat first; edited lorebook fields stay authoritative.', AGENT_DOCS;
 var init_agent_docs = __esm(() => {
   AGENT_DOCS = [
-    { id: "overview", label: "Setup, navigation, lessons and scope", text: `LumiBooks preserves long chats with chronological summaries (Books) and structured story facts (Codex). Each chat has managed lorebooks; settings/profiles and lesson progress are per user. Home > Actions lets you select Books, Codex, both or off per chat or character. Chat overrides character, then profile. Global off and lesson gates still apply. Enable the extension, open a chat, choose a writing connection in Tuning > Connection, then configure Books/Codex. Summaries and Codex updates make additional model calls and consume tokens.
-Home: coverage/spine and token breakdown, last actual prompt or Simulate next prompt, readiness, manual filing, pending previews, failures, live output Watch/Hide and Abort. Click spine entries to inspect the shelf. Books: Shelf, manual compression, continuity/transfers and maintenance. Codex: records, relationship views and Manage. Tuning: profiles, Connection, Settings (Books/Codex), Prompts. About/Academy: guides, diagnostics and Memoria's interactive Books/Codex lessons, quizzes, replay/section reset and diploma. Lessons use practice data; the offered skip opens the gated feature but leaves a reminder. Codex runs remain gated until its course is completed or skipped.
+    { id: "overview", label: "Setup, navigation and scope", text: `LumiBooks preserves long chats with chronological summaries (Books) and structured story facts (Codex). Each chat has managed lorebooks; settings and profiles are per user. Home > Actions lets you select Books, Codex, both or off per chat or character. Chat overrides character, then profile. Global off still applies. Enable the extension, open a chat, choose a writing connection in Tuning > Connection, then configure Books/Codex. Summaries and Codex updates make additional model calls and consume tokens.
+Home: coverage/spine and token breakdown, last actual prompt or Simulate next prompt, readiness, manual filing, pending previews, failures, live output Watch/Hide and Abort. Click spine entries to inspect the shelf. Books: Shelf, manual compression, continuity/transfers and maintenance. Codex: records, relationship views and Manage. Tuning: profiles, Connection, Settings (Books/Codex), Prompts. About: Memoria info, diagnostics and acknowledgements.
 Guide topics are read-only and need no focused character/chat. Only Codex lorebook records are editable via this bridge; other actions below are UI workflows, not LumiAgent tools. Read agent for exact external calls. Never edit coverage IDs, managed metadata or storage paths to simulate a UI action.` },
     { id: "summaries", label: "Automatic/manual filing, tiers and previews", text: `Books compresses oldest eligible raw history into Chapter; Chapters into Arc; then Volume, Series, Saga, Library, Universe. Higher tiers supersede their source summaries. Lag protects the newest messages/tokens; Window is one filing batch of older eligible content. Both readiness conditions must hold. Summary targets are a percentage of input or fixed output tokens, not guaranteed exact model output.
 Home File chapter files one eligible window; File all drains ready chapters; Bind arc/Bind all consolidate ready Chapters. Books manual picker selects source messages and Compress; arc/volume/higher pickers bind selected active lower-tier entries or ready batches. Automatic Books, Chapter, Arc and higher-tier switches/cadences are in Tuning > Settings > Books. Arcs trigger by chapter count, tokens or manual; higher tiers use entries/tokens, batch, lag and target. Excluded messages are skipped; source gaps/changes are validated at save.
@@ -18964,7 +17937,7 @@ Shelf: inspect tier, source range, title/comment, prose and token counts; edit t
 Hide covered messages controls native context visibility; summary recall decides which filed memories enter the prompt. Turning recall to keyword/vector does not unfile or unhide source history, so a non-recalled summary can leave those facts absent. Exclude/include messages through the Books picker for material that should not be summarized.
 Maintenance: Re-hide covered reapplies exclusion flags; Resync visibility releases messages no longer covered. Wipe Books removes the managed shelf and restores uncovered history. Rebuild Books wipes then re-summarizes, costing model calls. Preserve an export before replacement operations. Disable LumiBooks through its own switch for normal visibility cleanup.` },
     { id: "transfer", label: "Summary import/export, continuity and forks", text: `Books > summary export/import: export active summaries with source-message fingerprints as lorebook JSON; import into the intended chat. Matching raw history can restore coverage. On mismatch, Attempt matching or Let me specify; manual coverage asks how many messages from the start are covered (1-based count; 0 means inherited context only). Inspect source history and exported summary scope before choosing; a wrong endpoint hides unrelated messages. Hide collapses the progress panel, not the operation; reopen it to resolve prompts. Cancel import stops an unresolved import. Import does not invent missing raw history.
-Books > Advanced > Move to another installation exports settings, lessons, active summaries and Codex data for one or all chats. Import chats in Lumiverse first. Restore preferences separately, then select the matching source in each destination chat. Exact message content is required. Existing collections are skipped. Check connections and RegEx selections on the new device.
+Books > Advanced > Move to another installation exports settings, active summaries and Codex data for one or all chats. Import chats in Lumiverse first. Restore preferences separately, then select the matching source in each destination chat. Exact message content is required. Existing collections are skipped. Check connections and RegEx selections on the new device.
 Continuity: Rebase seeds an empty target shelf from another chat's active memories as inherited roots. Rebuild from replaces existing target memories with that source. Detach root removes inherited memories, not local summaries. These are copies, not continuously linked books; source changes do not update the target automatically.
 Native chat forks remap copied message identities and adopt compatible summary/Codex state; avoid editing managed IDs to force compatibility. Check coverage after changed/deleted/swiped history or importing unrelated chats. Codex uses separate Adopt/backup/restore controls (codex_manage), not summary import.
 Exports and diagnostics may contain story text. Summaries are lossy; exporting them is not a raw-chat backup.` },
@@ -18984,15 +17957,15 @@ Each Codex category defaults to a 10,000-token injection limit (0=unlimited). Ab
     { id: "profiles", label: "Connections, samplers, cadence and global settings", text: `Tuning profile picker: create, copy, rename, select or delete profiles; the active profile is user-wide, not a per-chat model preset. Connection pane has separate Books and Codex connections/sampler overrides. Default/blank connection choices follow the displayed resolved fallback; inspect it before starting expensive work. Controls cover temperature, top-p, top-k, output/input token budgets, frequency/presence penalties. Blank samplers use LumiBooks defaults, not necessarily connection defaults. Provider limits still apply.
 Books Settings: lag/window units+values, Chapter/Arc targets, arc trigger/batch/lag, Volume through Universe enable/batch/lag/targets; auto-filing switches; previous memories context; hide covered messages; preview-before-save; retries; first-token timeout; outgoing/incoming regex hooks. Automation needs a full eligible window outside lag; manual pickers are available for chosen ranges.
 Codex Settings: enable/manual-only, independent lag/window/token breakpoint, lore percentage/token cap (0 token cap=unlimited), story-so-far count, Relations Table, recall/placement/depth, Thorough, Extra context, tool-calling, batch/sequential delivery, per-category token limits. Cache Friendly locks coordinated settings; read cache.
-Everywhere: summary recall, managed lorebook names follow chat names, automation toasts, context relief, diagnostics logging. Turn name-following off before renaming managed books. Reset profile settings restores defaults; inspect scope before accepting. Language follows the extension/host locale; diagnostic and lesson controls are separate from story settings.` },
+Everywhere: summary recall, managed lorebook names follow chat names, automation toasts, context relief, diagnostics logging. Turn name-following off before renaming managed books. Reset profile settings restores defaults; inspect scope before accepting. Language follows the extension/host locale; diagnostic controls are separate from story settings.` },
     { id: "prompts", label: "Prompt presets, templates, regex and dry runs", text: `Tuning > Prompts has separate Chapter, Arc, Volume, Series, Saga, Library, Universe and Codex categories. Select a built-in or create/edit/save/delete a custom preset. Higher summary tiers without their own selection use Volume's preset. Import STMB preset JSON into Chapter/Arc. Prompt role can be system/user/assistant per category. Keep required placeholders and output schema; the target directive/output parser still constrains results.
 Codex presets hold directives plus per-template overrides for update/verify/tidy/refresh/rebuild/catch-up, schema, protocol and repair notes. Changing the preset swaps that prompt set; blank overrides use built-ins. Strict JSON is default; opt-in tools require a model/route that emits actual tool calls. If it narrates instead, use the offered JSON fallback; suppressing its hint does not add tool support.
 Books outgoing regex transforms Memoria's input before she reads; incoming regex transforms generated text before parsing/saving. Select existing Lumiverse regex scripts and preserve their intended order; bad transforms can break JSON or remove facts. These hooks are not the main chat's display regex.
 Dry run for Chapter/Arc/higher/Codex previews assembled messages and diagnostics without calling the writing model or saving a summary. Home Simulate instead previews the next chat prompt through the host. Neither proves a subsequent model response will validate. Memoria persona and short-comment rules can be customized; they affect narrator/comment behavior, not permission to invent story facts.` },
-    { id: "cache", label: "Cache Friendly coordination and context relief", text: `Home > Actions > Cache Friendly requires LumiCache available and the Codex lesson gate open. It coordinates Chapter promotion and Codex publication at summary windows, preserving your Summary lag/window and making Codex follow them. It forces auto Chapters, Codex+Extra context, no preview staging UI, constant summary/Codex recall and lorebook-before placement; Relations Table is off and timeline/threads frozen. Locked controls reflect these enforced values. Turning it off restores saved pre-mode settings (new profiles fall back to defaults for forced fields).
+    { id: "cache", label: "Cache Friendly coordination and context relief", text: `Home > Actions > Cache Friendly requires LumiCache available. It coordinates Chapter promotion and Codex publication at summary windows, preserving your Summary lag/window and making Codex follow them. It forces auto Chapters, Codex+Extra context, no preview staging UI, constant summary/Codex recall and lorebook-before placement; Relations Table is off and timeline/threads frozen. Locked controls reflect these enforced values. Turning it off restores saved pre-mode settings (new profiles fall back to defaults for forced fields).
 Background ghost generation prepares context without injecting it. At a ready window, Codex catches up, Chapters promote, Codex entries sync and a cache epoch allows LumiCache to accept the intentional prefix change. If Codex fails, a warning can accompany Chapter promotion; do not claim both succeeded. Higher-tier binding can publish another epoch. Manual edits/filing/restore may intentionally break the cache and prompt for confirmation. Provider hits remain outside LumiBooks' control; use LumiCache evidence.
 Context relief (Everywhere) detects a prompt at 90% of known context or host history clipping after generation. Once per active profile it permanently reduces summary lags by 30%, summary output targets by 33% and Codex token limits by 33%, with floors; it does not compound each turn. It does not shrink fixed host instructions or guarantee fit. Disable the switch to prevent future automatic adjustment; review changed values manually if restoring them.` },
-    { id: "diagnostics", label: "Failures, recovery, counts and integration hooks", text: `No filing: verify enabled state, writing connection, automation, lag/window readiness, exclusions, busy work and lesson gates. No Codex: enable it, complete/skip its course, check manual-only and backlog. Bad tool output: choose JSON fallback. First-token timeout/retry settings handle provider failures; fix credentials/model/budgets before repeated expensive retries.
+    { id: "diagnostics", label: "Failures, recovery, counts and integration hooks", text: `No filing: verify enabled state, writing connection, automation, lag/window readiness, exclusions and busy work. No Codex: enable it, check manual-only and backlog. Bad tool output: choose JSON fallback. First-token timeout/retry settings handle provider failures; fix credentials/model/budgets before repeated expensive retries.
 "Summary sources changed": chat/swipe/entry coverage changed after selection/generation; refresh, inspect current sources, reselect and Compress. "Chat history wasn't found": an earlier prompt transform lost history metadata; preserve __isChatHistory/source IDs/indexes through that transform, then inspect the assembled prompt. Do not guess identities by array position. Visibility mismatch: Re-hide covered/Resync visibility. Missing/dangling Codex links: Repair references; a rebuild may overwrite unrelated generated facts.
 Home token breakdown uses the actual last fire when available or explicit simulation; shelf token counts describe saved prose, source tokens describe input, and Codex constant tokens omit conditionally activated entries. Approximate counts and empty/error data are not exact context measurements. Watch/Abort and Retry are on Home; About diagnostics can capture/export/clear local evidence, with debug/local logging switches. Review exports for story content before sharing.
 Extension hooks (not LumiAgent tools): lumi_books.codex.<chatId> parsed snapshot and .rendered text; codex_updated change event; latest_chapter/arc/volume summaries; cache_epoch.<chatId> for LumiCache. Endpoints may be absent until activity, wiped Codex publishes null, and consumers must respect noInject/frozen states. Missing bridge permissions: grant the host-reported characters/chats/world_books permissions on both extensions and refresh discovery.` },
@@ -19264,7 +18237,6 @@ async function historyHash(messages) {
 }
 async function buildTransfer(userId, chatId, all) {
   const settings = await loadSettings(userId);
-  const lessons = await ensureLessons(userId);
   const ids = new Set([chatId]);
   if (all) {
     for (const id of await listCodexChatIds(userId, false, true))
@@ -19295,7 +18267,7 @@ async function buildTransfer(userId, chatId, all) {
       codex: hasCodex ? await buildCodexBackup(id, userId) : undefined
     });
   }
-  return { kind: "lumibooks.transfer", version: 1, settings, lessons, chats };
+  return { kind: "lumibooks.transfer", version: 1, settings, chats };
 }
 function relocateCursor(cursor, source, messages) {
   const map = new Map(source.map((id, i) => [id, messages[i]?.id]));
@@ -19322,22 +18294,15 @@ async function importTransfer(userId, chatId, part, raw) {
   if (file?.kind !== "lumibooks.transfer" || file.version !== 1)
     throw invalid();
   if (part === "settings") {
-    const { settings, lessons } = file;
-    if (!settings || settings.version !== STORAGE_VERSION || !Array.isArray(settings.profiles) || !settings.profiles.length || !Array.isArray(settings.customPresets) || !lessons?.books || !lessons.codex || lessons.version !== 1)
+    const { settings } = file;
+    if (!settings || settings.version !== STORAGE_VERSION || !Array.isArray(settings.profiles) || !settings.profiles.length || !Array.isArray(settings.customPresets))
       throw invalid();
-    if (!settings.profiles.every((p) => normalizeProfile(p)) || !settings.profiles.some((p) => p.id === settings.activeProfileId) || !["done", "todo", "in_progress"].includes(lessons.books.status) || !["done", "todo", "in_progress"].includes(lessons.codex.status))
+    if (!settings.profiles.every((p) => normalizeProfile(p)) || !settings.profiles.some((p) => p.id === settings.activeProfileId))
       throw invalid();
     const normalized = normalizeSettings(settings);
     if (normalized.profiles.length !== settings.profiles.length || normalized.customPresets.length !== settings.customPresets.length)
       throw invalid();
-    const previous = await loadSettings(userId);
     await saveSettings(userId, normalized);
-    try {
-      await restoreLessons(userId, lessons);
-    } catch (err) {
-      await saveSettings(userId, previous);
-      throw err;
-    }
     await syncScopeVisibility(userId, chatId);
     return t("updates.prefsDone");
   }
@@ -19401,7 +18366,6 @@ var init_migration = __esm(() => {
   init_i18n();
   init_shared();
   init_storage();
-  init_lessons();
   init_coverage();
   init_world_book();
   init_summary_backup();
@@ -19436,7 +18400,6 @@ async function listCodexSources(chatId, userId) {
 async function buildState(userId, requestedChatId) {
   const settings = await loadSettings(userId);
   const activeProfile = settings.profiles.find((p) => p.id === settings.activeProfileId) ?? settings.profiles[0];
-  const lessons = await ensureLessons(userId);
   let chat;
   if (requestedChatId) {
     chat = await spindle.chats.get(requestedChatId, userId).catch(() => null);
@@ -19444,7 +18407,7 @@ async function buildState(userId, requestedChatId) {
     chat = await spindle.chats.getActive(userId).catch(() => null);
   }
   const scope = memoryScope(settings, chat?.id ?? "", chat?.character_id);
-  const codexProfile = effectiveProfile({ ...activeProfile, codexEnabled: scope.codex }, lessons);
+  const codexProfile = { ...activeProfile, codexEnabled: scope.codex };
   const [connectionsRaw, rootCandidatesRaw] = await Promise.all([
     listConnections(userId),
     listRootCandidates(userId).catch(() => [])
@@ -19523,7 +18486,6 @@ async function buildState(userId, requestedChatId) {
     codexTokensApproximate: true,
     codexTokensError: null,
     codexRevision: 0,
-    lessons,
     lumiCacheAvailable: lumiCache
   };
   if (!chat)
@@ -19686,7 +18648,6 @@ var init_state = __esm(() => {
   init_codex();
   init_backup();
   init_store();
-  init_lessons();
   init_fork();
   init_runtime();
   init_cache_friendly();
@@ -19919,7 +18880,6 @@ var init_backend = __esm(() => {
   init_scope();
   init_shared();
   init_storage();
-  init_lessons();
   init_world_book();
   init_injection();
   init_pipeline();
@@ -19933,7 +18893,6 @@ var init_backend = __esm(() => {
   init_hooks();
   init_repair2();
   init_lumiagent();
-  init_lessons();
   init_pipeline();
   init_schema();
   init_fork();
@@ -20014,7 +18973,7 @@ var init_backend = __esm(() => {
           const settings = await loadSettings(userId);
           const rawProfile = settings.profiles.find((p) => p.id === settings.activeProfileId) ?? null;
           const scope = await chatScope(userId, ctx.chatId, settings);
-          const profile = rawProfile ? effectiveProfile({ ...rawProfile, codexEnabled: scope.codex }, await ensureLessons(userId)) : null;
+          const profile = rawProfile ? { ...rawProfile, codexEnabled: scope.codex } : null;
           if (!settings.enabled || !profile || !profile.codexEnabled)
             return { off: true, cut: [] };
           return { off: false, cut: codexActivationCuts(ctx.entries, ctx.messages, ctx.activationSettings?.globalScanDepth ?? null, profile) };
@@ -20143,7 +19102,7 @@ var init_backend = __esm(() => {
     if (!rawProfile)
       return;
     const scope = await chatScope(userId, p.chatId, settings);
-    const profile = effectiveProfile({ ...rawProfile, codexEnabled: scope.codex }, await ensureLessons(userId));
+    const profile = { ...rawProfile, codexEnabled: scope.codex };
     if (!scope.books) {
       if (profile.codexEnabled)
         await maybeRunCodex(p.chatId, profile, settings, userId);
@@ -20299,13 +19258,6 @@ var init_backend = __esm(() => {
           await pushState(userId, msg.chatId);
           break;
         }
-        case "lesson_delivery": {
-          const lessons = await applyLessonDelivery(userId, msg);
-          send({ type: "lesson_saved", id: msg.id, userId, lessons }, userId);
-          if (msg.message.type !== "lesson_patch")
-            await pushState(userId, msg.message.chatId);
-          break;
-        }
         case "regex_scripts_page": {
           try {
             const page = await listRegexScriptsPage(userId, msg.offset, msg.query, (progress) => send({ type: "regex_scripts_page", requestId: msg.requestId, progress }, userId), msg.refresh);
@@ -20345,21 +19297,11 @@ var init_backend = __esm(() => {
           const current = await loadSettings(userId);
           if (msg.enabled === current.cacheFriendly)
             break;
-          const gated = msg.enabled && codexGated(await ensureLessons(userId));
-          const codexChoice = gated && (msg.codex === "off" || msg.codex === "force") ? msg.codex : null;
-          if (msg.enabled) {
-            if (gated && !codexChoice) {
-              await notify(userId, "warn", t("backend.cacheFriendly.finishCodexCourse"));
-              break;
-            }
-            if (!await lumiCacheAvailable()) {
-              await notify(userId, "error", t("backend.cacheFriendly.needsLumiCache"));
-              break;
-            }
-            if (codexChoice === "force")
-              await skipCourseSeal(userId, "codex");
+          if (msg.enabled && !await lumiCacheAvailable()) {
+            await notify(userId, "error", t("backend.cacheFriendly.needsLumiCache"));
+            break;
           }
-          await mutateSettings(userId, (cur) => msg.enabled ? { ...cur, cacheFriendly: true, cacheFriendlySummaryMode: cur.summaryActivationMode, profiles: cur.profiles.map((p) => enterCacheFriendly(codexChoice && p.id === cur.activeProfileId ? { ...p, codexEnabled: codexChoice === "force" } : p)) } : { ...cur, cacheFriendly: false, summaryActivationMode: cur.cacheFriendlySummaryMode ?? cur.summaryActivationMode, cacheFriendlySummaryMode: null, profiles: cur.profiles.map(leaveCacheFriendly) });
+          await mutateSettings(userId, (cur) => msg.enabled ? { ...cur, cacheFriendly: true, cacheFriendlySummaryMode: cur.summaryActivationMode, profiles: cur.profiles.map(enterCacheFriendly) } : { ...cur, cacheFriendly: false, summaryActivationMode: cur.cacheFriendlySummaryMode ?? cur.summaryActivationMode, cacheFriendlySummaryMode: null, profiles: cur.profiles.map(leaveCacheFriendly) });
           await pushState(userId, msg.chatId);
           if (msg.enabled) {
             const after = await loadSettings(userId);
@@ -20437,7 +19379,7 @@ var init_backend = __esm(() => {
               warn(`hideCoveredMessages re-sync failed: ${describeError(err)}`);
             }
           }
-          if (id === activeBefore && ["codexActivationMode", "codexInjectionPosition", "codexInjectionDepth", "codexTokenLimits"].some((key) => (key in incoming))) {
+          if (id === activeBefore && ["codexActivationMode", "codexInjectionPosition", "codexInjectionDepth", "codexTokenLimits"].some((key) => key in incoming)) {
             await pushState(userId, msg.chatId);
             await syncChatEntrySettings(userId, msg.chatId);
           }
@@ -20523,10 +19465,9 @@ var init_backend = __esm(() => {
         }
         case "create_chapter": {
           const cur = await loadSettings(userId);
-          const rawProfile = cur.profiles.find((p) => p.id === cur.activeProfileId);
-          if (!rawProfile)
+          const profile = cur.profiles.find((p) => p.id === cur.activeProfileId);
+          if (!profile)
             break;
-          const profile = effectiveProfile(rawProfile, await ensureLessons(userId));
           if (getBusy(userId).some((b) => b.kind === "chapter" && b.chatId === msg.chatId)) {
             await notify(userId, "warn", t("backend.index.messages.memoriaIsAlreadyFilingAChapter"));
             break;
@@ -20646,10 +19587,9 @@ var init_backend = __esm(() => {
         }
         case "retry_last_failure": {
           const cur = await loadSettings(userId);
-          const rawProfile = cur.profiles.find((p) => p.id === cur.activeProfileId);
-          if (!rawProfile)
+          const profile = cur.profiles.find((p) => p.id === cur.activeProfileId);
+          if (!profile)
             break;
-          const profile = effectiveProfile(rawProfile, await ensureLessons(userId));
           await retryLastFailure(msg.chatId, userId, profile, cur);
           await pushState(userId, msg.chatId);
           break;
@@ -21104,10 +20044,6 @@ var init_backend = __esm(() => {
           break;
         }
         case "codex_update_now": {
-          if (codexGated(await ensureLessons(userId))) {
-            await notify(userId, "warn", t("backend.index.messages.memoriaTeachesTheCodexBeforeSheOpens"));
-            break;
-          }
           const cur = await loadSettings(userId);
           const profile = cur.profiles.find((p) => p.id === cur.activeProfileId);
           if (!profile)
@@ -21355,10 +20291,6 @@ var init_backend = __esm(() => {
           break;
         }
         case "codex_rebuild": {
-          if (codexGated(await ensureLessons(userId))) {
-            await notify(userId, "warn", t("backend.index.messages.memoriaTeachesTheCodexBeforeSheOpens"));
-            break;
-          }
           const cur = await loadSettings(userId);
           const profile = cur.profiles.find((p) => p.id === cur.activeProfileId);
           if (!profile)
@@ -21403,10 +20335,6 @@ var init_backend = __esm(() => {
           break;
         }
         case "codex_tidy": {
-          if (codexGated(await ensureLessons(userId))) {
-            await notify(userId, "warn", t("backend.index.messages.memoriaTeachesTheCodexBeforeSheOpens"));
-            break;
-          }
           const cur = await loadSettings(userId);
           const profile = cur.profiles.find((p) => p.id === cur.activeProfileId);
           if (!profile)
@@ -21421,10 +20349,6 @@ var init_backend = __esm(() => {
           break;
         }
         case "codex_rebuild_files": {
-          if (codexGated(await ensureLessons(userId))) {
-            await notify(userId, "warn", t("backend.index.messages.memoriaTeachesTheCodexBeforeSheOpens"));
-            break;
-          }
           const cur = await loadSettings(userId);
           const profile = cur.profiles.find((p) => p.id === cur.activeProfileId);
           if (!profile)
@@ -21444,10 +20368,6 @@ var init_backend = __esm(() => {
           break;
         }
         case "codex_refresh": {
-          if (codexGated(await ensureLessons(userId))) {
-            await notify(userId, "warn", t("backend.index.messages.memoriaTeachesTheCodexBeforeSheOpens"));
-            break;
-          }
           const cur = await loadSettings(userId);
           const profile = cur.profiles.find((p) => p.id === cur.activeProfileId);
           if (!profile)
@@ -21523,34 +20443,6 @@ var init_backend = __esm(() => {
           await pushState(userId, msg.chatId);
           break;
         }
-        case "lesson_patch": {
-          if (msg.course !== "books" && msg.course !== "codex")
-            break;
-          await patchLessonCourse(userId, msg.course, msg.patch ?? {});
-          break;
-        }
-        case "lesson_complete": {
-          if (msg.course !== "books" && msg.course !== "codex")
-            break;
-          const grade = msg.grade === "gilded" || msg.grade === "silver" || msg.grade === "bronze" || msg.grade === "apprentice" ? msg.grade : "apprentice";
-          const wrong = typeof msg.wrong === "number" && Number.isFinite(msg.wrong) ? Math.max(0, Math.round(msg.wrong)) : 0;
-          const total = typeof msg.total === "number" && Number.isFinite(msg.total) ? Math.max(0, Math.round(msg.total)) : 0;
-          await completeLessonCourse(userId, msg.course, wrong, total, grade, msg.signedName ?? null, msg.answers);
-          await pushState(userId, msg.chatId);
-          break;
-        }
-        case "lesson_reset": {
-          if (msg.course !== "books" && msg.course !== "codex")
-            break;
-          await resetLessonCourse(userId, msg.course, msg.mode === "section" ? "section" : "course", msg.section, msg.answerIds);
-          await pushState(userId, msg.chatId);
-          break;
-        }
-        case "lesson_seal_skip": {
-          await skipCourseSeal(userId, msg.course === "codex" ? "codex" : "books");
-          await pushState(userId, msg.chatId);
-          break;
-        }
         default:
           debug(userId, `unknown frontend msg type`, msg.type);
       }
@@ -21575,9 +20467,6 @@ var init_backend = __esm(() => {
     notify(userId, tone, text);
   });
   registerInjectionAnomalyCallback((userId, text) => {
-    notify(userId, "error", text);
-  });
-  registerLessonsAnomalyCallback((userId, text) => {
     notify(userId, "error", text);
   });
   registerForkAnomalyCallback((userId, text) => {

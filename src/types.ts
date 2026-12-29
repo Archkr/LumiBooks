@@ -4,11 +4,6 @@ import type {
   LMBProfile,
   LMBSettings,
   LMBEntryMeta,
-  LessonAnswer,
-  LessonCourseKey,
-  LessonCourseState,
-  LessonGrade,
-  LessonsState,
   SamplerSet,
 } from "./shared";
 
@@ -199,8 +194,6 @@ export interface FrontendState {
   /** Bumped on every codex mutation; the Codex tab refetches file contents
    * when it moves past the revision its cache was filled from. */
   codexRevision: number;
-  /** Lessons from Memoria progress, account-wide. */
-  lessons: LessonsState;
 }
 
 /** Nested settings carry only the keys that changed; the backend merges them. */
@@ -220,8 +213,7 @@ export type FrontendToBackend =
   | { type: "set_scope"; chatId: string; target: "chat" | "character"; mode: string }
   | { type: "save_settings"; patch: Partial<LMBSettings>; chatId?: string | null }
   | { type: "save_profile"; profile: ProfilePatch & { id: string }; chatId?: string | null; save?: { session: string; seq: number } }
-  /** codex answers the prompt shown before the Codex course is done. */
-  | { type: "cache_friendly_set"; enabled: boolean; chatId?: string | null; codex?: "off" | "force" }
+  | { type: "cache_friendly_set"; enabled: boolean; chatId?: string | null }
   | { type: "save_samplers"; profileId: string; samplers: Partial<SamplerSet>; target?: "main" | "codex"; chatId?: string | null }
   | { type: "create_profile"; name: string; copyFromId?: string; chatId?: string | null }
   | { type: "delete_profile"; profileId: string; chatId?: string | null }
@@ -283,30 +275,7 @@ export type FrontendToBackend =
   | { type: "summary_import_resolve"; chatId: string; id: string; choice: import("./summary-transfer").SummaryImportChoice; through?: number }
   | { type: "wipe_books"; chatId: string }
   | { type: "rebuild_books"; chatId: string }
-  | { type: "watch_stream"; chatId: string; kind: SummaryKind | "codex"; on: boolean }
-  | { type: "lesson_patch"; course: LessonCourseKey; patch: Partial<LessonCourseState>; chatId?: string | null }
-  | {
-      type: "lesson_complete";
-      course: LessonCourseKey;
-      wrong: number;
-      total: number;
-      grade: LessonGrade;
-      signedName: string | null;
-      answers?: Record<string, LessonAnswer>;
-      chatId?: string | null;
-    }
-  | {
-      type: "lesson_reset";
-      course: LessonCourseKey;
-      mode: "course" | "section";
-      section?: number;
-      answerIds?: string[];
-      chatId?: string | null;
-    }
-  | { type: "lesson_seal_skip"; course?: LessonCourseKey; chatId?: string | null }
-  | { type: "lesson_delivery"; id: string; ownerUserId: string; message: LessonMutation };
-
-export type LessonMutation = Extract<FrontendToBackend, { type: "lesson_patch" | "lesson_complete" | "lesson_reset" | "lesson_seal_skip" }>;
+  | { type: "watch_stream"; chatId: string; kind: SummaryKind | "codex"; on: boolean };
 
 export interface DryRunMessage {
   role: PromptRole;
@@ -318,7 +287,6 @@ export interface DryRunDiagnostic {
 }
 
 export type BackendToFrontend =
-  | { type: "lesson_saved"; id: string; userId: string; lessons: LessonsState }
   | RegexScriptsResponse
   | import("./prompt-breakdown").PromptBreakdownResponse
   | { type: "diagnostics_export_data"; filename: string; content: string }

@@ -1,7 +1,6 @@
 import { t as tr } from "../i18n";
-import { normalizeProfile, normalizeSettings, STORAGE_VERSION, type LessonsState, type LMBSettings } from "../shared";
+import { normalizeProfile, normalizeSettings, STORAGE_VERSION, type LMBSettings } from "../shared";
 import { loadSettings, saveSettings } from "./storage";
-import { ensureLessons, restoreLessons } from "./lessons";
 import { buildCoverage, type ChatMessage } from "./coverage";
 import { listAllBooks, listLmbEntries } from "./world-book";
 import { exportSummaryLorebook, readSummaryImport, saveImportedSummaries } from "./summary-backup";
@@ -26,7 +25,6 @@ interface TransferFile {
   kind: "lumibooks.transfer";
   version: 1;
   settings: LMBSettings;
-  lessons: LessonsState;
   chats: TransferChat[];
 }
 
@@ -38,7 +36,6 @@ async function historyHash(messages: ChatMessage[]) {
 // Only public, validated data formats cross installations. Never import storage paths.
 export async function buildTransfer(userId: string, chatId: string, all: boolean): Promise<TransferFile> {
   const settings = await loadSettings(userId);
-  const lessons = await ensureLessons(userId);
   const ids = new Set([chatId]);
   if (all) {
     for (const id of await listCodexChatIds(userId, false, true)) ids.add(id);
@@ -60,7 +57,7 @@ export async function buildTransfer(userId: string, chatId: string, all: boolean
       summaries: hasBooks ? await exportSummaryLorebook(id, userId) : undefined,
       codex: hasCodex ? await buildCodexBackup(id, userId) : undefined });
   }
-  return { kind: "lumibooks.transfer", version: 1, settings, lessons, chats };
+  return { kind: "lumibooks.transfer", version: 1, settings, chats };
 }
 
 export function relocateCursor(cursor: CodexCursor, source: string[], messages: ChatMessage[]): CodexCursor {
@@ -81,18 +78,13 @@ export async function importTransfer(userId: string, chatId: string, part: "sett
   const invalid = () => new Error(tr("updates.badArchive"));
   if (file?.kind !== "lumibooks.transfer" || file.version !== 1) throw invalid();
   if (part === "settings") {
-    const { settings, lessons } = file;
+    const { settings } = file;
     if (!settings || settings.version !== STORAGE_VERSION || !Array.isArray(settings.profiles) || !settings.profiles.length
-      || !Array.isArray(settings.customPresets) || !lessons?.books || !lessons.codex || lessons.version !== 1) throw invalid();
-    if (!settings.profiles.every(p => normalizeProfile(p)) || !settings.profiles.some(p => p.id === settings.activeProfileId)
-      || !["done", "todo", "in_progress"].includes(lessons.books.status)
-      || !["done", "todo", "in_progress"].includes(lessons.codex.status)) throw invalid();
+      || !Array.isArray(settings.customPresets)) throw invalid();
+    if (!settings.profiles.every(p => normalizeProfile(p)) || !settings.profiles.some(p => p.id === settings.activeProfileId)) throw invalid();
     const normalized = normalizeSettings(settings);
     if (normalized.profiles.length !== settings.profiles.length || normalized.customPresets.length !== settings.customPresets.length) throw invalid();
-    const previous = await loadSettings(userId);
     await saveSettings(userId, normalized);
-    try { await restoreLessons(userId, lessons); }
-    catch (err) { await saveSettings(userId, previous); throw err; }
     await syncScopeVisibility(userId, chatId);
     return tr("updates.prefsDone");
   }

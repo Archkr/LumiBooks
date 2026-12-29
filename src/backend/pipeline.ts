@@ -37,7 +37,6 @@ import { describeError, warn } from "./runtime";
 import { publishChapterCreated, publishArcCreated, publishVolumeCreated } from "./hooks";
 import { pickPhrase, type PhraseKind } from "./memoria";
 import { ensureForkAdoption, forkShelfPending, requireForkShelf } from "./fork";
-import { effectiveProfile, ensureLessons } from "./lessons";
 import { withCommitMutex } from "./summary-commit";
 
 import { diagnosticErrorReason, recordDiagnostic, recordSelection, diagnosticEntries } from "./diagnostics";
@@ -1894,9 +1893,8 @@ export function resumeSummaryBinding(chatId: string, userId: string): Promise<vo
   const run = (async () => {
     const settings = await loadSettings(userId);
     if (!(await chatScope(userId, chatId, settings)).books) return;
-    const rawProfile = settings.profiles.find((p) => p.id === settings.activeProfileId);
-    if (!rawProfile) return;
-    const profile = effectiveProfile(rawProfile, await ensureLessons(userId));
+    const profile = settings.profiles.find((p) => p.id === settings.activeProfileId);
+    if (!profile) return;
     await ensureForkAdoption(chatId, userId);
     if (await forkShelfPending(chatId, userId)) return;
     if (getBusy(userId).some((entry) => entry.chatId === chatId)) return;

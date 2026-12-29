@@ -1,5 +1,5 @@
 import { afterAll, beforeEach, expect, test } from "bun:test";
-import { DEFAULT_SETTINGS, makeDefaultProfile, normalizeEntryMeta, unlockedLessons } from "../shared";
+import { DEFAULT_SETTINGS, makeDefaultProfile, normalizeEntryMeta } from "../shared";
 import { ensureForkAdoption, forkCodexPending, forkShelfPending } from "./fork";
 import { buildCoverage } from "./coverage";
 import { listLmbEntries, invalidateBookCache } from "./world-book";
@@ -224,7 +224,6 @@ test("old chapter and arc ranges use live host numbers in state and after repeat
     connections: { async list() { return []; } },
     regex_scripts: { async list() { return { data: [] }; } },
   });
-  disk.set("lessons.json", unlockedLessons());
   for (const m of messages.get(parent)!) m.index_in_chat += 5;
   summary("chapter", 1, [0, 1]);
   summary("arc", 2, [0, 1], ["chapter"]);
@@ -433,7 +432,6 @@ for (const failFirst of [false, true]) test(`opening an existing rooted timeline
   });
   registerPipelineCallbacks({ onBusyChange() {}, onStateChange() {}, onToast() {}, onStreamText() {} });
   await saveSettings(repairUser, { ...DEFAULT_SETTINGS, profiles: [configured], activeProfileId: configured.id });
-  disk.set("lessons.json", unlockedLessons());
   summary("older-arc", 2, [0]); summary("leftover-one", 1, [1]);
   summary("leftover-two", 1, [2]); summary("recent-arc", 2, [3]);
   const sourceEntries = structuredClone(entries);

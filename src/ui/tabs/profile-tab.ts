@@ -13,9 +13,9 @@ import {
   checkbox,
   field,
   labelled,
-  lessonMark,
   makeButton,
   numberInput,
+  opMark,
   section,
   select,
   textNode,
@@ -35,10 +35,10 @@ export function renderCodexSettings(
 ): void {
   void state;
   const sec = section(tr("ui.tabs.profileTab.sec.knowledgeCodex"));
-  sec.body.appendChild(lessonMark(checkbox({
+  sec.body.appendChild(checkbox({
     checked: profile.codexEnabled, label: tr("ui.tabs.profileTab.renderCodexSettings.enableCodex"),
     onChange: (codexEnabled) => patch({ codexEnabled }),
-  }), "tuning.codex.enabled"));
+  }));
 
   sec.body.appendChild(labelled(tr("updates.roundTimeout"), numberInput({
     value: profile.codexRoundTimeoutSecs, min: 0, max: 3600,
@@ -57,8 +57,8 @@ export function renderCodexSettings(
     const group = kind === "lag" ? lag : document.createElement("div");
     group.className = "lmb-collapsible-body";
     cacheLocked(group, tr("ui.components.cacheLockedWindow"));
-    if (kind === "window") lessonMark(group, "tuning.codex.window");
-    else lessonMark(group, "tuning.codex.lag");
+    if (kind === "window") opMark(group, "tuning.codex.window");
+    else opMark(group, "tuning.codex.lag");
     group.append(
       labelled(tr("ui.tabs.profileTab.renderCodexSettings.unit", { kind: label }), select({ value: unit,
         options: [{ value: "messages", label: tr("ui.tabs.profileTab.renderCodexSettings.messages") }, { value: "tokens", label: tr("ui.tabs.profileTab.renderCodexSettings.messageTokens") }],
@@ -76,11 +76,11 @@ export function renderCodexSettings(
     if (kind === "window") updating.body.appendChild(group);
   }
   if (profile.codexWindowUnit === "messages") {
-    updating.body.appendChild(lessonMark(labelled(tr("ui.tabs.profileTab.renderCodexSettings.tokensBreakpoint"), numberInput({
+    updating.body.appendChild(labelled(tr("ui.tabs.profileTab.renderCodexSettings.tokensBreakpoint"), numberInput({
       value: profile.codexTokenBreakpoint, min: 1000, max: 1000000, step: 5000,
       defaultValue: PROFILE_DEFAULTS.codexTokenBreakpoint,
       onBlur: (v) => patch({ codexTokenBreakpoint: v ?? PROFILE_DEFAULTS.codexTokenBreakpoint }),
-    })), "tuning.codex.breakpoint"));
+    })));
     updating.body.appendChild(textNode(tr("ui.tabs.profileTab.renderCodexSettings.runsWhenEitherTheWindowOrThis"), "lmb-field-hint"));
   }
   appendAutomationControls(updating.body, lag, !profile.codexManualOnly, false,
@@ -147,26 +147,26 @@ export function renderCodexSettings(
   placementHint.textContent = tr("ui.tabs.profileTab.renderCodexSettings.summariesReplaceTheirSourceHistoryInPlace");
   fields.appendChild(placementHint);
 
-  fields.appendChild(cacheLocked(lessonMark(checkbox({
+  fields.appendChild(cacheLocked(checkbox({
     checked: profile.codexRelationsTable,
     label: tr("ui.tabs.profileTab.renderCodexSettings.relationsTable"),
     hint: tr("ui.tabs.profileTab.renderCodexSettings.tracksConnectionsBetweenEntitiesAsOneShared"),
     onChange: (v) => patch({ codexRelationsTable: v }),
-  }), "tuning.codex.relations")));
+  })));
 
-  fields.appendChild(lessonMark(checkbox({
+  fields.appendChild(checkbox({
     checked: profile.codexThorough,
     label: tr("ui.tabs.profileTab.renderCodexSettings.thoroughMode"),
     hint: tr("ui.tabs.profileTab.renderCodexSettings.spendsOneExtraVerificationRoundPerUpdate"),
     onChange: (v) => patch({ codexThorough: v }),
-  }), "tuning.codex.thorough"));
+  }));
 
-  fields.appendChild(cacheLocked(lessonMark(checkbox({
+  fields.appendChild(cacheLocked(checkbox({
     checked: profile.codexExtraContext,
     label: tr("ui.tabs.profileTab.renderCodexSettings.extraContextMode"),
     hint: tr("ui.tabs.profileTab.renderCodexSettings.summarizesChaptersEarlyAtTheCodexLag"),
     onChange: (v) => patch({ codexExtraContext: v }),
-  }), "tuning.codex.extra")));
+  })));
 
   const soFarFields = document.createElement("div");
   soFarFields.className = profile.codexExtraContext ? "" : "lmb-greyed";
@@ -224,19 +224,19 @@ export function renderCodexConnection(
     })),
   ];
   sec.body.appendChild(
-    lessonMark(select({
+    select({
       value: profile.codexConnectionId ?? "",
       options: connOpts,
       onChange: (v) => patch({ codexConnectionId: v || null }),
-    }), "tuning.codex.connection"),
+    }),
   );
 
-  sec.body.appendChild(lessonMark(checkbox({
+  sec.body.appendChild(checkbox({
     checked: profile.codexUseTools,
     label: tr("ui.tabs.profileTab.renderCodexConnection.useToolCalls"),
     hint: tr("ui.tabs.profileTab.renderCodexConnection.offByDefaultTheAgentWritesOne"),
     onChange: (v) => patch({ codexUseTools: v }),
-  }), "tuning.codex.usetools"));
+  }));
 
   sec.body.appendChild(labelled(tr("ui.tabs.profileTab.renderCodexConnection.updateDelivery"), select({
     value: profile.codexWriteMode,
@@ -306,7 +306,6 @@ export function renderProfilePicker(
   const sec = section(tr("ui.tabs.profileTab.sec.profile"));
   const row = document.createElement("div");
   row.className = "lmb-field-row lmb-profile-picker-row";
-  lessonMark(row, "tuning.profile.select");
 
   const grow = document.createElement("div");
   grow.className = "lmb-grow";
@@ -385,10 +384,10 @@ function summaryTierSection(title: string, tier: number): ReturnType<typeof sect
 export function renderSummarySettings(host: HTMLElement, profile: LMBProfile, patch: (p: ProfilePatch) => void): void {
   const sec = section(tr("ui.tabs.profileTab.sec.summarySettings"));
   sec.body.appendChild(textNode(tr("ui.tabs.profileTab.renderSummarySettings.windowLagAndCompressionSettingsForEach"), "lmb-help"));
-  sec.body.appendChild(cacheLocked(lessonMark(checkbox({
+  sec.body.appendChild(cacheLocked(checkbox({
     checked: profile.autoCreate, label: tr("ui.tabs.profileTab.renderSummarySettings.runAutomation"),
     onChange: (autoCreate) => patch({ autoCreate }),
-  }), "tuning.auto")));
+  })));
 
   for (const tier of [1, 2, ...HIGHER_TIERS] as const) {
     const name = TIER_NAMES[tier - 1]!;
@@ -396,10 +395,8 @@ export function renderSummarySettings(host: HTMLElement, profile: LMBProfile, pa
     const lag = document.createElement("div");
     lag.className = "lmb-collapsible-body";
     if (tier === 1) {
-      lessonMark(card.wrap, "tuning.chapter");
       const window = document.createElement("div");
       window.className = "lmb-collapsible-body";
-      lessonMark(window, "tuning.window");
       window.append(
         labelled(tr("ui.tabs.profileTab.renderSummarySettings.windowUnit"), select({ value: profile.windowUnit,
           options: [{ value: "messages", label: tr("ui.tabs.profileTab.renderSummarySettings.messages") }, { value: "tokens", label: tr("ui.tabs.profileTab.renderSummarySettings.messageTokens") }],
@@ -418,13 +415,12 @@ export function renderSummarySettings(host: HTMLElement, profile: LMBProfile, pa
           options: [{ value: "messages", label: tr("ui.tabs.profileTab.renderSummarySettings.messages") }, { value: "tokens", label: tr("ui.tabs.profileTab.renderSummarySettings.messageTokens") }],
           onChange: (v) => patch({ lagUnit: v === "tokens" ? "tokens" : "messages" }),
         })),
-        lessonMark(labelled(tr("ui.tabs.profileTab.renderSummarySettings.lag"), numberInput({ value: profile.lagValue, min: 0,
+        labelled(tr("ui.tabs.profileTab.renderSummarySettings.lag"), numberInput({ value: profile.lagValue, min: 0,
           max: profile.lagUnit === "tokens" ? 1000000 : 100000, step: profile.lagUnit === "tokens" ? 50 : 1,
           defaultValue: PROFILE_DEFAULTS.lagValue, onBlur: (v) => patch({ lagValue: v ?? PROFILE_DEFAULTS.lagValue }),
-        })), "tuning.lag"),
+        })),
       );
     } else if (tier === 2) {
-      lessonMark(card.wrap, "tuning.arc");
       card.body.append(
         labelled(tr("ui.tabs.profileTab.renderSummarySettings.windowUnit"), select({ value: profile.arcTrigger,
           options: [{ value: "chapters", label: tr("ui.tabs.profileTab.renderSummarySettings.chapterEntries") }, { value: "tokens", label: tr("ui.tabs.profileTab.renderSummarySettings.summaryTokens") }, { value: "manual", label: tr("ui.tabs.profileTab.renderSummarySettings.manualOnly") }],
@@ -529,7 +525,6 @@ export function renderConnection(
   patch: (p: ProfilePatch) => void,
 ): void {
   const sec = section(tr("ui.tabs.profileTab.sec.summaryConnection"));
-  lessonMark(sec.wrap, "tuning.model.connection");
   const opts = [
     { value: "", label: state.connections.length ? tr("ui.tabs.profileTab.opts.defaultConnection") : tr("ui.tabs.profileTab.opts.noConnectionsAvailable") },
     ...state.connections.map((c) => ({
@@ -665,7 +660,6 @@ export function renderSamplersSwitch(
     const btn = document.createElement("button");
     btn.type = "button";
     btn.textContent = o.label;
-    lessonMark(btn, `tuning.samplers.${o.key}`);
     btn.addEventListener("click", () => {
       if (samplerView === o.key) return;
       samplerView = o.key;
@@ -754,7 +748,6 @@ export { renderRegex } from "../regex-picker";
 
 export function renderContext(host: HTMLElement, profile: LMBProfile, patch: (p: ProfilePatch) => void): void {
   const sec = section(tr("ui.tabs.profileTab.sec.context"));
-  lessonMark(sec.wrap, "tuning.ctx");
   const f = field(tr("ui.tabs.profileTab.f.chapterContext"));
   f.body.appendChild(
     numberInput({
@@ -815,11 +808,11 @@ export function renderBehavior(host: HTMLElement, profile: LMBProfile, patch: (p
     hint: tr("ui.tabs.profileTab.renderBehavior.greysOutCoveredMessagesInTheChat"),
     onChange: (v) => patch({ hideCoveredMessages: v }),
   }));
-  sec.body.appendChild(cacheLocked(lessonMark(checkbox({
+  sec.body.appendChild(cacheLocked(checkbox({
     checked: profile.showMemoryPreviews,
     label: tr("ui.tabs.profileTab.renderBehavior.previewBeforeSaving"),
     hint: tr("ui.tabs.profileTab.renderBehavior.memoriaStagesNewChaptersAndArcsIn"),
     onChange: (v) => patch({ showMemoryPreviews: v }),
-  }), "tuning.behavior.preview")));
+  })));
   host.appendChild(sec.wrap);
 }

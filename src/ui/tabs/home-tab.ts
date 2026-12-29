@@ -4,12 +4,11 @@ import { requestPromptBreakdown, clearPromptRequests } from "../prompt-breakdown
 import { TIER_NAMES, TIER_KINDS, type SummaryKind } from "../../shared";
 import type { SpindleFrontendContext } from "lumiverse-spindle-types";
 import type { ArcView, ChapterView, FrontendState, FrontendToBackend, PendingPreview } from "../../types";
-import { memoryScope, LESSON_CHAT_PREFIX, codexLessonGated } from "../../shared";
+import { memoryScope } from "../../shared";
 import {
   checkbox, select, labelled,
   field,
   formatTokens,
-  lessonMark,
   makeButton,
   pill,
   relativeTime,
@@ -20,8 +19,7 @@ import {
   textInput,
   textNode,
 } from "../components";
-import { memoriaSprite, requestLesson } from "../lessons/seal";
-import { requestCodexUpdate, showCacheFriendlyCodexModal } from "../modals";
+import { requestCodexUpdate } from "../modals";
 
 const inflightBusyLabels = new Map<string, HTMLSpanElement>();
 
@@ -133,20 +131,6 @@ export function tryUpdateBusyLabelsInPlace(entries: { kind: string; chatId: stri
   return true;
 }
 
-function lessonReminder(text: string, course: "books" | "codex"): HTMLElement {
-  const strip = document.createElement("div");
-  strip.className = "lmb-lesson-reminder";
-  strip.appendChild(memoriaSprite(28));
-  const label = document.createElement("span");
-  label.className = "lmb-grow";
-  label.textContent = text;
-  strip.append(label, makeButton(tr("ui.tabs.homeTab.lessonReminder.takeALesson"), () => requestLesson({ course, mode: "lesson" }), {
-    small: true,
-    primary: true,
-  }));
-  return strip;
-}
-
 export function renderHomeTab(
   host: HTMLElement,
   state: FrontendState,
@@ -155,13 +139,6 @@ export function renderHomeTab(
 ): void {
   void ctx;
   host.replaceChildren();
-
-  if (state.lessons.books.status !== "done" && state.lessons.booksSealSkipped) {
-    host.appendChild(lessonReminder(tr("ui.tabs.homeTab.renderHomeTab.myLessonIsStillWaitingForYou"), "books"));
-  }
-  if (state.lessons.codex.status !== "done" && state.lessons.codexSealSkipped) {
-    host.appendChild(lessonReminder(tr("ui.tabs.homeTab.renderHomeTab.theCodexLessonIsStillWaitingFor"), "codex"));
-  }
 
   if (!state.activeChatId) {
     const empty = section(tr("ui.tabs.homeTab.empty.overview"));
@@ -220,80 +197,14 @@ const promptCache = {
   expanded: new Set<string>(),
 };
 
-/** Static stand-in for the lesson sandbox. The real panel calls host
- * APIs that a fixture chat id must never reach. */
-function renderLessonPromptPanel(body: HTMLElement): void {
-  const groups: { label: string; color: string; tokens: number }[] = [
-    { label: tr("ui.tabs.homeTab.groups.promptBlocks"), color: "#8a7fb0", tokens: 2400 },
-    { label: tr("ui.tabs.homeTab.groups.chatHistory"), color: "#d4a842", tokens: 31200 },
-    { label: tr("ui.tabs.homeTab.groups.worldInfo"), color: "#68b87a", tokens: 3800 },
-    { label: tr("ui.tabs.homeTab.groups.extensions"), color: "#5bc0c0", tokens: 2100 },
-  ];
-  const max = 200000;
-  const total = groups.reduce((a, g) => a + g.tokens, 0);
-  const bar = document.createElement("div");
-  bar.className = "lmb-spine";
-  for (const g of groups) {
-    const seg = document.createElement("div");
-    seg.className = "lmb-spine-seg";
-    seg.style.flexGrow = String(g.tokens);
-    seg.style.background = g.color;
-    seg.style.opacity = "0.75";
-    seg.title = tr("ui.tabs.homeTab.renderLessonPromptPanel.tokens", { label: g.label, tokens: formatTokens(g.tokens) });
-    bar.appendChild(seg);
-  }
-  const free = document.createElement("div");
-  free.className = "lmb-spine-seg free";
-  free.style.flexGrow = String(max - total);
-  bar.appendChild(free);
-  body.appendChild(bar);
-  const list = document.createElement("div");
-  list.className = "lmb-breakdown";
-  for (const g of groups) {
-    const row = document.createElement("div");
-    row.className = "lmb-breakdown-row";
-    const swatch = document.createElement("span");
-    swatch.className = "lmb-spine-swatch";
-    swatch.style.background = g.color;
-    const l = document.createElement("span");
-    l.className = "lmb-breakdown-label";
-    l.textContent = g.label;
-    const t = document.createElement("span");
-    t.className = "lmb-breakdown-tokens";
-    t.textContent = formatTokens(g.tokens);
-    row.append(swatch, l, t);
-    list.appendChild(row);
-  }
-  const totalRow = document.createElement("div");
-  totalRow.className = "lmb-breakdown-row total";
-  const pad = document.createElement("span");
-  pad.className = "lmb-spine-swatch";
-  pad.style.visibility = "hidden";
-  const tl = document.createElement("span");
-  tl.className = "lmb-breakdown-label";
-  tl.textContent = tr("ui.tabs.homeTab.renderLessonPromptPanel.promptVsContextWindow");
-  const tt = document.createElement("span");
-  tt.className = "lmb-breakdown-tokens";
-  tt.textContent = tr("ui.tabs.homeTab.renderLessonPromptPanel.value", { formatTokens: formatTokens(total), formatTokens2: formatTokens(max), round: Math.round((total / max) * 100) });
-  totalRow.append(pad, tl, tt);
-  list.appendChild(totalRow);
-  body.appendChild(list);
-  body.appendChild(textNode(tr("ui.tabs.homeTab.renderLessonPromptPanel.simulatedExampleTheLivePanelReadsYour"), "lmb-help"));
-}
-
 function renderPromptPanel(host: HTMLElement, state: FrontendState, send: (msg: FrontendToBackend) => void): void {
   const chatId = state.activeChatId;
   if (!chatId) return;
   const sec = section(tr("ui.tabs.homeTab.sec.thePrompt"));
-  lessonMark(sec.wrap, "home.prompt");
   const body = document.createElement("div");
   body.className = "lmb-pane";
   sec.body.appendChild(body);
   host.appendChild(sec.wrap);
-  if (chatId.startsWith(LESSON_CHAT_PREFIX)) {
-    renderLessonPromptPanel(body);
-    return;
-  }
 
   const newestMsgId = state.messages.length ? state.messages[state.messages.length - 1]!.id : null;
   const chatChanged = promptCache.chatId !== chatId;
@@ -619,7 +530,6 @@ function renderSpine(body: HTMLElement, state: FrontendState): void {
 
   const spine = document.createElement("div");
   spine.className = "lmb-spine";
-  lessonMark(spine, "home.spine");
   for (const s of segs) {
     const seg = document.createElement("div");
     seg.className = `lmb-spine-seg ${s.kind}`;
@@ -636,7 +546,7 @@ function renderSpine(body: HTMLElement, state: FrontendState): void {
     spine.appendChild(seg);
   }
   body.appendChild(spine);
-  body.appendChild(lessonMark(renderBreakdown(state), "home.breakdown"));
+  body.appendChild(renderBreakdown(state));
 }
 
 /** Loom-style itemization of Memoria's contribution to the prompt. Computed
@@ -711,7 +621,6 @@ function renderOverview(host: HTMLElement, state: FrontendState, send: (m: Front
   const pct = cov.totalMessages > 0 ? Math.round((cov.coveredMessages / cov.totalMessages) * 100) : 0;
   const tiles = document.createElement("div");
   tiles.className = "lmb-tiles";
-  lessonMark(tiles, "home.tiles");
   tiles.appendChild(statTile(`${pct}%`, tr("ui.tabs.homeTab.renderOverview.filed"), tr("ui.tabs.homeTab.renderOverview.ofMsgs", { coveredMessages: cov.coveredMessages, totalMessages: cov.totalMessages }),
     tr("ui.tabs.homeTab.renderOverview.shareOfThisChatSMessagesAlready")));
   tiles.appendChild(statTile(`~${formatTokens(cov.approxUncoveredTokens)}`, tr("ui.tabs.homeTab.renderOverview.tail"), tr("ui.tabs.homeTab.renderOverview.msgsUncompressed", { uncoveredMessages: cov.uncoveredMessages }),
@@ -731,13 +640,7 @@ function renderOverview(host: HTMLElement, state: FrontendState, send: (m: Front
     shelfTile.appendChild(more);
   }
   tiles.appendChild(shelfTile);
-  if (codexLessonGated(state.lessons)) {
-    const locked = statTile("🔒", tr("ui.tabs.homeTab.locked.codex"), tr("ui.tabs.homeTab.locked.takeALesson"),
-      tr("ui.tabs.homeTab.locked.theKnowledgeCodexUnlocksAfterMemoriaS"));
-    locked.classList.add("lmb-codex-tile");
-    locked.addEventListener("click", () => requestLesson({ course: "codex", mode: "lesson" }));
-    tiles.appendChild(lessonMark(locked, "home.tile.codex"));
-  } else if (memoryScope(state.settings, state.activeChatId ?? "", state.activeCharacterId).codex || state.codexExists) {
+  if (memoryScope(state.settings, state.activeChatId ?? "", state.activeCharacterId).codex || state.codexExists) {
     const value = state.codexStatusUnavailable ? "?" : state.codexBacklog > 0 ? String(state.codexBacklog) : "✓";
     const subText = state.codexStatusUnavailable ? tr("updates.unavailable") : state.codexBacklog > 0
       ? state.activeProfile.codexManualOnly ? tr("ui.tabs.homeTab.subText.msgsUnindexedManualOnly") : tr("ui.tabs.homeTab.subText.msgsUnindexed")
@@ -761,7 +664,6 @@ function renderOverview(host: HTMLElement, state: FrontendState, send: (m: Front
   for (const b of state.busy) {
     const row = document.createElement("div");
     row.className = "lmb-busy";
-    lessonMark(row, "home.busy");
     const dot = document.createElement("div");
     dot.className = "lmb-busy-dot";
     const labelSpan = document.createElement("span");
@@ -815,7 +717,6 @@ function renderFailure(host: HTMLElement, state: FrontendState, send: (m: Fronte
   const f = state.lastFailure;
   const sec = document.createElement("div");
   sec.className = "lmb-failure";
-  lessonMark(sec, "home.failure");
   const head = document.createElement("div");
   head.style.fontWeight = "600";
   head.textContent = f.kind === "arc" ? tr("ui.tabs.homeTab.renderFailure.lastArcAttemptFailed")
@@ -950,7 +851,6 @@ function renderActions(host: HTMLElement, state: FrontendState, send: (m: Fronte
 
   const readiness = document.createElement("div");
   readiness.className = "lmb-actions";
-  lessonMark(readiness, "home.pills");
   readiness.append(
     pill(state.coverage.lagSatisfied ? tr("ui.tabs.homeTab.renderActions.lagReady") : tr("ui.tabs.homeTab.renderActions.lagBuilding"), state.coverage.lagSatisfied ? "ok" : "warn"),
     pill(state.coverage.windowAvailable ? tr("ui.tabs.homeTab.renderActions.windowReady") : tr("ui.tabs.homeTab.renderActions.windowBuilding"), state.coverage.windowAvailable ? "ok" : "warn"),
@@ -961,13 +861,12 @@ function renderActions(host: HTMLElement, state: FrontendState, send: (m: Fronte
 
   const row = document.createElement("div");
   row.className = "lmb-actions";
-  lessonMark(row, "home.actions");
   row.append(
-    lessonMark(makeButton(tr("ui.tabs.homeTab.renderActions.fileChapter"), () => send({ type: "create_chapter", chatId }), {
+    makeButton(tr("ui.tabs.homeTab.renderActions.fileChapter"), () => send({ type: "create_chapter", chatId }), {
       primary: true,
       disabled,
       title: tr("ui.tabs.homeTab.renderActions.compressTheOldestUncoveredMessagesIntoA"),
-    }), "home.actions.file"),
+    }),
   );
   if (state.backlogChapters > 1) {
     row.append(
@@ -991,18 +890,12 @@ function renderActions(host: HTMLElement, state: FrontendState, send: (m: Fronte
       }),
     );
   }
-  if (codexLessonGated(state.lessons)) {
-    const lockedBtn = makeButton(tr("ui.tabs.homeTab.lockedBtn.codexTakeALesson"), () => requestLesson({ course: "codex", mode: "lesson" }), {
-      title: tr("ui.tabs.homeTab.lockedBtn.theCodexUnlocksAfterMemoriaSCodex"),
-    });
-    lockedBtn.classList.add("lmb-locked-btn");
-    row.append(lessonMark(lockedBtn, "home.actions.updatecodex"));
-  } else if (scope.codex) {
+  if (scope.codex) {
     row.append(
-      lessonMark(makeButton(tr("ui.tabs.homeTab.renderActions.updateCodex"), () => requestCodexUpdate(state, chatId, send), {
+      makeButton(tr("ui.tabs.homeTab.renderActions.updateCodex"), () => requestCodexUpdate(state, chatId, send), {
         disabled: state.busy.length > 0,
         title: tr("ui.tabs.homeTab.renderActions.consumeEverythingUpToTheNewestMessage"),
-      }), "home.actions.updatecodex"),
+      }),
     );
   }
   sec.body.appendChild(row);
@@ -1017,7 +910,6 @@ function renderActions(host: HTMLElement, state: FrontendState, send: (m: Fronte
 
   const shelfRow = document.createElement("div");
   shelfRow.className = "lmb-actions";
-  lessonMark(shelfRow, "home.bookpill");
   if (!state.bookId) {
     const empty = pill(tr("ui.tabs.homeTab.empty.noBookYet"), "warn");
     empty.title = tr("ui.tabs.homeTab.renderActions.memoriaWillCreateThisChatSWorld");
@@ -1029,7 +921,7 @@ function renderActions(host: HTMLElement, state: FrontendState, send: (m: Fronte
   }
   sec.body.appendChild(shelfRow);
 
-  if (!chatId.startsWith(LESSON_CHAT_PREFIX)) renderCacheFriendly(sec.body, state, send);
+  renderCacheFriendly(sec.body, state, send);
 
   host.appendChild(sec.wrap);
 }
@@ -1044,16 +936,7 @@ function renderCacheFriendly(host: HTMLElement, state: FrontendState, send: (m: 
     label: tr("ui.tabs.homeTab.cacheFriendly.toggle"),
     hint: tr("ui.tabs.homeTab.cacheFriendly.hint"),
     onChange: (enabled) => {
-      if (!enabled || !codexLessonGated(state.lessons)) {
-        send({ type: "cache_friendly_set", enabled, chatId: state.activeChatId });
-        return;
-      }
-      // Stays off until a choice turns it on.
-      (toggle.firstElementChild as HTMLInputElement).checked = false;
-      showCacheFriendlyCodexModal((choice) => {
-        if (choice === "lesson") requestLesson({ course: "codex", mode: "lesson" });
-        else send({ type: "cache_friendly_set", enabled: true, chatId: state.activeChatId, codex: choice });
-      });
+      send({ type: "cache_friendly_set", enabled, chatId: state.activeChatId });
     },
   });
   host.appendChild(toggle);
@@ -1080,7 +963,7 @@ function addRow(grid: HTMLElement, label: string, value: string): void {
   grid.append(l, v);
 }
 
-/** Lesson-stage exit hook: the fixture chat polluted this module's caches. */
+/** Reset module-local caches on cleanup or in tests. */
 export function resetHomeTabLocal(): void {
   ++promptRevision;
   redrawPrompt = null;

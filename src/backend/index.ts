@@ -29,16 +29,6 @@ import { chatScope, syncScopeVisibility } from "./scope";
 import { SCOPE_MODES, type ScopeMode } from "../shared";
 import { loadSettings, mutateSettings, patchSettings } from "./storage";
 import {
-  codexGated,
-  completeLessonCourse,
-  effectiveProfile,
-  ensureLessons,
-  patchLessonCourse,
-  registerLessonsAnomalyCallback,
-  resetLessonCourse,
-  skipCourseSeal,
-} from "./lessons";
-import {
   applySummaryActivation,
   ensureBookForChat,
   listLmbEntries,
@@ -104,7 +94,6 @@ import { filedMessageChanged, lumiCacheAvailable, runCacheFriendlyWindow } from 
 import { bumpCacheEpoch } from "./hooks";
 import { repairCodexReferences, saveCodexEdit } from "./codex/repair";
 import { registerLumiAgentCodex } from "./codex/lumiagent";
-import { applyLessonDelivery } from "./lessons";
 import { shortErrorText } from "./pipeline";
 import { CODEX_FILE_KEYS, checkIntegrity, isCodexFileKey, validateCodexFile } from "./codex/schema";
 import { registerForkAnomalyCallback } from "./fork";
@@ -278,7 +267,7 @@ spindle.registerWorldInfoInterceptor(async (ctx) => {
         const settings = await loadSettings(userId);
         const rawProfile = settings.profiles.find((p) => p.id === settings.activeProfileId) ?? null;
         const scope = await chatScope(userId, ctx.chatId, settings);
-        const profile = rawProfile ? effectiveProfile({ ...rawProfile, codexEnabled: scope.codex }, await ensureLessons(userId)) : null;
+        const profile = rawProfile ? { ...rawProfile, codexEnabled: scope.codex } : null;
         if (!settings.enabled || !profile || !profile.codexEnabled) return { off: true, cut: [] };
         return { off: false, cut: codexActivationCuts(ctx.entries, ctx.messages, (ctx as { activationSettings?: { globalScanDepth: number | null } }).activationSettings?.globalScanDepth ?? null, profile) };
       })();
@@ -431,7 +420,7 @@ spindle.on("GENERATION_ENDED", async (payload: unknown, userId?: string) => {
   const rawProfile = activeSettings.profiles.find((x) => x.id === activeSettings.activeProfileId);
   if (!rawProfile) return;
   const scope = await chatScope(userId, p.chatId, settings);
-  const profile = effectiveProfile({ ...rawProfile, codexEnabled: scope.codex }, await ensureLessons(userId));
+  const profile = { ...rawProfile, codexEnabled: scope.codex };
   if (!scope.books) {
     if (profile.codexEnabled) await maybeRunCodex(p.chatId, profile, settings, userId);
     return;
@@ -702,12 +691,6 @@ spindle.onFrontendMessage(async (raw, userId) => {
         await pushState(userId, msg.chatId);
         break;
       }
-      case "lesson_delivery": {
-        const lessons = await applyLessonDelivery(userId, msg);
-        send({ type: "lesson_saved", id: msg.id, userId, lessons }, userId);
-        if (msg.message.type !== "lesson_patch") await pushState(userId, msg.message.chatId);
-        break;
-      }
       case "regex_scripts_page": {
         try {
           const page = await listRegexScriptsPage(userId, msg.offset, msg.query,
@@ -748,23 +731,12 @@ spindle.onFrontendMessage(async (raw, userId) => {
       case "cache_friendly_set": {
         const current = await loadSettings(userId);
         if (msg.enabled === current.cacheFriendly) break;
-        // Before the Codex course, the user picks Codex off or skips the course to force it on.
-        const gated = msg.enabled && codexGated(await ensureLessons(userId));
-        const codexChoice = gated && (msg.codex === "off" || msg.codex === "force") ? msg.codex : null;
-        if (msg.enabled) {
-          if (gated && !codexChoice) {
-            await notify(userId, "warn", tr("backend.cacheFriendly.finishCodexCourse"));
-            break;
-          }
-          if (!(await lumiCacheAvailable())) {
-            await notify(userId, "error", tr("backend.cacheFriendly.needsLumiCache"));
-            break;
-          }
-          if (codexChoice === "force") await skipCourseSeal(userId, "codex");
+        if (msg.enabled && !(await lumiCacheAvailable())) {
+          await notify(userId, "error", tr("backend.cacheFriendly.needsLumiCache"));
+          break;
         }
         await mutateSettings(userId, (cur) => msg.enabled
-          ? { ...cur, cacheFriendly: true, cacheFriendlySummaryMode: cur.summaryActivationMode, profiles: cur.profiles.map((p) =>
-            enterCacheFriendly(codexChoice && p.id === cur.activeProfileId ? { ...p, codexEnabled: codexChoice === "force" } : p)) }
+          ? { ...cur, cacheFriendly: true, cacheFriendlySummaryMode: cur.summaryActivationMode, profiles: cur.profiles.map(enterCacheFriendly) }
           : { ...cur, cacheFriendly: false, summaryActivationMode: cur.cacheFriendlySummaryMode ?? cur.summaryActivationMode, cacheFriendlySummaryMode: null, profiles: cur.profiles.map(leaveCacheFriendly) });
         await pushState(userId, msg.chatId);
         if (msg.enabled) {
@@ -937,9 +909,8 @@ spindle.onFrontendMessage(async (raw, userId) => {
 
       case "create_chapter": {
         const cur = await loadSettings(userId);
-        const rawProfile = cur.profiles.find((p) => p.id === cur.activeProfileId);
-        if (!rawProfile) break;
-        const profile = effectiveProfile(rawProfile, await ensureLessons(userId));
+        const profile = cur.profiles.find((p) => p.id === cur.activeProfileId);
+        if (!profile) break;
         if (getBusy(userId).some((b) => b.kind === "chapter" && b.chatId === msg.chatId)) {
           await notify(userId, "warn", tr("backend.index.messages.memoriaIsAlreadyFilingAChapter"));
           break;
@@ -1061,9 +1032,8 @@ spindle.onFrontendMessage(async (raw, userId) => {
 
       case "retry_last_failure": {
         const cur = await loadSettings(userId);
-        const rawProfile = cur.profiles.find((p) => p.id === cur.activeProfileId);
-        if (!rawProfile) break;
-        const profile = effectiveProfile(rawProfile, await ensureLessons(userId));
+        const profile = cur.profiles.find((p) => p.id === cur.activeProfileId);
+        if (!profile) break;
         await retryLastFailure(msg.chatId, userId, profile, cur);
         await pushState(userId, msg.chatId);
         break;
@@ -1527,10 +1497,6 @@ spindle.onFrontendMessage(async (raw, userId) => {
         break;
       }
       case "codex_update_now": {
-        if (codexGated(await ensureLessons(userId))) {
-          await notify(userId, "warn", tr("backend.index.messages.memoriaTeachesTheCodexBeforeSheOpens"));
-          break;
-        }
         const cur = await loadSettings(userId);
         const profile = cur.profiles.find((p) => p.id === cur.activeProfileId);
         if (!profile) break;
@@ -1795,10 +1761,6 @@ spindle.onFrontendMessage(async (raw, userId) => {
       }
 
       case "codex_rebuild": {
-        if (codexGated(await ensureLessons(userId))) {
-          await notify(userId, "warn", tr("backend.index.messages.memoriaTeachesTheCodexBeforeSheOpens"));
-          break;
-        }
         const cur = await loadSettings(userId);
         const profile = cur.profiles.find((p) => p.id === cur.activeProfileId);
         if (!profile) break;
@@ -1842,10 +1804,6 @@ spindle.onFrontendMessage(async (raw, userId) => {
       }
 
       case "codex_tidy": {
-        if (codexGated(await ensureLessons(userId))) {
-          await notify(userId, "warn", tr("backend.index.messages.memoriaTeachesTheCodexBeforeSheOpens"));
-          break;
-        }
         const cur = await loadSettings(userId);
         const profile = cur.profiles.find((p) => p.id === cur.activeProfileId);
         if (!profile) break;
@@ -1860,10 +1818,6 @@ spindle.onFrontendMessage(async (raw, userId) => {
       }
 
       case "codex_rebuild_files": {
-        if (codexGated(await ensureLessons(userId))) {
-          await notify(userId, "warn", tr("backend.index.messages.memoriaTeachesTheCodexBeforeSheOpens"));
-          break;
-        }
         const cur = await loadSettings(userId);
         const profile = cur.profiles.find((p) => p.id === cur.activeProfileId);
         if (!profile) break;
@@ -1882,10 +1836,6 @@ spindle.onFrontendMessage(async (raw, userId) => {
       }
 
       case "codex_refresh": {
-        if (codexGated(await ensureLessons(userId))) {
-          await notify(userId, "warn", tr("backend.index.messages.memoriaTeachesTheCodexBeforeSheOpens"));
-          break;
-        }
         const cur = await loadSettings(userId);
         const profile = cur.profiles.find((p) => p.id === cur.activeProfileId);
         if (!profile) break;
@@ -1966,45 +1916,6 @@ spindle.onFrontendMessage(async (raw, userId) => {
         break;
       }
 
-      case "lesson_patch": {
-        if (msg.course !== "books" && msg.course !== "codex") break;
-        // Persist silently: a state push here would re-render over the stage.
-        await patchLessonCourse(userId, msg.course, msg.patch ?? {});
-        break;
-      }
-
-      case "lesson_complete": {
-        if (msg.course !== "books" && msg.course !== "codex") break;
-        const grade =
-          msg.grade === "gilded" || msg.grade === "silver" || msg.grade === "bronze" || msg.grade === "apprentice"
-            ? msg.grade
-            : "apprentice";
-        const wrong = typeof msg.wrong === "number" && Number.isFinite(msg.wrong) ? Math.max(0, Math.round(msg.wrong)) : 0;
-        const total = typeof msg.total === "number" && Number.isFinite(msg.total) ? Math.max(0, Math.round(msg.total)) : 0;
-        await completeLessonCourse(userId, msg.course, wrong, total, grade, msg.signedName ?? null, msg.answers);
-        await pushState(userId, msg.chatId);
-        break;
-      }
-
-      case "lesson_reset": {
-        if (msg.course !== "books" && msg.course !== "codex") break;
-        await resetLessonCourse(
-          userId,
-          msg.course,
-          msg.mode === "section" ? "section" : "course",
-          msg.section,
-          msg.answerIds,
-        );
-        await pushState(userId, msg.chatId);
-        break;
-      }
-
-      case "lesson_seal_skip": {
-        await skipCourseSeal(userId, msg.course === "codex" ? "codex" : "books");
-        await pushState(userId, msg.chatId);
-        break;
-      }
-
       default:
         debug(userId, `unknown frontend msg type`, (msg as { type?: string }).type);
     }
@@ -2030,10 +1941,6 @@ registerBookAnomalyCallback((userId, tone, text) => {
 });
 
 registerInjectionAnomalyCallback((userId, text) => {
-  void notify(userId, "error", text);
-});
-
-registerLessonsAnomalyCallback((userId, text) => {
   void notify(userId, "error", text);
 });
 

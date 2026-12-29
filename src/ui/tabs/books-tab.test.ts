@@ -1,10 +1,10 @@
 import { afterEach, beforeEach, expect, test } from "bun:test";
 import type { SpindleFrontendContext } from "lumiverse-spindle-types";
-import { normalizeEntryMeta, TIER_NAMES, type SummaryTier } from "../../shared";
+import { DEFAULT_SETTINGS, makeDefaultProfile, normalizeEntryMeta, TIER_NAMES, type SummaryTier } from "../../shared";
+import { BUILTIN_ARC_PRESETS, BUILTIN_CHAPTER_PRESETS, BUILTIN_CODEX_PRESETS, BUILTIN_VOLUME_PRESETS } from "../../backend/presets";
 import type { ArcView, FrontendState } from "../../types";
 import { activationControl } from "../activation-control";
 import { applyCacheLocks } from "../components";
-import { buildFixture } from "../lessons/fixture";
 import { renderBooksTab, resetBooksTabLocal, setBooksSubtab } from "./books-tab";
 import { renderHomeTab, resetHomeTabLocal } from "./home-tab";
 import { deliverPromptBreakdown } from "../prompt-breakdown";
@@ -14,7 +14,6 @@ import { renderAboutTab } from "./about-tab";
 import { renderPromptsPane, setPromptsCategory } from "./prompts-tab";
 import { renderTuningTab, resetTuningTabLocal, setTuningSubtab } from "./tuning-tab";
 import { createSummaryTransferPanel } from "../summary-transfer";
-import { makeDefaultProfile } from "../../shared";
 import { deliverCodexFiles, renderCodexTab, resetCodexTabLocal, setCodexSubtab, setCodexExpandedEntity } from "./codex-tab";
 
 class Element {
@@ -215,17 +214,72 @@ function entry(tier: SummaryTier, index: number, active = true, isRoot = false, 
   };
 }
 function state(): FrontendState {
-  const result = buildFixture("shelf");
+  const profile = makeDefaultProfile("default", "Default");
   const tiers = Array.from({ length: 7 }, (_, i) => {
     const tier = (i + 1) as SummaryTier;
     return [...Array.from({ length: 8 }, (_, j) => entry(tier, j, j >= 2)), entry(tier, 8, true, true), entry(tier, 10, false, true)];
   });
-  result.chapters = [...tiers[0]!, entry(1, 9, false, false, true)];
-  result.arcs = tiers[1]!;
-  result.volumes = tiers[2]!;
-  result.higherBooks = tiers.slice(3).flat();
-  result.busy = []; result.lastFailure = null; result.pendingPreviews = [];
-  return result;
+  return {
+    userId: "user-1",
+    activeChatId: "chat-1",
+    activeChatName: "Test Chat",
+    activeCharacterId: "char-1",
+    activeCharacterName: "Test Character",
+    settings: { ...DEFAULT_SETTINGS, profiles: [profile], activeProfileId: profile.id, customPresets: [] },
+    activeProfile: profile,
+    chapters: [...tiers[0]!, entry(1, 9, false, false, true)],
+    arcs: tiers[1]!,
+    volumes: tiers[2]!,
+    higherBooks: tiers.slice(3).flat(),
+    bookId: "book",
+    bookName: "Test Book",
+    connections: [{ id: "conn-1", name: "Test Model", provider: "openai", model: "gpt-4o", isDefault: true, hasApiKey: true }],
+    resolvedSidecarConnectionId: "conn-1",
+    coverage: { totalMessages: 40, coveredMessages: 20, uncoveredMessages: 20, approxUncoveredTokens: 1200, lagSatisfied: true, windowAvailable: true },
+    busy: [],
+    lastFailure: null,
+    messages: Array.from({ length: 10 }, (_, i) => ({
+      id: `m-${i}`,
+      indexInChat: i,
+      role: i % 2 === 0 ? "user" : "assistant",
+      preview: `Message ${i}`,
+      approxTokens: 60,
+      covered: i < 4,
+      coveredByEntryId: i < 4 ? "chapter-0" : null,
+      excluded: false,
+      staged: false,
+    })),
+    chapterPresets: BUILTIN_CHAPTER_PRESETS,
+    arcPresets: BUILTIN_ARC_PRESETS,
+    volumePresets: BUILTIN_VOLUME_PRESETS,
+    codexPresets: BUILTIN_CODEX_PRESETS,
+    customPresets: [],
+    pendingPreviews: [],
+    backlogChapters: 0,
+    backlogArcs: 0,
+    rootOrigin: null,
+    rootOriginName: null,
+    rootEntryCount: 0,
+    availableRoots: [],
+    codexExists: true,
+    codexBacklog: 0,
+    codexBacklogPasses: 0,
+    codexLastRunAt: null,
+    codexUndoAt: null,
+    codexUndoReason: null,
+    codexSources: [],
+    codexRootOrigin: null,
+    codexRootOriginName: null,
+    codexInjectedTokens: 0,
+    codexFileStates: {},
+    codexStaleFiles: [],
+    codexRefreshPending: [],
+    codexFileTokens: {},
+    codexTokensApproximate: true,
+    codexTokensError: null,
+    codexRevision: 1,
+    lumiCacheAvailable: false,
+  };
 }
 function render(data: FrontendState): Element {
   const host = new Element("host");
@@ -349,7 +403,7 @@ test("Codex window and lag controls keep distinct data bindings after text extra
   const host = new Element("host"), patches: any[] = [];
   renderCodexSettings(host as unknown as HTMLElement, state(), makeDefaultProfile("p", "Test"), patch => patches.push(patch));
   for (const [kind, value] of [["window", "32"], ["lag", "9"]] as const) {
-    const container = walk(host).find(node => node.dataset.lesson === `tuning.codex.${kind}`)!;
+    const container = walk(host).find(node => node.dataset.uiOp === `tuning.codex.${kind}`)!;
     const input = walk(container).find(node => node.tagName === "input")!;
     input.value = value; input.dispatch("blur");
     const unit = walk(container).find(node => node.tagName === "select")!;
@@ -446,7 +500,6 @@ test("Home counts active rooted summaries and omits compacted summaries and ghos
 test("Home offers Cache Friendly mode under Actions, and explains when it is blocked", () => {
   const data = state(), sent: any[] = [];
   data.activeChatId = "cache-chat";
-  data.lessons.codex.status = "done";
   const toggle = (host: Element) => walk(host).find(n => n.tagName === "input" && n.type === "checkbox" && n.parentElement?.textContent.includes("Cache Friendly mode"))!;
   const blocked = new Element("host");
   data.lumiCacheAvailable = false;
@@ -466,53 +519,16 @@ test("Home offers Cache Friendly mode under Actions, and explains when it is blo
   expect(about.textContent).not.toContain("Cache Friendly mode");
 });
 
-test("Cache Friendly mode before the Codex course asks what to do with the Codex", () => {
-  const data = state(), sent: any[] = [];
-  data.activeChatId = "cache-chat";
-  data.lumiCacheAvailable = true;
-  data.lessons.codex.status = "todo";
-  data.lessons.codexSealSkipped = false;
-  const host = new Element("host");
-  renderHomeTab(host as any, data, {} as any, msg => sent.push(msg));
-  const input = walk(host).find(n => n.tagName === "input" && n.type === "checkbox" && n.parentElement?.textContent.includes("Cache Friendly mode"))!;
-  expect(input.disabled).toBe(false);
-  const body = dom.document.body;
-  const choose = (label: string) => {
-    body.replaceChildren();
-    input.checked = true; input.dispatch("change");
-    expect(input.checked).toBe(false);
-    const modal = walk(body).find(n => n.className.includes("lmb-cache-codex"))!;
-    expect(walk(modal).filter(n => n.tagName === "button").map(n => n.textContent))
-      .toEqual(["Cancel", "Run without Codex", "Force Codex on", "Do the tutorial first"]);
-    walk(modal).find(n => n.tagName === "button" && n.textContent === label)!.dispatch("click");
-    expect(walk(body).some(n => n.className.includes("lmb-cache-codex"))).toBe(false);
-  };
-  const sets = () => sent.filter(msg => msg.type === "cache_friendly_set");
-  choose("Cancel");
-  expect(sets()).toEqual([]);
-  choose("Run without Codex");
-  choose("Force Codex on");
-  expect(sets()).toEqual([
-    { type: "cache_friendly_set", enabled: true, chatId: "cache-chat", codex: "off" },
-    { type: "cache_friendly_set", enabled: true, chatId: "cache-chat", codex: "force" },
-  ]);
-  documentEvents.length = 0;
-  choose("Do the tutorial first");
-  expect(sets()).toHaveLength(2);
-  expect(documentEvents.map(e => [e.type, e.detail])).toEqual([["lmb-lesson-request", { course: "codex", mode: "lesson" }]]);
-});
-
 test("Cache Friendly mode locks only the Codex tiles it owns", () => {
   resetCodexTabLocal();
   const data = state(), host = new Element("host"), sent: any[] = [];
   data.activeChatId = "cache-tiles";
-  data.lessons.codex.status = "done";
   data.activeProfile.codexEnabled = true;
   data.settings.cacheFriendly = true;
   renderCodexTab(host as any, data, {} as any, msg => sent.push(msg));
   deliverCodexFiles(data.activeChatId, {}, data.codexRevision);
   renderCodexTab(host as any, data, {} as any, msg => sent.push(msg));
-  const tile = (id: string) => walk(host).find(n => n.dataset.lesson === `codex.tile.${id}`)!;
+  const tile = (id: string) => walk(host).find(n => n.dataset.uiOp === `codex.tile.${id}`)!;
   for (const id of ["timeline", "threads", "relations"]) {
     expect(tile(id).className).toContain("locked");
     tile(id).dispatch("click");
@@ -537,8 +553,8 @@ test("locked settings refuse the attempt and pop up why, with its own text for t
   renderCodexSettings(host as any, state(), makeDefaultProfile("p", "Test"), patch => patches.push(patch));
   applyCacheLocks(host as any, true);
   const body = dom.document.body;
-  const windowGroup = walk(host).find(n => n.dataset.lesson === "tuning.codex.window")!;
-  const lagGroup = walk(host).find(n => n.dataset.lesson === "tuning.codex.lag")!;
+  const windowGroup = walk(host).find(n => n.dataset.uiOp === "tuning.codex.window")!;
+  const lagGroup = walk(host).find(n => n.dataset.uiOp === "tuning.codex.lag")!;
   for (const group of [windowGroup, lagGroup]) {
     const unit = walk(group).find(n => n.tagName === "select")!;
     unit.dispatch("click");
@@ -617,7 +633,6 @@ function customEntityEditor() {
   resetCodexTabLocal();
   const data = state(), host = new Element("host"), sent: any[] = [];
   data.activeChatId = "custom-fields-chat";
-  data.lessons.codex.status = "done";
   data.activeProfile.codexEnabled = true;
   renderCodexTab(host as any, data, {} as any, msg => sent.push(msg));
   deliverCodexFiles(data.activeChatId, { characters: JSON.stringify({ entities: [{
@@ -653,18 +668,6 @@ test("Codex rejects invalid numeric custom fields without sending a save", () =>
   save();
   expect(host.textContent).toContain("age must be a valid number");
   expect(sent.some(m => m.type === "codex_write_file")).toBe(false);
-});
-
-test("Tuning offers the same confirmed Codex lesson skip as the Codex tab", () => {
-  const host = new Element("host"), data = state(), sent: any[] = [];
-  data.lessons.codex.status = "todo";
-  data.lessons.codexSealSkipped = false;
-  setTuningSubtab("codex");
-  renderTuningTab(host as any, data, {} as any, m => sent.push(m));
-  for (const label of ["Skip for now", "Skip anyway"]) {
-    walk(host).find(n => n.tagName === "button" && n.textContent === label)!.dispatch("click");
-  }
-  expect(sent).toContainEqual({ type: "lesson_seal_skip", course: "codex" });
 });
 
 test("duplicating a Codex preset copies directives and detached template overrides", async () => {

@@ -27,8 +27,6 @@ export async function runVectorScenarios(h: {
   const { api, action, response, until, pass, fromHost, connectionId, characterId } = h;
   const chat = await api("/api/v1/chats", "POST", { character_id: characterId, name: "Vector integration" });
   const chatId = chat.id;
-  await action({ type: "lesson_seal_skip", course: "books", chatId });
-  await action({ type: "lesson_seal_skip", course: "codex", chatId });
   const profile = { ...makeDefaultProfile("default", "Vector integration"), connectionId,
     autoCreate: false, autoCreateChapter: false, autoCreateArc: false, codexEnabled: true,
     codexManualOnly: true, codexExtraContext: false, codexActivationMode: "vector" as const,
